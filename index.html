@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#142d34"><meta name="app-version" content="0.41"><meta name="presentation-version" content="1.03"><meta name="apple-mobile-web-app-capable" content="yes"><link rel="manifest" href="./manifest.webmanifest"><meta name="description" content="Villa Pelón es un videojuego familiar gratuito para celulares. Jugá con Rulo, Uma y Kiko, descubrí historias y explorá San Patricio del Chañar.">
+<meta name="theme-color" content="#142d34"><meta name="app-version" content="0.41"><meta name="presentation-version" content="1.04"><meta name="apple-mobile-web-app-capable" content="yes"><link rel="manifest" href="./manifest.webmanifest"><meta name="description" content="Villa Pelón es un videojuego familiar gratuito para celulares. Jugá con Rulo, Uma y Kiko, descubrí historias y explorá San Patricio del Chañar.">
 <meta name="application-name" content="VILLA PELÓN">
 <meta name="apple-mobile-web-app-title" content="Villa Pelón">
 <link rel="canonical" href="https://eliasmartinezcultural-glitch.github.io/VILLA-PELON-/">
@@ -1554,6 +1554,181 @@ button:focus-visible,a:focus-visible,summary:focus-visible,select:focus-visible,
  .screen,.answer,.picture-choice{animation:none!important;transition:none!important}
 }
 
+
+
+/* PRESENTACIÓN 1.04 · MICRODETALLE GLOBAL — SOLO PINTURA CSS */
+:root{
+ --vp-ink-deep:#193b38;
+ --vp-wood:#9b6844;
+ --vp-paper:#fff4dc;
+ --vp-edge:#fdf0cf;
+ --vp-glow:#ffe6a0;
+ --vp-moss:#8eaa75;
+ --vp-water:#8ec7bd;
+}
+html{background-color:#10272d}
+body{
+ background-image:
+  radial-gradient(ellipse at 12% 12%,#9ec49b16 0,transparent 32%),
+  radial-gradient(ellipse at 88% 34%,#e8c27a12 0,transparent 29%),
+  radial-gradient(ellipse at 50% 92%,#5d9b8c18 0,transparent 42%),
+  repeating-linear-gradient(117deg,#ffffff03 0 1px,transparent 1px 5px),
+  radial-gradient(ellipse at 50% -10%,#6c9880 0,#315c58 36%,#17343b 76%,#10262d 100%);
+}
+.app{isolation:isolate}
+.bar{
+ background:linear-gradient(180deg,#15383b55,#15383b00);
+ border-bottom:1px solid #e6d8a51c;
+}
+.brand{text-shadow:0 2px 0 #142d34,0 0 12px #ffe7a044}
+.iconbtn{
+ position:relative;
+ background-image:linear-gradient(145deg,#ffffff13,transparent 55%),linear-gradient(145deg,#3d6b60,#23484a);
+ box-shadow:0 4px 0 #102a30,0 7px 14px #07161944,inset 0 1px #ffffff55,inset 0 -2px #102a3044;
+}
+.iconbtn:active{transform:translateY(2px);box-shadow:0 2px 0 #102a30,inset 0 1px #ffffff33}
+.hero{
+ background-image:
+  radial-gradient(ellipse at 50% 0,#ffffff55,transparent 52%),
+  repeating-linear-gradient(0deg,#fff9e00a 0 1px,transparent 1px 4px),
+  linear-gradient(180deg,#b5ddd2 0%,#e9e0b9 54%,#d5a36d 100%);
+}
+.hero .titlewrap{filter:drop-shadow(0 3px 0 #385a4b22)}
+.eyebrow{color:#476a57;text-shadow:0 1px #fff4d9;letter-spacing:.2em}
+.logo{
+ -webkit-text-stroke:1px #fff8e5;
+ paint-order:stroke fill;
+ filter:drop-shadow(0 2px 0 #fff4d9) drop-shadow(0 5px 0 #845638) drop-shadow(0 10px 8px #314b3e55);
+}
+.tagline{color:#355849;text-shadow:0 1px 0 #fff4d9}
+.hero-pill{
+ background-image:linear-gradient(180deg,#fff9e9,#f4dfb3);
+ border-color:#718568;
+ box-shadow:0 3px 0 #b98a4d,0 5px 10px #624b2d33,inset 0 1px #fff;
+}
+.sun{border:2px solid #fff8d6}
+.hills{filter:drop-shadow(0 -3px 0 #ffffff1c)}
+.water{box-shadow:inset 0 0 0 3px #ffffff2b,0 0 0 3px #6b9e8a55}
+.trees i{border:1px solid #d4d79b55;box-shadow:inset -4px -2px #385c3c,0 3px 5px #294b3c44}
+.welcome{letter-spacing:.01em}
+.mainbtn,.action{
+ text-shadow:0 1px 0 #fff0c9,0 2px 5px #8b4d2c22;
+}
+.mainbtn:focus-visible,.action:focus-visible{outline-color:#fff4bd!important}
+.grid{align-items:stretch}
+.tile{
+ background-blend-mode:normal;
+ box-shadow:0 6px 0 #8c6945,0 11px 18px #07191b4a,inset 0 1px 0 #fff,inset 0 -2px 0 #b69b6e44;
+}
+.tile b,.tile strong{letter-spacing:.01em}
+.tile small{line-height:1.35}
+.tile.green,.tile.blue,.tile.purple{background-blend-mode:normal}
+.screenhead h2{letter-spacing:-.025em}
+.back{
+ box-shadow:0 4px 0 #142e32,0 7px 12px #07191b44,inset 0 1px #ffffff55;
+}
+.lead{ text-shadow:0 1px 5px #0d292b55;max-width:54ch}
+.card{
+ background-image:
+  radial-gradient(circle at 100% 0,#d7b36b1b 0 76px,transparent 77px),
+  repeating-linear-gradient(0deg,#8d67300a 0 1px,transparent 1px 5px),
+  linear-gradient(145deg,#fff8e8,#ecd7ac);
+ border-color:#fff9e9;
+ box-shadow:0 7px 0 #98744b,0 14px 24px #07191b66,inset 0 2px 0 #fff,inset 0 -2px 0 #d4bd8f66;
+}
+.card:before{border-color:#c9b487;opacity:.78}
+.card h3{letter-spacing:-.025em}
+.card p{ text-wrap:pretty}
+.kicker{box-shadow:inset 0 1px #fff9e8,0 1px 2px #8e6b3d22}
+.source{color:#68715b}
+.source a{text-decoration-thickness:2px;text-underline-offset:3px}
+.answer,.picture-choice{
+ border-color:#fffaf0;
+ box-shadow:0 4px 0 #b39a6d,0 7px 13px #2c463b22,inset 0 1px #fff,inset 0 -2px #d4c19b55;
+}
+.answer:focus-visible,.picture-choice:focus-visible,.zone:focus-visible{outline-color:#ffe08b!important}
+.answer.good,.picture-choice.good{box-shadow:0 4px 0 #789653,0 7px 12px #5b7a3d33,inset 0 1px #fff}
+.answer.bad,.picture-choice.bad{box-shadow:0 4px 0 #b86b4c,0 7px 12px #9c583b22,inset 0 1px #fff}
+.picture-prompt{letter-spacing:-.01em;text-wrap:balance}
+.picture-target{filter:drop-shadow(0 5px 2px #765b3b44) drop-shadow(0 0 12px #fff0c044)}
+.picture-choice{min-width:0}
+.picture-choice small{line-height:1.2;text-align:center}
+.progress{border:2px solid #d7e4bb55}
+.progress span{background-size:18px 18px,100% 100%}
+.counter{letter-spacing:.045em}
+.stat{
+ background-image:radial-gradient(circle at 50% 0,#ffffff14,transparent 70%),linear-gradient(145deg,#39665a,#274c49);
+}
+.stat b{font-variant-numeric:tabular-nums}
+.collectionitem{background-image:linear-gradient(110deg,#ffffff0c,transparent 65%),linear-gradient(145deg,#39665a,#274c49)}
+.zone{
+ background-image:repeating-linear-gradient(0deg,#8b66300a 0 1px,transparent 1px 5px),linear-gradient(145deg,#fff9e9,#e7cf9e);
+ box-shadow:0 5px 0 #8c6945,0 10px 16px #07191b44,inset 0 1px #fff,inset 0 -2px #c8ad7b55;
+}
+.zone b{letter-spacing:-.01em}
+.zone small{line-height:1.35}
+.local-badge{
+ background-image:radial-gradient(circle at 85% 10%,#ffffff16,transparent 38%),linear-gradient(145deg,#315c53,#203f40);
+ box-shadow:0 4px 0 #102a30,0 7px 12px #07191b33,inset 0 1px #ffffff44;
+}
+.local-badge .badge-icon{filter:drop-shadow(0 2px 1px #102a3088)}
+.postcard{
+ border-color:#fff7e3;
+ box-shadow:0 5px 0 #102a30,0 9px 16px #07161955,inset 0 0 0 1px #ffffff88;
+}
+.postcard img{filter:saturate(1.06) contrast(1.025)}
+.postcard figcaption{letter-spacing:.01em}
+.story-room-banner,.story-room-card,.story-room-scene,.story-room-fact{
+ outline-offset:3px;
+}
+.story-room-banner{
+ border:2px solid #fff1cc;
+ background-image:radial-gradient(circle at 88% 12%,#fff5c655 0 38px,transparent 39px),repeating-linear-gradient(0deg,#ffffff0d 0 1px,transparent 1px 5px),linear-gradient(120deg,#f7df9f,#e99a64);
+}
+.story-room-scene{
+ background-image:radial-gradient(ellipse at 50% 100%,#fff4c777,transparent 55%),repeating-linear-gradient(0deg,#ffffff12 0 1px,transparent 1px 5px),linear-gradient(105deg,#d9f0df,#b8ded5);
+}
+.story-line-copy{
+ background-image:radial-gradient(circle at 100% 0,#f1d58d22 0 50px,transparent 51px),linear-gradient(145deg,#fffdf3,#f5e8ca);
+ border-radius:17px;
+}
+.story-line-copy b{color:#426a54;letter-spacing:.08em}
+.story-line-copy p{line-height:1.48}
+.story-line img{background:linear-gradient(145deg,#fff8e6,#e9d3a5);padding:2px}
+.story-room-mate,.restart-btn,.quiz-tools button,.story-room-controls button,.game-share-actions button{
+ background-image:linear-gradient(180deg,#ffffff18,transparent 58%);
+}
+.game-share-panel{
+ border-color:#b8d1a0;
+ background-image:radial-gradient(circle at 100% 0,#d7b36b22 0 55px,transparent 56px),repeating-linear-gradient(0deg,#ffffff0a 0 1px,transparent 1px 5px),linear-gradient(145deg,#315c53,#1c3b3e);
+}
+.game-about,.credits-card{
+ background-image:radial-gradient(circle at 100% 0,#d7b36b16 0 65px,transparent 66px),linear-gradient(145deg,#315c53,#1c3b3e);
+}
+.credit-line{padding-bottom:9px}
+.foot{opacity:.9}
+.toast{
+ background-image:linear-gradient(145deg,#fff9e8,#f0dfbd);
+}
+button,a,select,input{ -webkit-tap-highlight-color:transparent}
+button{touch-action:manipulation}
+@media(hover:hover){
+ .iconbtn:hover,.back:hover,.restart-btn:hover{filter:brightness(1.12)}
+ .card:hover{box-shadow:0 8px 0 #98744b,0 17px 28px #07191b66,inset 0 2px 0 #fff}
+}
+@media(max-width:420px){
+ .hero{background-position:center}
+ .logo{letter-spacing:-.075em}
+ .card p{line-height:1.48}
+ .answer{line-height:1.3}
+ .story-line-copy p{line-height:1.42}
+}
+@media(min-width:560px){
+ .hero{box-shadow:inset 0 -45px 55px #2d4e3c55,0 10px 25px #07191b55,0 0 0 1px #fff5d522}
+}
+@media(prefers-reduced-motion:reduce){
+ .sun,.mainbtn:before{animation:none!important}
+}
 </style></head>
 <body><main class="app">
 <header class="bar"><div class="brand">VILLA PELÓN <span class="game-stamp">JUEGO 0.41 · PRESENTACIÓN 1.03</span></div><div class="header-actions"><button class="iconbtn musicbtn" id="musicToggle" aria-label="Activar música" title="Música de fondo">♫</button><button class="iconbtn" id="settingsOpen" aria-label="Ajustes">⚙️</button></div></header>
