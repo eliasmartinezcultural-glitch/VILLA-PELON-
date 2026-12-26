@@ -1,0 +1,82 @@
+name: Render WhatsApp cover from the real game
+on:
+  push:
+    branches: [main]
+    paths:
+      - "index.html"
+      - ".github/workflows/render-share-cover.yml"
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: read
+concurrency:
+  group: villa-pelon-share-cover
+  cancel-in-progress: true
+jobs:
+  capture:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Install browser and image tools
+        run: |
+          npm init -y
+          npm install playwright sharp
+          npx playwright install --with-deps chromium
+      - name: Capture the actual game cover
+        run: |
+          mkdir -p assets
+          cat > capture-cover.cjs <<'EOF'
+          const { chromium } = require('playwright');
+          const sharp = require('sharp');
+          (async () => {
+            const browser = await chromium.launch({ headless: true });
+            const page = await browser.newPage({ viewport: { width: 1200, height: 630 }, deviceScaleFactor: 1 });
+            const url = 'https://eliasmartinezcultural-glitch.github.io/VILLA-PELON-/?share-capture=' + Date.now();
+            let loaded = false;
+            for (let attempt = 0; attempt < 12; attempt++) {
+              try {
+                const response = await page.goto(url, { waitUntil: 'networkidle', timeout: 30000 });
+                if (response && response.ok() && await page.locator('#home .vp-cover').count()) { loaded = true; break; }
+              } catch (error) {}
+              await page.waitForTimeout(10000);
+            }
+            if (!loaded) throw new Error('No se pudo abrir la portada publicada del juego.');
+            await page.addStyleTag({ content: `
+              html, body { width:1200px!important; min-width:1200px!important; margin:0!important; overflow:hidden!important; }
+              .app { width:1200px!important; max-width:none!important; min-height:630px!important; padding:0!important; margin:0!important; }
+              .bar, #home .game-start-note, #home #playNow, #home .grid, #home .home-fold, #home .music-note, #home .foot, #home .game-share-panel, #home .game-about, #home .footer-actions { display:none!important; }
+              #home { display:block!important; }
+              #home .vp-cover { width:1200px!important; height:630px!important; min-height:630px!important; max-height:630px!important; margin:0!important; border-radius:0!important; padding:24px 50px 18px!important; overflow:hidden!important; }
+              #home .vp-cover-top { max-width:1050px!important; margin:0 auto!important; }
+              #home .vp-cover-heading { margin-top:25px!important; }
+              #home .vp-cover-heading h1 span { font-size:112px!important; }
+              #home .vp-cover-heading h1 strong { font-size:132px!important; }
+              #home .vp-cover-heading p { font-size:25px!important; margin-top:22px!important; }
+              #home .vp-cover-stage { height:255px!important; max-width:780px!important; margin:0 auto!important; }
+              #home .vp-mascot { height:245px!important; }
+              #home .vp-mascot img { height:205px!important; animation:none!important; }
+              #home .mascot-uma img { height:215px!important; }
+              #home .vp-mascot figcaption { font-size:18px!important; padding:8px 18px!important; }
+              #home .vp-cover-bottom { font-size:14px!important; margin-top:10px!important; }
+              .vp-spark, .vp-sun { animation:none!important; }
+            ` });
+            await page.evaluate(() => document.fonts.ready);
+            await page.waitForTimeout(800);
+            const cover = page.locator('#home .vp-cover');
+            const png = await cover.screenshot({ animations: 'disabled', type: 'png' });
+            await sharp(png).resize(1200, 630, { fit: 'cover', position: 'centre' }).png({ compressionLevel: 9, adaptiveFiltering: true }).toFile('assets/villa-pelon-share.png');
+            await browser.close();
+          })().catch(error => { console.error(error); process.exit(1); });
+          EOF
+          node capture-cover.cjs
+      - name: Commit the optimized cover image
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/villa-pelon-share.png
+          if git diff --cached --quiet; then echo "La portada compartida no cambió."; exit 0; fi
+          git commit -m "Render actual game cover for WhatsApp preview"
+          git push
