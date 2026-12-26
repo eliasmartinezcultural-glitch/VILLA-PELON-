@@ -1,8 +1,17 @@
 # VILLA PELÓN
 
+## Versión 0.18 — historias locales dentro de cada partida
+
+- Se suma una capa opcional de relatos y curiosidades locales durante el desafío de preguntas y el minijuego visual.
+- Cada postal presenta título, texto, categoría y fuente; el contenido se muestra en el idioma seleccionado cuando existe traducción.
+- Se puede abrir, cerrar, consultar otra historia y volver al juego sin interrumpir ni alterar la partida.
+- Los relatos no son preguntas, no otorgan ni quitan puntos y no obligan a responder: su función es compartir conocimiento y memoria del lugar.
+- Las historias descubiertas se incorporan a la colección existente. Se conserva la ley editorial familiar y el criterio de no inventar hechos ni testimonios.
+
+
 Videojuego web familiar, móvil y gratuito para descubrir San Patricio del Chañar, Neuquén.
 
-## Versión 0.17 — reinicio de partidas e identidad chañarense
+## Versión 0.18 — reinicio de partidas e identidad chañarense
 
 - Se agrega un botón visible para reiniciar la partida actual desde el principio, tanto en el desafío de preguntas como en el juego visual. Solicita confirmación y conserva la colección, los récords y las estrellas acumuladas.
 - Se distingue el reinicio de una partida del borrado total del progreso, que permanece como acción separada en Ajustes.
