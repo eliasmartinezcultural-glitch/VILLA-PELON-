@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#173a58"><meta name="app-version" content="0.29"><meta name="apple-mobile-web-app-capable" content="yes"><link rel="manifest" href="./manifest.webmanifest"><meta name="description" content="Una aventura familiar, gratuita y para jugar desde el celular. Descubrí historias, lugares y curiosidades de San Patricio del Chañar.">
+<meta name="theme-color" content="#173a58"><meta name="app-version" content="0.30"><meta name="apple-mobile-web-app-capable" content="yes"><link rel="manifest" href="./manifest.webmanifest"><meta name="description" content="Una aventura familiar, gratuita y para jugar desde el celular. Descubrí historias, lugares y curiosidades de San Patricio del Chañar.">
 <meta name="application-name" content="VILLA PELÓN">
 <link rel="canonical" href="https://eliasmartinezcultural-glitch.github.io/VILLA-PELON-/">
 <meta property="og:type" content="website">
@@ -629,7 +629,7 @@ button:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visi
 }
 @media(prefers-reduced-motion:reduce){.friend-stage .friend-svg,.mission-bubble{animation:none!important}}
 
-/* V0.29 · La ronda se convierte en un club de mate y aventuras */
+/* V0.30 · La ronda se convierte en un club de mate y aventuras */
 .story-room-welcome{display:flex;align-items:center;gap:12px;padding:13px;margin:12px 0;border-radius:22px;background:linear-gradient(135deg,#d8efcf,#b7dfc6);color:#294d43;box-shadow:0 5px 0 #6c9a79}
 .story-room-welcome-art{display:flex;align-items:end;flex:0 0 112px}.story-room-welcome-art img{width:47px;height:61px;object-fit:contain;margin-right:-10px;filter:drop-shadow(0 3px 1px #52725b55)}
 .story-room-welcome b{font-size:.75rem;letter-spacing:.09em}.story-room-welcome p{font-size:.76rem;line-height:1.4;margin:4px 0 0}
@@ -688,9 +688,92 @@ button:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visi
 /* Ajustes táctiles globales para pantallas pequeñas */
 button{ -webkit-tap-highlight-color:transparent;touch-action:manipulation}
 .screen{scroll-margin-top:12px}
+
+/* V0.30 · MUNDO DE JUEGO FAMILIAR · acabado visual integral */
+:root{--night:#102b36;--deep:#1c4850;--cream:#fff7df;--sand:#f0d8a8;--orange:#ffad59;--green:#cce58e;--ink:#29463f;--blue:#b8e4df;--gold:#ffe18b;--coral:#f28b72;--lav:#d7c3ed}
+html{background:#102b36;scroll-behavior:smooth}
+body{background:radial-gradient(ellipse at 50% 0%,#83b49b 0,#467c70 22%,#28565a 48%,#173b47 76%,#102b36 100%);background-attachment:fixed}
+body:before{opacity:.24;background-image:radial-gradient(#fff7df 1px,transparent 1.5px),radial-gradient(#ffe18b 1px,transparent 1.5px);background-size:31px 31px,67px 67px;background-position:0 0,22px 34px}
+.app{max-width:680px;padding-left:17px;padding-right:17px}
+.bar{height:62px;margin:0 -2px 7px;padding:0 2px}
+.brand{font-size:.72rem;color:#fff2c9;text-shadow:0 2px 5px #173b47}
+.game-stamp{display:block;font-size:.52rem;letter-spacing:.11em;color:#d6e8bb;margin-top:2px}
+.iconbtn{width:46px;height:46px;border-radius:17px;background:linear-gradient(145deg,#588c7b,#27545a);border:2px solid #a7c9a0;box-shadow:0 4px 0 #102d36,0 7px 14px #0b222a66}
+.hero{height:clamp(330px,82vw,410px);margin:0 -17px 20px;padding-top:26px;border-radius:0 0 34px 34px;border:0;border-bottom:9px solid #986443;box-shadow:inset 0 -70px 70px #214d4355,0 12px 28px #0b252b88;background:linear-gradient(180deg,#9bd4d1 0%,#d9e6b8 46%,#e8bd83 100%)}
+.hero:before{background:linear-gradient(180deg,#ffffff00 25%,#fff4cf22 45%,#234d4677 100%)}
+.hero:after{height:17px;opacity:.5;background:repeating-linear-gradient(90deg,#79553a 0 18px,#b17a4c 18px 21px)}
+.sun{width:82px;height:82px;background:#fff0b8;box-shadow:0 0 0 13px #fff5c733,0 0 60px #fff3b5;animation:sunGlow 6s ease-in-out infinite alternate}
+.hills{height:175px;bottom:30px;background:#6d966c;filter:drop-shadow(0 -8px 0 #ffffff22)}
+.hills:after{background:#a9b77d}
+.water{height:180px;width:40%;bottom:-57px;background:repeating-linear-gradient(0deg,#69aaa9 0 8px,#94cec0 8px 11px);border:7px solid #f4e7c5;box-shadow:0 0 0 5px #648b78}
+.trees{bottom:24px}.trees i{width:27px;height:47px;background:#4f8055;box-shadow:inset -5px -3px #315f49,0 4px 0 #76543b}
+.titlewrap{padding:0 12px}.eyebrow{color:#355d52;text-shadow:0 1px #fff8e2}
+.logo{font-size:clamp(3.6rem,17vw,5.6rem);color:#fff7df;text-shadow:0 3px #fff5d9,0 8px #a56c43,0 12px 0 #704b35,0 17px 25px #203e3a99}
+.tagline{color:#294b43;text-shadow:0 1px #fff7dc;font-weight:950}
+.hero-pill{background:#fff6dc;color:#38594a;border:2px solid #fffdf0;box-shadow:0 4px 0 #9c7148}
+.local-pride{background:#f8e9bd;color:#4b674c;border-color:#fff8e2}
+.friend-camp{position:relative;margin:0 -2px 19px;padding:17px 13px 15px;border:2px solid #a8c8a0;border-radius:27px;background:linear-gradient(155deg,#315f57ed,#20474bed);box-shadow:0 7px 0 #102d36,0 14px 25px #071d2466,inset 0 2px #ffffff20}
+.friend-camp-title{color:#fff0c8;font-size:.7rem;letter-spacing:.08em;display:flex;align-items:center;justify-content:center;gap:9px;text-align:center}
+.friend-camp-title span{color:#ffdc86;font-size:1.1rem}
+.friend-cast{gap:9px}
+.friend-card{border-radius:19px!important;background:linear-gradient(155deg,#fff5db,#e8d2a5)!important;border:2px solid #fff9e9!important;box-shadow:0 5px 0 #98724b,0 9px 14px #112c3266!important;padding:9px 7px 11px!important}
+.friend-stage{border-radius:15px!important;background:linear-gradient(160deg,#c4e5d5,#f6dfa9)!important;border:1px solid #fff!important;min-height:112px}
+.friend-svg{filter:drop-shadow(0 5px 3px #425c4355)}
+.friend-card>b{color:#315448;font-size:1rem;letter-spacing:.08em}
+.friend-role{color:#a45d38!important;font-size:.57rem!important;font-weight:1000}
+.friend-card small{color:#586e59!important}
+.friend-quote{color:#39584d!important;font-weight:850}
+.welcome{font-size:.94rem;max-width:390px;color:#f4f0d7}
+.mainbtn{min-height:72px;border-radius:22px;font-size:1.18rem;background:linear-gradient(145deg,#ffe08a,#ffae59 62%,#f18a4c);border:3px solid #fff0c5;box-shadow:0 7px 0 #a95f38,0 13px 23px #0a202966,inset 0 2px #fff8dc}
+.daily-card{border-radius:20px!important;border:2px solid #fff2c9!important;box-shadow:0 6px 0 #9b6942,0 10px 18px #102a3266!important}
+.grid{gap:12px}
+.tile{min-height:104px;border-radius:20px;padding:14px 13px;background:linear-gradient(145deg,#fff5dc,#e8d1a5);border:2px solid #fff9e8;box-shadow:0 6px 0 #99724b,0 10px 18px #102a3266,inset 0 2px #fff!important;transition:transform .13s,filter .13s}
+.tile b{font-size:.9rem;line-height:1.2}.tile small{font-size:.69rem;line-height:1.35;color:#536b5a}
+.tile.green{background:linear-gradient(145deg,#eff7ce,#c4dd91)!important}
+.tile.blue{background:linear-gradient(145deg,#e0f5ed,#a9d8d0)!important}
+.tile.purple{background:linear-gradient(145deg,#f0e5fa,#d0bce5)!important}
+.tile:active{transform:translateY(4px);filter:saturate(1.12);box-shadow:0 2px 0 #99724b!important}
+.screenhead h2{font-size:clamp(1.35rem,5vw,1.8rem);color:#fff3d4}
+.back{width:46px;height:46px;border:2px solid #a7c9a0;background:linear-gradient(145deg,#588c7b,#27545a);box-shadow:0 4px 0 #102d36}
+.lead{font-size:.93rem;line-height:1.55;color:#e6eed8}
+.card,.story-room-card{border-radius:24px;box-shadow:0 7px 0 #99724b,0 13px 22px #0b252b66,inset 0 2px #fff}
+.action{min-height:54px;border-radius:17px;font-size:.92rem}
+.answer{min-height:66px;border-radius:17px;font-size:1rem;padding:15px 16px}
+.zone{min-height:82px}
+.story-room-banner,.story-room-welcome{border-radius:22px;box-shadow:0 6px 0 #142f34,0 12px 20px #071c2266}
+.story-room-card{padding:clamp(16px,4vw,24px)}
+.story-room-dialogue{gap:12px}
+.story-line{border-radius:19px;box-shadow:0 4px 0 #b69a6d}
+.story-room-fact{border-radius:18px;border:2px solid #d6c394;background:linear-gradient(145deg,#e8f1ce,#d2e2b1)}
+.story-room-mate{border-radius:20px}
+.footer-action{min-height:50px;border-radius:16px}
+.foot{color:#d6e7d5}
+button:focus-visible{outline:3px solid #ffe18b;outline-offset:4px}
+@media(max-width:390px){
+ .app{padding-left:13px;padding-right:13px}
+ .hero{margin-left:-13px;margin-right:-13px;height:340px}
+ .friend-camp{padding:13px 8px}
+ .friend-cast{gap:6px}
+ .friend-card{padding:7px 5px 9px!important}
+ .friend-stage{min-height:94px}
+ .friend-role{font-size:.51rem!important}
+ .tile{min-height:96px;padding:11px}
+ .tile b{font-size:.83rem}
+ .grid{gap:9px}
+}
+@media(min-width:560px){
+ .app{padding-left:24px;padding-right:24px}
+ .hero{margin-left:-24px;margin-right:-24px}
+ .friend-camp{padding:20px}
+ .friend-cast{gap:14px}
+ .friend-stage{min-height:145px}
+ .tile{min-height:112px}
+}
+@media(prefers-reduced-motion:reduce){.sun,.mainbtn:before,.screen{animation:none!important}}
+
 </style></head>
 <body><main class="app">
-<header class="bar"><div class="brand">VILLA PELÓN <span class="game-stamp">VERSIÓN 0.27 · LA PANDILLA COBRA VIDA</span></div><div class="header-actions"><button class="iconbtn musicbtn" id="musicToggle" aria-label="Activar música" title="Música de fondo">♫</button><button class="iconbtn" id="settingsOpen" aria-label="Ajustes">⚙️</button></div></header>
+<header class="bar"><div class="brand">VILLA PELÓN <span class="game-stamp">VERSIÓN 0.30 · MUNDO DE AVENTURA</span></div><div class="header-actions"><button class="iconbtn musicbtn" id="musicToggle" aria-label="Activar música" title="Música de fondo">♫</button><button class="iconbtn" id="settingsOpen" aria-label="Ajustes">⚙️</button></div></header>
 <section id="home" class="screen active">
 <div class="hero"><div class="sun"></div><div class="hills"></div><div class="water"></div><div class="trees"><i></i><i></i><i></i><i></i><i></i></div><div class="titlewrap"><div class="eyebrow" data-t="eyebrow">UNA AVENTURA EN EL VALLE</div><h1 class="logo">VILLA<br>PELÓN</h1><p class="tagline" data-t="tagline">Un valle para explorar, historias para compartir.</p><span class="hero-pill" data-t="pill">🎒 JUGAMOS EN FAMILIA</span><span class="hero-pill local-pride">✦ UNA AVENTURA BIEN CHAÑARENSE ✦</span></div></div><section class="friend-camp" aria-label="Personajes de Villa Pelón"><div class="friend-camp-title"><span>✦</span><b>¡CONOCÉ A LA PANDILLA DEL VALLE!</b><span>✦</span></div><div class="friend-cast"><article class="friend-card friend-cusi" aria-label="Rulo: cuisito explorador de cuerpo redondo y orejas pequeñas"><div class="friend-stage"><span class="friend-level">01 · EXPLORAR</span><span class="friend-spark">✦</span><img class="friend-svg" src="./assets/cusi.svg" alt="Rulo, cuisito explorador de pelaje miel, panza crema y pañuelo coral" loading="eager" decoding="async"></div><b>RULO</b><span class="friend-role">EL BUSCADOR DE HUELLAS</span><small>Curioso · paciente · valiente</small><p class="friend-quote">«¡Seguí esas huellitas!»</p></article><article class="friend-card friend-lechu" aria-label="Uma: pichoncita de lechuza de ojos grandes y plumitas suaves"><div class="friend-stage"><span class="friend-level">02 · OBSERVAR</span><span class="friend-spark">✦</span><img class="friend-svg" src="./assets/lechu.svg" alt="Uma, pichoncita de lechuza canela con ojos grandes" loading="eager" decoding="async"></div><b>UMA</b><span class="friend-role">LECHUZA · OJOS CURIOSOS</span><small>Atento · alerta · compañero</small><p class="friend-quote">«¡Mirá bien, hay algo ahí!»</p></article><article class="friend-card friend-zori" aria-label="Kiko: zorrinito blanco y negro de cola esponjosa"><div class="friend-stage"><span class="friend-level">03 · CULTIVAR</span><span class="friend-spark">✦</span><img class="friend-svg" src="./assets/zori.svg" alt="Kiko, zorrinito blanco y negro con cola esponjosa" loading="eager" decoding="async"></div><b>KIKO</b><span class="friend-role">EL INVENTOR DE IDEAS</span><small>Creativa · paciente · generosa</small><p class="friend-quote">«¡Cada cosa tiene su historia!»</p></article></section>
 <section class="friend-atlas" aria-labelledby="friendAtlasHeading">
@@ -738,9 +821,9 @@ button{ -webkit-tap-highlight-color:transparent;touch-action:manipulation}
 <section id="expedition" class="screen"><div class="screenhead"><button class="back" data-home>←</button><h2 data-t="expedition">Explorar el valle</h2></div><p class="lead" data-t="expeditionLead">Cada rincón guarda una historia. Elegí una huella para empezar.</p><div id="zoneList" class="zone-list"></div><button class="action alt" data-screen="curiosities" data-t="surpriseExplore">SORPRENDERME CON UN DATO</button></section><section id="collection" class="screen"><div class="screenhead"><button class="back" data-home>←</button><h2 data-t="collection">Mis descubrimientos</h2></div><p class="lead" data-t="collectionLead">¡Mirá todo lo que aprendiste!</p><article class="card"><div class="kicker" data-t="yourProgress">TU PROGRESO</div><h3 id="score">0</h3><div class="progress"><span id="progressBar"></span></div><p id="progressText"></p></article><div class="stat-grid"><div class="stat"><b id="statFacts">0</b><small data-t="statFacts">DATOS</small></div><div class="stat"><b id="statQuiz">0</b><small data-t="statQuiz">ACIERTOS</small></div><div class="stat"><b id="statRounds">0</b><small data-t="statRounds">JUGADAS</small></div><div class="stat"><b id="statPoints">0</b><small data-t="statPointsLabel">PUNTOS</small></div></div><div id="localBadges" class="local-badges" aria-live="polite"></div><div id="collectionList"></div><button class="action" data-screen="curiosities" data-t="discoverMore">¡DESCUBRIR MÁS!</button></section>
 <section id="settings" class="screen"><div class="screenhead"><button class="back" data-home>←</button><h2 data-t="settingsTitle">Ajustes</h2></div><p class="lead" data-t="settingsLead">Prepará el juego para tu familia.</p><article class="card"><div class="settingrow"><label for="language" data-t="languageLabel">Idioma</label><select id="language"><option value="es">🇦🇷 Español</option><option value="en">🇬🇧 English</option><option value="pt">🇧🇷 Português</option><option value="fr">🇫🇷 Français</option></select></div><div class="settingrow"><label for="sound" data-t="soundLabel">Efectos del juego</label><select id="sound"><option value="on" data-t="on">Activados</option><option value="off" data-t="off">Desactivados</option></select></div><div class="settingrow"><label for="musicSetting" data-t="musicLabel">Música de fondo</label><select id="musicSetting"><option value="on" data-t="musicOn">Activada</option><option value="off" data-t="musicOff">Silencio</option></select></div><div class="settingrow volume-row"><label for="musicVolume">🔉 Volumen de música <output id="musicVolumeValue">45%</output></label><input id="musicVolume" type="range" min="0" max="100" step="1" value="45" aria-label="Volumen de música"></div><div class="settingrow"><label for="textSize" data-t="textSizeLabel">Tamaño de texto</label><select id="textSize"><option value="normal" data-t="textNormal">Normal</option><option value="large" data-t="textLarge">Grande</option></select></div><div class="settingrow"><label for="contrastMode" data-t="contrastLabel">Contraste</label><select id="contrastMode"><option value="normal" data-t="contrastNormal">Estándar</option><option value="high" data-t="contrastHigh">Alto contraste</option></select></div><p class="source" data-t="settingsNote">El progreso queda guardado en este dispositivo. No pedimos cuentas ni datos personales.</p></article><button class="action" data-home data-t="saveSettings">¡LISTO!</button><button class="action alt" id="shareGame" data-t="shareGame">COMPARTIR EL JUEGO ↗</button><button class="action" type="button" data-share="whatsapp">🟢 ENVIAR POR WHATSAPP</button><button class="action alt" type="button" data-share="copy">🔗 COPIAR ENLACE</button><button class="action danger" id="resetProgress" data-t="resetProgress">BORRAR MI PROGRESO</button></section>
 <section id="credits" class="screen"><div class="screenhead"><button class="back" data-home aria-label="Inicio">⌂</button><h2>Créditos</h2></div><p class="lead">Una aventura hecha para celebrar el lugar que compartimos.</p><article class="credits-card"><div class="bigemoji">🌿</div><div class="credit-line"><b>IDEA, DIRECCIÓN Y DESARROLLO</b>Elías Martínez</div><div class="credit-line"><b>PRODUCCIÓN</b>Ocarina Producciones</div><div class="credit-line"><b>PROPÓSITO</b>Un videojuego familiar, gratuito y accesible para descubrir San Patricio del Chañar.</div><div class="credit-line"><b>CONTENIDOS Y DOCUMENTACIÓN</b>Fuentes históricas, institucionales y periodísticas identificadas en cada ficha y desafío. La información se presenta con atribución y fecha cuando corresponde.</div><div class="credit-line"><b>IMÁGENES</b>Municipalidad de San Patricio del Chañar y fotografía publicada por LM Neuquén. Las imágenes conservan sus atribuciones de origen.</div><div class="credit-line"><b>MÚSICA Y SONIDO</b>Melodía instrumental original generada en el navegador para esta experiencia.</div><div class="credit-line"><b>TECNOLOGÍA</b>HTML, CSS y JavaScript · GitHub Pages. Sin cuentas, sin cobros y sin recopilar datos personales.</div></article><div class="credits-signature">Un proyecto independiente para jugar, aprender y compartir.<strong>VILLA PELÓN</strong>San Patricio del Chañar · Neuquén</div><button class="action" data-share="whatsapp">🟢 COMPARTIR ESTA AVENTURA</button><button class="action alt" data-home>VOLVER AL JUEGO</button></section>
-<footer class="foot">VILLA PELÓN · VERSIÓN 0.29 · <span data-t="footerLine">Historias para descubrir en familia.</span></footer>
+<footer class="foot">VILLA PELÓN · VERSIÓN 0.30 · <span data-t="footerLine">Historias para descubrir en familia.</span></footer>
 </main><div class="toast" id="toast" role="status"></div>
-<script src="./core.js?v=0.29"></script><script>
+<script src="./core.js?v=0.30"></script><script>
 const localStorage=window.VillaCore.storage;
 const facts=[
 {id:"founding",emoji:"📅",cat:{es:"HISTORIA",en:"HISTORY",pt:"HISTÓRIA",fr:"HISTOIRE"},title:{es:"Una fecha para recordar",en:"A date to remember",pt:"Uma data para lembrar",fr:"Une date à retenir"},body:{es:"La Carta Orgánica Municipal reconoce el 21 de mayo de 1973 como fecha de fundación de San Patricio del Chañar. Es la fecha institucional: la historia del territorio y de quienes lo habitaron viene de mucho antes.",en:"The Municipal Charter recognizes May 21, 1973 as the founding date of San Patricio del Chañar. This is the official civic date; the territory's human history goes back much further.",pt:"A Carta Orgânica Municipal reconhece 21 de maio de 1973 como data de fundação de San Patricio del Chañar. É a data institucional; a história humana do território é muito anterior.",fr:"La Charte municipale reconnaît le 21 mai 1973 comme date de fondation de San Patricio del Chañar. C'est la date institutionnelle ; l'histoire humaine du territoire est bien plus ancienne."},source:"Carta Orgánica Municipal · art. 2",url:"https://boficial.neuquen.gov.ar/Boletines/bo04021302862a.pdf#page=3"},
@@ -988,7 +1071,7 @@ function applyLanguage(){document.documentElement.lang=lang;applyAccessibility()
 $("#musicVolume").addEventListener("input",e=>setMusicVolume(e.target.value));$("#language").addEventListener("change",e=>{lang=e.target.value;localStorage.setItem("vp-lang",lang);applyLanguage()});$("#sound").addEventListener("change",e=>{sound=e.target.value;localStorage.setItem("vp-sound",sound);if(sound==="on")beep()});$("#musicSetting").addEventListener("change",e=>setMusic(e.target.value));$("#musicToggle").addEventListener("click",()=>setMusic(music==="on"?"off":"on"));document.addEventListener("pointerdown",()=>{if(music==="on")startAmbientMusic()},{once:true});applyLanguage();renderFriendAtlas();updateMusicButton();
 if("serviceWorker" in navigator && location.protocol!=="file:"){window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js",{updateViaCache:"none"}).then(reg=>reg.update()).catch(()=>{}))}
 
-/* V0.29 · Comedia de aventuras chañarenses alrededor del mate */
+/* V0.30 · Comedia de aventuras chañarenses alrededor del mate */
 const storyRoomIds=["founding","dam","damyear","orchard","tratayen","reservoir","chañar-name","first-fruit","japanese-colony"];
 let storyRoomIndex=0,storyRoomJokeIndex=0;
 const storyRoomScripts={
