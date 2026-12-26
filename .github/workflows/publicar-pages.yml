@@ -58,7 +58,7 @@ jobs:
           if (!html.includes('animation:none!important') || !html.includes('party-dialogue')) throw new Error('Falta el acabado estático y los cuadros de diálogo.');
           if (!html.includes('function partyText(key)') || !html.includes('NUEVA PANDILLA') || !html.includes('Cusi')) throw new Error('Falta la identidad y las voces de la pandilla 0.25.');
           if (!html.includes('id="friendAtlas"') || !html.includes('const friendDossiers=') || !html.includes('function renderFriendAtlas()')) throw new Error('Faltan las fichas ilustradas y localizadas de la pandilla.');
-          if (!html.includes('MAMÍFERO · PREÁ') || !html.includes('AVE · CORUJA') || !html.includes('MAMMAL · SKUNK') || !html.includes('friend-species')) throw new Error('Falta la identidad de especie de Cusi, Lechu o Zori.');
+          if (!html.includes('MAMÍFERO · CUIS') || !html.includes('AVE · LECHUZA') || !html.includes('MAMÍFERO · ZORRINO') || !html.includes('friend-species')) throw new Error('Falta la identidad de especie de Cusi, Lechu o Zori.');
           if (!html.includes('Cusi es un cuisito') || !html.includes('Lechu es una lechucita') || !html.includes('Zori es un zorrinito')) throw new Error('Faltan las descripciones de la nueva pandilla.');
           if (!html.includes('friend-file-art') || !html.includes('friend-file-quote') || !html.includes('animation:none!important')) throw new Error('Falta el acabado estático del atlas de personajes.');
           if (!html.includes('id="quizStoryPanel"') || !html.includes('id="pictureStoryPanel"') || !html.includes('function nextLocalStory')) throw new Error('Falta la capa de historias dentro de las partidas.');
@@ -77,7 +77,7 @@ jobs:
           if (!playable.every(q => q.options.length === 4 && q.options.filter(o => o.correct).length === 1 && q.options.every(o => o.feedback && o.feedback.trim()))) throw new Error('El banco tiene preguntas incompletas.');
           console.log('Ley familiar: ' + playable.length + ' preguntas aprobadas.');
           const sw = fs.readFileSync('sw.js', 'utf8');
-          if (!sw.includes('villa-pelon-shell-v025')) throw new Error('La caché no corresponde a 0.24.');
+          if (!sw.includes('villa-pelon-shell-v025')) throw new Error('La caché no corresponde a 0.25.');
           NODE
 
       - name: Configurar GitHub Pages
