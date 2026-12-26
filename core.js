@@ -1,4 +1,4 @@
-/* VILLA PELÓN · núcleo local 0.7 */
+/* VILLA PELÓN · núcleo local 0.9 */
 (function(){
 "use strict";
 const storage={
@@ -21,5 +21,5 @@ function dailyShuffle(list,date){return shuffle(list,dateSeed(date))}
 function validate(content){
  const ids=content.map(x=>x.id);return {facts:content.length,uniqueIds:new Set(ids).size===ids.length,missingIds:ids.filter(x=>!x)};
 }
-window.VillaCore=Object.freeze({storage,shuffle,dailyShuffle,dateSeed,validate,version:"0.7"});
+window.VillaCore=Object.freeze({storage,shuffle,dailyShuffle,dateSeed,validate,version:"0.9"});
 })();
