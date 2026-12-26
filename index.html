@@ -1870,6 +1870,122 @@ button{touch-action:manipulation}
 #credits .credits-explainer b{color:#ffe0a0}
 @media(max-width:370px){#home .footer-actions{grid-template-columns:1fr}#home .footer-action{min-height:54px}}
 
+
+/* VILLA PELÓN · microdetalle visual global 1.10 — solo CSS; estructura y lógica intactas */
+:root{
+ --vp-glass: #fff8e51c;
+ --vp-line: #fff4d477;
+ --vp-deep-shadow: #0b202477;
+ --vp-warm-glow: #ffdf9b55;
+}
+body{
+ background-image:
+  radial-gradient(ellipse at 14% 24%,#e7c98b12 0 1px,transparent 2px),
+  radial-gradient(ellipse at 84% 66%,#d9f0d222 0 1px,transparent 2px),
+  radial-gradient(ellipse at 50% 8%,#fff4d91c,transparent 38%),
+  repeating-linear-gradient(115deg,#ffffff05 0 1px,transparent 1px 8px);
+ background-size:37px 41px,53px 57px,auto,auto;
+}
+.screen.active{
+ text-shadow:0 1px 0 #102a3022;
+}
+.screenhead h2{
+ text-shadow:0 2px 0 #102a3055,0 5px 16px #07191b44;
+}
+.screenhead .back{
+ box-shadow:0 4px 0 #142e32,0 8px 15px #07191b55,inset 0 1px 0 #ffffff55;
+}
+.lead,.welcome{
+ text-shadow:0 2px 8px #102a3044;
+}
+.card,.credits-card,.story-room-card,.settings-card,.friend-camp,.friend-atlas{
+ background-blend-mode:normal;
+ box-shadow:0 7px 0 #98744b,0 15px 27px #07191b66,inset 0 2px 0 #ffffffd9;
+}
+.card h3,.story-room-card h3{
+ text-shadow:0 1px 0 #ffffffaa;
+}
+.kicker,.section-ribbon{
+ text-shadow:0 2px 5px #102a3066;
+}
+.tile,.zone,.local-badge,.stat,.collectionitem,.postcard,.picture-choice{
+ box-shadow:0 5px 0 #102a30,0 10px 19px #07191b55,inset 0 1px 0 #ffffff77;
+}
+.tile,.zone,.answer,.picture-choice,.local-badge,.postcard,.stat{
+ background-blend-mode:soft-light,normal;
+}
+.tile small,.zone small,.local-badge small,.stat small{
+ text-shadow:0 1px 0 #ffffff66;
+}
+.answer,.picture-choice{
+ text-shadow:0 1px 0 #ffffff99;
+}
+.answer.good,.picture-choice.good{
+ box-shadow:0 4px 0 #6c874b,0 8px 15px #07191b33,inset 0 1px 0 #ffffffbb;
+}
+.answer.bad,.picture-choice.bad{
+ box-shadow:0 4px 0 #a15e42,0 8px 15px #07191b33,inset 0 1px 0 #ffffffbb;
+}
+.action,.restart-btn,.mainbtn,.footer-action,.story-room-controls button,.quiz-tools button{
+ text-shadow:0 1px 0 #ffffff55;
+ box-shadow:0 5px 0 #9d5734,0 10px 19px #07191b55,inset 0 1px 0 #ffffff99;
+}
+.action.alt{
+ box-shadow:0 5px 0 #36553d,0 10px 19px #07191b55,inset 0 1px 0 #ffffff66;
+}
+.progress{
+ border:1px solid #ffffff3d;
+ box-shadow:inset 0 2px 5px #07191b55,0 1px 0 #ffffff22;
+}
+.progress span{
+ box-shadow:inset 0 2px 0 #ffffff77,0 0 12px #d6e69c55;
+}
+.game-progress,.counter,.local-stamp{
+ text-shadow:0 2px 5px #07191b77;
+}
+.postcard img{
+ filter:saturate(1.1) contrast(1.04);
+}
+.postcard figcaption{
+ text-shadow:0 2px 2px #102a30,0 4px 9px #102a30aa;
+}
+.story-line-copy{
+ border:1px solid #fff8e5;
+ box-shadow:0 4px 0 #c5ad7d,0 8px 14px #102a3022,inset 0 1px 0 #ffffff;
+}
+.story-line-copy b{
+ text-shadow:0 1px 0 #ffffff;
+}
+.story-room-fact,.game-share-panel,.game-about,.credits-signature{
+ box-shadow:0 6px 0 #102a30,0 12px 22px #07191b55,inset 0 1px 0 #ffffff44;
+}
+.settingrow{
+ text-shadow:0 1px 0 #102a3022;
+}
+.settingrow select{
+ box-shadow:inset 0 1px 0 #ffffff,0 3px 0 #b99e70;
+}
+.iconbtn,.musicbtn,.back{
+ box-shadow:0 4px 0 #142e32,0 8px 16px #07191b55,inset 0 1px 0 #ffffff55;
+}
+.toast{
+ border-color:#fff8e5;
+ box-shadow:0 5px 0 #98744b,0 12px 24px #07191b66,inset 0 1px 0 #ffffff;
+}
+@media(hover:hover){
+ .tile:hover,.zone:hover,.picture-choice:hover,.postcard:hover{
+  filter:brightness(1.045) saturate(1.04);
+ }
+ .action:hover,.restart-btn:hover,.footer-action:hover{
+  filter:brightness(1.06) saturate(1.04);
+ }
+}
+@media(prefers-reduced-motion:reduce){
+ .tile,.zone,.picture-choice,.postcard,.action,.restart-btn,.footer-action{
+  transition:none!important;
+ }
+}
+
 </style></head>
 <body><main class="app">
 <header class="bar"><div class="brand">VILLA PELÓN <span class="game-stamp">JUEGO 0.41 · PRESENTACIÓN 1.08</span></div><div class="header-actions"><button class="iconbtn musicbtn" id="musicToggle" aria-label="Activar música" title="Música de fondo">♫</button><button class="iconbtn" id="settingsOpen" aria-label="Ajustes">⚙️</button></div></header>
