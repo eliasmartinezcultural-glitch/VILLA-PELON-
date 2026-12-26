@@ -40,7 +40,7 @@ jobs:
           node <<'NODE'
           const fs = require('fs');
           const html = fs.readFileSync('index.html', 'utf8');
-          const scripts = [...html.matchAll(/<script\\b[^>]*>([\\s\\S]*?)<\\/script>/gi)].map(m => m[1]).filter(x => x.trim());
+          const scripts = [...html.matchAll(/<script[^>]*>([\s\S]*?)<\/script>/gi)].map(m => m[1]).filter(x => x.trim());
           if (!scripts.length) throw new Error('No se encontró JavaScript integrado.');
           scripts.forEach((code, i) => { new Function(code); console.log('JavaScript integrado ' + (i + 1) + ': sintaxis correcta'); });
           if (!html.includes('name="app-version" content="0.41"') || !html.includes('presentation-version" content="1.09"')) throw new Error('Versiones de juego o presentación incorrectas.');
