@@ -2,14 +2,25 @@
 
 Videojuego web familiar, móvil y gratuito para descubrir San Patricio del Chañar, Neuquén.
 
+## Versión 0.15 — créditos, difusión y terminación
+
+- Se incorpora una pantalla de créditos con identificación de idea, dirección y desarrollo (Elías Martínez), producción (Ocarina Producciones), fuentes de contenido, atribuciones visuales, música y tecnología.
+- Se incorpora difusión directa por WhatsApp con un mensaje breve, enlace canónico y apertura de WhatsApp o WhatsApp Web.
+- Se agrega la acción para copiar el texto y el enlace, con alternativa compatible cuando el portapapeles moderno no está disponible.
+- Se agrega la API de compartir del dispositivo cuando el navegador la admite.
+- Se incorporan metadatos Open Graph y Twitter para que los enlaces puedan mostrar título, descripción e imagen de vista previa en aplicaciones compatibles.
+- Se unifica la URL pública canónica para evitar compartir enlaces con parámetros o anclas.
+- Se actualiza la caché offline y el versionado de recursos sin modificar ni borrar el progreso guardado.
+- Se conserva la ley editorial familiar, la navegación, los modos de juego, los cuatro idiomas y las opciones de accesibilidad.
+
 ## Versión 0.14 — Navegación confiable y recompensas de juego
 
 - Se unifica la navegación con delegación de eventos: todos los botones de inicio, volver y cambiar de sección comparten un único sistema y también funcionan en elementos creados dinámicamente.
 - Cada destino se valida antes de abrirse; si falta una pantalla, el juego informa y ofrece volver al inicio en lugar de dejar al jugador sin respuesta.
 - Se eliminan los listeners duplicados de volver al menú.
-- Se fuerza la actualización del núcleo JavaScript con una URL versionada y una estrategia de red primero con caché de respaldo, evitando que un service worker conserve código antiguo que deje la interfaz sin interacciones.
-- Se actualiza la caché offline a v014 y se conserva el progreso local.
-- El minijuego visual ahora suma 50 estrellas por acierto y las incorpora al total acumulado.
+- Se fuerza la actualización del núcleo JavaScript con una URL versionada y una estrategia de red primero con caché de respaldo.
+- Se actualiza la caché offline y se conserva el progreso local.
+- El minijuego visual suma 50 estrellas por acierto y las incorpora al total acumulado.
 - Se unifica el nombre del modo de actualidad como **Novedades del Chañar** dentro de la partida.
 
 ## Versión 0.13 — Juego amable para todas las edades
