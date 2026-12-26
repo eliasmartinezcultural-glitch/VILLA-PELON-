@@ -244,3 +244,13 @@ Sitio estático con HTML, CSS y JavaScript; publicación prevista en GitHub Page
 - Se refuerza la presentación móvil con tarjetas de diálogo, retratos, botones táctiles, jerarquía visual y ajustes para pantallas angostas.
 - Se corrigen validaciones de publicación que aún exigían nombres y rótulos de una versión anterior de la pandilla.
 - Se actualizan el núcleo y la caché offline a 0.28. El progreso local se conserva.
+
+
+## Versión 0.29 — El club del mate y las aventuras
+
+- La sección independiente se transforma en **El club del mate y las historias**: nueve escenas dialogadas y humorísticas sobre historia, agua, producción, territorio y memoria local.
+- Rulo, Uma y Kiko tienen intervenciones propias, remates y pequeñas aventuras. El tono es familiar, amable y chañarense.
+- Se suma un botón de **Otra ocurrencia**, con 15 comentarios cortos sobre mateadas, meriendas, expediciones y disparates cotidianos.
+- Las escenas distinguen ficción humorística de datos documentados; cada dato conserva su texto factual y enlace a la fuente.
+- El diálogo extendido está en español; los textos factuales siguen disponibles en los cuatro idiomas ya soportados.
+- Se actualiza la caché offline y la versión del núcleo a 0.29.
