@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#173a58"><meta name="app-version" content="0.37"><meta name="apple-mobile-web-app-capable" content="yes"><link rel="manifest" href="./manifest.webmanifest"><meta name="description" content="Una aventura familiar, gratuita y para jugar desde el celular. Descubrí historias, lugares y curiosidades de San Patricio del Chañar.">
+<meta name="theme-color" content="#173a58"><meta name="app-version" content="0.38"><meta name="apple-mobile-web-app-capable" content="yes"><link rel="manifest" href="./manifest.webmanifest"><meta name="description" content="Una aventura familiar, gratuita y para jugar desde el celular. Descubrí historias, lugares y curiosidades de San Patricio del Chañar.">
 <meta name="application-name" content="VILLA PELÓN">
 <link rel="canonical" href="https://eliasmartinezcultural-glitch.github.io/VILLA-PELON-/">
 <meta property="og:type" content="website">
@@ -898,7 +898,7 @@ button:focus-visible{outline:3px solid #ffe18b!important;outline-offset:4px!impo
 body.large-text #answers .answer{font-size:1.12rem!important;line-height:1.5!important;min-height:74px!important}
 
 
-/* V0.37 · inicio compacto: el juego primero, el contenido a elección */
+/* V0.38 · inicio compacto: el juego primero, el contenido a elección */
 .home-fold{margin:12px 0;border:1px solid #91ad86;border-radius:18px;background:linear-gradient(145deg,#31584f,#23433f);box-shadow:0 5px 0 #102a30;overflow:hidden}
 .home-fold>summary{list-style:none;display:flex;align-items:center;gap:12px;min-height:66px;padding:12px 14px;color:#fff2d6;cursor:pointer;user-select:none}
 .home-fold>summary::-webkit-details-marker{display:none}
@@ -920,12 +920,101 @@ body.large-text #answers .answer{font-size:1.12rem!important;line-height:1.5!imp
 #home .more-link{margin:9px auto 4px}
 @media(max-width:380px){#home .hero{height:220px}.home-fold>summary{min-height:62px;padding:10px 12px}}
 
-/* V0.37 · modos secundarios agrupados en un solo menú */
+/* V0.38 · modos secundarios agrupados en un solo menú */
 #more .more-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
 @media(max-width:360px){#more .more-grid{grid-template-columns:1fr}}
+
+/* V0.38 · MOBILE FIRST: lectura, tacto y ancho seguro en todo el juego */
+html{width:100%;max-width:100%;overflow-x:hidden;overscroll-behavior-x:none}
+body{width:100%;max-width:100%;overflow-x:hidden}
+.app{width:100%;max-width:640px;min-width:0;margin-inline:auto;padding-left:max(14px,env(safe-area-inset-left));padding-right:max(14px,env(safe-area-inset-right));padding-bottom:calc(22px + env(safe-area-inset-bottom))}
+.screen,.screen>*{min-width:0;max-width:100%}
+img,svg,video,audio,canvas{max-width:100%}
+button,select,input,textarea{font:inherit}
+button{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+button:not(.iconbtn){min-width:0;max-width:100%}
+button:disabled{cursor:default}
+p,h1,h2,h3,h4,small,b,strong,a,figcaption{overflow-wrap:anywhere}
+.card,.story-room-card,.credits-card,.settings-card,.friend-camp,.friend-atlas,.home-fold{min-width:0;max-width:100%}
+.grid,.more-grid,.zone-list,.answers,.picture-choices,.postcard-grid,.friend-cast{min-width:0}
+.grid>* ,.more-grid>*,.zone-list>*,.answers>*,.picture-choices>*,.postcard-grid>*{min-width:0}
+#home .hero{height:clamp(198px,58vw,252px);margin-top:0;margin-bottom:10px}
+#home .logo{font-size:clamp(3.15rem,15vw,4.7rem);margin:10px 0}
+#home .tagline{font-size:clamp(.76rem,3.5vw,.9rem)}
+#home .welcome{font-size:.88rem;line-height:1.4;margin:7px auto 10px}
+#home .mainbtn{min-height:56px}
+#home .daily-card{min-height:68px;gap:8px;padding:10px 11px}
+#home .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+#home .tile{min-height:80px;padding:9px}
+.home-fold>summary{min-height:60px}
+.screenhead{min-width:0;gap:9px}
+.screenhead h2{min-width:0;overflow-wrap:anywhere}
+.back,.iconbtn{flex:0 0 44px;width:44px;height:44px;min-height:44px}
+.action,.restart-btn,.footer-action,.story-room-controls button,.story-actions button,.story-mini-open{min-height:48px}
+#answers{grid-template-columns:minmax(0,1fr)}
+#answers .answer{min-height:62px}
+.picture-choices{grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}
+.picture-choice{min-width:0;min-height:96px;padding:8px 4px}
+.picture-choice .pic{font-size:clamp(2rem,10vw,2.8rem)}
+.picture-choice small{font-size:clamp(.62rem,2.7vw,.75rem);overflow-wrap:anywhere}
+.story-line{min-width:0;max-width:100%}
+.story-line-copy{min-width:0;overflow-wrap:anywhere}
+.story-line img{flex:0 0 54px;width:54px;height:54px;object-fit:contain}
+.story-room-controls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.story-room-controls button{min-width:0;white-space:normal}
+.settingrow{min-width:0;flex-wrap:wrap}
+.settingrow label{min-width:0}
+.settingrow select{min-width:0;max-width:55%}
+.volume-row input{min-height:36px}
+.toast{width:max-content;max-width:calc(100vw - 28px);white-space:normal;text-align:center;line-height:1.35;bottom:calc(14px + env(safe-area-inset-bottom))}
+@media(max-width:420px){
+ .app{padding-left:13px;padding-right:13px}
+ .bar{height:54px}
+ .brand{max-width:calc(100% - 104px);font-size:.64rem;letter-spacing:.07em}
+ .game-stamp{font-size:.46rem;letter-spacing:.06em}
+ #home .hero{margin-left:-13px;margin-right:-13px;border-radius:0 0 22px 22px}
+ #home .hero-pill{font-size:.59rem;padding:6px 9px;margin-top:8px}
+ #home .local-pride{display:none}
+ #home .tile{min-height:78px}
+ #home .tile b{font-size:.79rem}
+ #home .tile small{font-size:.64rem;line-height:1.25}
+ .card{padding:15px 12px}
+ .picture-choice{border-radius:15px;min-height:90px}
+ .picture-choice .pic{font-size:2.15rem}
+ .story-room-card{padding:13px 10px}
+ .story-line{gap:7px;align-items:flex-end}
+ .story-line img{flex-basis:48px;width:48px;height:48px}
+ .story-line-copy{padding:9px}
+ .story-line-copy p{font-size:.82rem;line-height:1.42}
+ .story-room-controls button{font-size:.72rem;padding:9px 6px}
+ .stat-grid{gap:6px}
+ .stat{padding:10px 4px}
+}
+@media(max-width:350px){
+ .app{padding-left:11px;padding-right:11px}
+ .brand{font-size:.58rem}
+ #home .hero{height:194px}
+ #home .logo{font-size:3.05rem}
+ #home .tile{padding:8px;min-height:76px}
+ #home .tile b{font-size:.74rem}
+ #home .tile small{font-size:.6rem}
+ .picture-choices{gap:5px}
+ .picture-choice .pic{font-size:1.9rem}
+ .picture-choice small{font-size:.58rem}
+ .screenhead h2{font-size:1.2rem}
+}
+@media(min-width:600px){
+ .app{padding-left:22px;padding-right:22px}
+ #home .hero{height:270px}
+}
+@media(prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}
+ *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+}
+
 </style></head>
 <body><main class="app">
-<header class="bar"><div class="brand">VILLA PELÓN <span class="game-stamp">VERSIÓN 0.37 · INICIO COMPACTO</span></div><div class="header-actions"><button class="iconbtn musicbtn" id="musicToggle" aria-label="Activar música" title="Música de fondo">♫</button><button class="iconbtn" id="settingsOpen" aria-label="Ajustes">⚙️</button></div></header>
+<header class="bar"><div class="brand">VILLA PELÓN <span class="game-stamp">VERSIÓN 0.38 · INICIO COMPACTO</span></div><div class="header-actions"><button class="iconbtn musicbtn" id="musicToggle" aria-label="Activar música" title="Música de fondo">♫</button><button class="iconbtn" id="settingsOpen" aria-label="Ajustes">⚙️</button></div></header>
 <section id="home" class="screen active">
 <div class="hero"><div class="sun"></div><div class="hills"></div><div class="water"></div><div class="trees"><i></i><i></i><i></i><i></i><i></i></div><div class="titlewrap"><div class="eyebrow" data-t="eyebrow">UNA AVENTURA EN EL VALLE</div><h1 class="logo">VILLA<br>PELÓN</h1><p class="tagline" data-t="tagline">Un valle para explorar, historias para compartir.</p><span class="hero-pill" data-t="pill">🎒 JUGAMOS EN FAMILIA</span><span class="hero-pill local-pride">✦ UNA AVENTURA BIEN CHAÑARENSE ✦</span></div></div>
 <p class="welcome" data-t="welcome">Explorá. Reíte. Aprendé algo nuevo. ¡Cada partida es una sorpresa!</p>
@@ -983,7 +1072,7 @@ body.large-text #answers .answer{font-size:1.12rem!important;line-height:1.5!imp
 <section id="expedition" class="screen"><div class="screenhead"><button class="back" data-home>←</button><h2 data-t="expedition">Explorar el valle</h2></div><p class="lead" data-t="expeditionLead">Cada rincón guarda una historia. Elegí una huella para empezar.</p><div id="zoneList" class="zone-list"></div><button class="action alt" data-screen="curiosities" data-t="surpriseExplore">SORPRENDERME CON UN DATO</button></section><section id="collection" class="screen"><div class="screenhead"><button class="back" data-home>←</button><h2 data-t="collection">Mis descubrimientos</h2></div><p class="lead" data-t="collectionLead">¡Mirá todo lo que aprendiste!</p><article class="card"><div class="kicker" data-t="yourProgress">TU PROGRESO</div><h3 id="score">0</h3><div class="progress"><span id="progressBar"></span></div><p id="progressText"></p></article><div class="stat-grid"><div class="stat"><b id="statFacts">0</b><small data-t="statFacts">DATOS</small></div><div class="stat"><b id="statQuiz">0</b><small data-t="statQuiz">ACIERTOS</small></div><div class="stat"><b id="statRounds">0</b><small data-t="statRounds">JUGADAS</small></div><div class="stat"><b id="statPoints">0</b><small data-t="statPointsLabel">PUNTOS</small></div></div><div id="localBadges" class="local-badges" aria-live="polite"></div><div id="collectionList"></div><button class="action" data-screen="curiosities" data-t="discoverMore">¡DESCUBRIR MÁS!</button></section>
 <section id="settings" class="screen"><div class="screenhead"><button class="back" data-home>←</button><h2 data-t="settingsTitle">Ajustes</h2></div><p class="lead" data-t="settingsLead">Prepará el juego para tu familia.</p><article class="card"><div class="settingrow"><label for="language" data-t="languageLabel">Idioma</label><select id="language"><option value="es">🇦🇷 Español</option><option value="en">🇬🇧 English</option><option value="pt">🇧🇷 Português</option><option value="fr">🇫🇷 Français</option></select></div><div class="settingrow"><label for="sound" data-t="soundLabel">Efectos del juego</label><select id="sound"><option value="on" data-t="on">Activados</option><option value="off" data-t="off">Desactivados</option></select></div><div class="settingrow"><label for="musicSetting" data-t="musicLabel">Música de fondo</label><select id="musicSetting"><option value="on" data-t="musicOn">Activada</option><option value="off" data-t="musicOff">Silencio</option></select></div><div class="settingrow"><label for="musicTrack">🎵 Canción</label><select id="musicTrack"><option value="0">Canción 1 · Villa Pelón</option><option value="1">Canción 2 · Eterno Amor</option></select></div><div class="settingrow volume-row"><label for="musicVolume">🔉 Volumen de música <output id="musicVolumeValue">45%</output></label><input id="musicVolume" type="range" min="0" max="100" step="1" value="45" aria-label="Volumen de música"></div><div class="settingrow"><label for="textSize" data-t="textSizeLabel">Tamaño de texto</label><select id="textSize"><option value="normal" data-t="textNormal">Normal</option><option value="large" data-t="textLarge">Grande</option></select></div><div class="settingrow"><label for="contrastMode" data-t="contrastLabel">Contraste</label><select id="contrastMode"><option value="normal" data-t="contrastNormal">Estándar</option><option value="high" data-t="contrastHigh">Alto contraste</option></select></div><p class="source" data-t="settingsNote">El progreso queda guardado en este dispositivo. No pedimos cuentas ni datos personales.</p></article><button class="action" data-home data-t="saveSettings">¡LISTO!</button><button class="action alt" id="shareGame" data-t="shareGame">COMPARTIR EL JUEGO ↗</button><button class="action" type="button" data-share="whatsapp">🟢 ENVIAR POR WHATSAPP</button><button class="action alt" type="button" data-share="copy">🔗 COPIAR ENLACE</button><button class="action danger" id="resetProgress" data-t="resetProgress">BORRAR MI PROGRESO</button></section>
 <section id="credits" class="screen"><div class="screenhead"><button class="back" data-home aria-label="Inicio">⌂</button><h2>Créditos</h2></div><p class="lead">Una aventura hecha para celebrar el lugar que compartimos.</p><article class="credits-card"><div class="bigemoji">🌿</div><div class="credit-line"><b>IDEA, DIRECCIÓN Y DESARROLLO</b>Elías Martínez</div><div class="credit-line"><b>PRODUCCIÓN</b>Ocarina Producciones</div><div class="credit-line"><b>PROPÓSITO</b>Un videojuego familiar, gratuito y accesible para descubrir San Patricio del Chañar.</div><div class="credit-line"><b>CONTENIDOS Y DOCUMENTACIÓN</b>Fuentes históricas, institucionales y periodísticas identificadas en cada ficha y desafío. La información se presenta con atribución y fecha cuando corresponde.</div><div class="credit-line"><b>IMÁGENES</b>Municipalidad de San Patricio del Chañar y fotografía publicada por LM Neuquén. Las imágenes conservan sus atribuciones de origen.</div><div class="credit-line"><b>MÚSICA Y SONIDO</b>Tema musical seleccionado y autorizado para esta experiencia, optimizado para reproducción web. La música es opcional y tiene control de volumen.</div><div class="credit-line"><b>TECNOLOGÍA</b>HTML, CSS y JavaScript · GitHub Pages. Sin cuentas, sin cobros y sin recopilar datos personales.</div></article><div class="credits-signature">Un proyecto independiente para jugar, aprender y compartir.<strong>VILLA PELÓN</strong>San Patricio del Chañar · Neuquén</div><button class="action" data-share="whatsapp">🟢 COMPARTIR ESTA AVENTURA</button><button class="action alt" data-home>VOLVER AL JUEGO</button></section>
-<footer class="foot">VILLA PELÓN · VERSIÓN 0.37 · <span data-t="footerLine">Historias para descubrir en familia.</span></footer>
+<footer class="foot">VILLA PELÓN · VERSIÓN 0.38 · <span data-t="footerLine">Historias para descubrir en familia.</span></footer>
 </main><audio id="backgroundMusic" src="./villa-pelon-musica.mp3" preload="metadata" playsinline aria-label="Música de fondo de Villa Pelón"></audio><div class="toast" id="toast" role="status"></div>
 <script src="./core.js?v=0.31"></script><script>
 const localStorage=window.VillaCore.storage;
