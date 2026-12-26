@@ -1,0 +1,12 @@
+{
+  "name":"VILLA PELÓN · Aventura en San Patricio del Chañar",
+  "short_name":"VILLA PELÓN",
+  "description":"Un juego familiar para descubrir San Patricio del Chañar, Neuquén.",
+  "lang":"es-AR",
+  "start_url":"./",
+  "scope":"./",
+  "display":"standalone",
+  "orientation":"portrait",
+  "background_color":"#142d34",
+  "theme_color":"#183238"
+}
