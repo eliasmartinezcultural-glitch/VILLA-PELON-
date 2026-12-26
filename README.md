@@ -1,6 +1,6 @@
 # VILLA PELÓN
 
-## Versión 0.23 — atlas ilustrado de la pandilla
+## Versión 0.24 — atlas ilustrado de la pandilla
 
 - Se incorpora un archivo de personajes desplegable para Pichi, Tero y Uvita, con retratos SVG reutilizados desde las ilustraciones maestras del juego.
 - Cada ficha presenta personalidad, talento, objeto distintivo, territorio asociado, misión y frase característica; el contenido está localizado en español, inglés, portugués y francés.
@@ -62,6 +62,16 @@
 
 
 Videojuego web familiar, móvil y gratuito para descubrir San Patricio del Chañar, Neuquén.
+
+## Versión 0.24 — identidad de especie y rediseño ilustrado de la pandilla
+
+- Pichi queda definido visual y editorialmente como armadillo: cuerpo bajo, hocico alargado, patas cortas y caparazón segmentado con lectura clara.
+- Tero queda definido como tero común (*Vanellus chilensis*): copete oscuro, pecho negro, partes claras, alas pardo-verdosas, patas rojizas y pico con punta oscura.
+- Uvita queda definida como un racimo de uvas violeta: bayas redondas agrupadas, hojas y zarcillo de vid; no como una fruta genérica.
+- Se amplían las ilustraciones SVG originales con detalles propios de cada especie, se actualizan las fichas de identidad y se incorporan etiquetas de especie en los cuatro idiomas.
+- Se corrigen los diálogos que presentaban a Tero como un ave que observa desde arriba: su rol se apoya en caminar, observar y alertar desde el suelo.
+- Las ilustraciones son originales del proyecto. Las referencias externas se usaron para estudiar anatomía, silueta y lenguaje visual; no se copiaron imágenes de terceros con licencias no verificadas.
+- No cambian las preguntas, respuestas, puntajes, progresión ni navegación del juego.
 
 ## Versión 0.21 — reinicio de partidas e identidad chañarense
 
