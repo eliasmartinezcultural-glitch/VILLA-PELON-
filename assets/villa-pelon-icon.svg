@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<title>Villa Pelón</title>
+<rect width="512" height="512" rx="112" fill="#142d34"/>
+<circle cx="388" cy="120" r="58" fill="#ffd77d"/>
+<path d="M0 330 115 218l78 73 91-126 228 184v163H0Z" fill="#718d69"/>
+<path d="m0 383 130-96 86 68 99-95 197 143v101H0Z" fill="#9ba77a"/>
+<path d="M0 428q110-44 220 0t292-4v88H0Z" fill="#6eaaa4"/>
+<path d="M118 345v-80l54-40 54 40v80Z" fill="#fff2d6" stroke="#875739" stroke-width="12"/>
+<path d="M104 270h136l-68-58Z" fill="#ed9950" stroke="#875739" stroke-width="10" stroke-linejoin="round"/>
+<path d="M160 345v-48h30v48" fill="#875739"/>
+<text x="256" y="405" text-anchor="middle" font-family="system-ui,sans-serif" font-size="48" font-weight="1000" letter-spacing="-3" fill="#fff4d9">VILLA</text>
+<text x="256" y="454" text-anchor="middle" font-family="system-ui,sans-serif" font-size="48" font-weight="1000" letter-spacing="-2" fill="#ffd77d">PELÓN</text>
+</svg>
