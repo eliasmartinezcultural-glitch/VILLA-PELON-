@@ -1,4 +1,4 @@
-# VILLA PELÓN
+## Versión 0.25 — nueva pandilla infantil del valle\n\n- Se reemplaza la pandilla anterior por Cusi (cuisito), Lechu (lechucita) y Zori (zorrinito), tres compañeros infantiles que acompañan toda la aventura.\n- Se incorporan tres ilustraciones SVG originales, locales y livianas, con siluetas redondeadas, ojos expresivos y paletas diferenciadas.\n- Los tres personajes aparecen en la bienvenida, acompañamiento de partidas, cuadros de diálogo y atlas de personajes.\n- Se reescriben las personalidades, mensajes y fichas en español, inglés, portugués y francés.\n- Los recursos quedan alojados en el propio repositorio y se incluyen en la caché offline. No dependen de servidores externos.\n- Se conservan preguntas, respuestas, puntajes, modos, navegación y progreso guardado.\n\n# VILLA PELÓN
 
 ## Versión 0.24 — atlas ilustrado de la pandilla
 
