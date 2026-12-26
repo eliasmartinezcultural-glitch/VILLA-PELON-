@@ -4,14 +4,10 @@ on:
     branches: [main]
     paths:
       - "index.html"
-      - ".github/workflows/render-share-cover.yml"
   workflow_dispatch:
 permissions:
   contents: write
   pages: read
-concurrency:
-  group: villa-pelon-share-cover
-  cancel-in-progress: true
 jobs:
   capture:
     runs-on: ubuntu-latest
