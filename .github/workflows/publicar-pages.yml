@@ -49,8 +49,8 @@ jobs:
           if ((html.match(/data-share="whatsapp"/g) || []).length !== 1) throw new Error('Debe existir un único botón principal de WhatsApp.');
           if (html.includes('data-share="copy"') || html.includes('copyGameLink') || html.includes('id="shareGame"')) throw new Error('Quedó una opción duplicada de compartir.');
           if (!html.includes('assets/villa-pelon-share.jpg')) throw new Error('Falta la portada JPEG optimizada para compartir.');
-const sharePage = fs.readFileSync('compartir.html', 'utf8');
-if (!sharePage.includes('property="og:image"') || !sharePage.includes('assets/villa-pelon-share.jpg') || !sharePage.includes('property="og:url"')) throw new Error('La página de invitación no tiene metadatos Open Graph completos.');
+          const sharePage = fs.readFileSync('compartir.html', 'utf8');
+          if (!sharePage.includes('property="og:image"') || !sharePage.includes('assets/villa-pelon-share.jpg') || !sharePage.includes('property="og:url"')) throw new Error('La página de invitación no tiene metadatos Open Graph completos.');
           if (!html.includes('filterFamilyQuestions') || !html.includes('Novedades del Chañar')) throw new Error('Falta la ley editorial familiar.');
           if (!html.includes('friend-stage') || !html.includes('friend-role') || !html.includes('friend-quote') || !html.includes('function renderFriendAtlas()')) throw new Error('Falta la identidad visual de la pandilla.');
           if (!html.includes('id="quizStoryPanel"') || !html.includes('id="pictureStoryPanel"') || !html.includes('function nextLocalStory')) throw new Error('Falta la capa de historias dentro de las partidas.');
