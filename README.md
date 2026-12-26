@@ -234,3 +234,13 @@ Antes de incorporar una pregunta, verificar: ¿la entiende un chico y también u
 
 ## Tecnología
 Sitio estático con HTML, CSS y JavaScript; publicación prevista en GitHub Pages. El proyecto no necesita cuenta ni instalación para jugar desde el navegador.
+
+
+## Versión 0.28 — La ronda de la pandilla y experiencia móvil
+
+- Se incorpora **La ronda de la pandilla**, una sección independiente de las partidas: Rulo, Uma y Kiko conversan, hacen comentarios humorísticos y presentan curiosidades e historias locales.
+- El recorrido usa fichas ya documentadas del banco local, mantiene el texto factual y ofrece el enlace a la fuente original. No otorga puntos ni exige responder.
+- Se incorporan navegación anterior/siguiente, escenas numeradas y adaptación a los cuatro idiomas disponibles.
+- Se refuerza la presentación móvil con tarjetas de diálogo, retratos, botones táctiles, jerarquía visual y ajustes para pantallas angostas.
+- Se corrigen validaciones de publicación que aún exigían nombres y rótulos de una versión anterior de la pandilla.
+- Se actualizan el núcleo y la caché offline a 0.28. El progreso local se conserva.
