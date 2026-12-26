@@ -3,7 +3,7 @@
 - Se prepara el reproductor para el tema musical autorizado, con reproducción en bucle, control de volumen y activación/silencio desde el encabezado y Ajustes.
 - Se mantiene una melodía local de respaldo para que la experiencia no quede muda si el archivo de audio no está disponible.
 - El service worker incorpora caché bajo demanda para el MP3, de modo que pueda quedar disponible sin conexión después de una primera reproducción con internet.
-- El archivo final debe publicarse en `assets/audio/villa-pelon-musica.mp3`. Hasta que se suba ese binario, el reproductor usa la melodía de respaldo.
+- El archivo final debe publicarse en `villa-pelon-musica.mp3`. El archivo ya está publicado en la raíz del repositorio y el reproductor apunta a esa ubicación.
 - Se conserva el progreso, las reglas, los contenidos y la navegación de la versión 0.32.
 
 ## Versión 0.32 — jugabilidad y lectura de respuestas
