@@ -1,6 +1,16 @@
 # VILLA PELÓN
 
-## Versión 0.19 — universo ilustrado y pandilla del valle
+## Versión 0.20 — la pandilla del valle cobra vida
+
+- Rediseño visual de Pichi, Tero y Uvita con ilustraciones vectoriales originales de mayor tamaño, siluetas más expresivas y detalles propios para cada personaje.
+- Cada integrante recibe un rol reconocible, rasgos de personalidad y una frase característica: Pichi explora huellas, Tero observa el camino y Uvita comparte el mundo de las chacras.
+- Las tarjetas ahora tienen pequeños escenarios cromáticos, placas de rol, destellos, sombras y animaciones diferenciadas; se adaptan a pantallas pequeñas y respetan movimiento reducido.
+- Las mismas ilustraciones renovadas acompañan las partidas de preguntas y observación para mantener la identidad de la pandilla en todo el juego.
+- El alcance de esta entrega se limita a los personajes y su presentación. No se modifican preguntas, respuestas, puntos, navegación ni reglas de juego.
+
+
+
+## Versión 0.20 — universo ilustrado y pandilla del valle
 
 - Se incorpora una pandilla original de personajes dibujados en SVG: Pichi, armadillo explorador; Tero, pájaro curioso; y Uvita, personaje inspirado en la uva y las chacras.
 - Los personajes aparecen en la bienvenida y acompañan desafíos de preguntas y observación.
@@ -9,7 +19,7 @@
 - Las ilustraciones son vectoriales originales, livianas y adaptables a pantallas chicas; se respeta la preferencia del sistema por movimiento reducido.
 
 
-## Versión 0.19 — historias locales dentro de cada partida
+## Versión 0.20 — historias locales dentro de cada partida
 
 - Se suma una capa opcional de relatos y curiosidades locales durante el desafío de preguntas y el minijuego visual.
 - Cada postal presenta título, texto, categoría y fuente; el contenido se muestra en el idioma seleccionado cuando existe traducción.
@@ -20,7 +30,7 @@
 
 Videojuego web familiar, móvil y gratuito para descubrir San Patricio del Chañar, Neuquén.
 
-## Versión 0.19 — reinicio de partidas e identidad chañarense
+## Versión 0.20 — reinicio de partidas e identidad chañarense
 
 - Se agrega un botón visible para reiniciar la partida actual desde el principio, tanto en el desafío de preguntas como en el juego visual. Solicita confirmación y conserva la colección, los récords y las estrellas acumuladas.
 - Se distingue el reinicio de una partida del borrado total del progreso, que permanece como acción separada en Ajustes.
