@@ -1,3 +1,12 @@
+## Versión 0.31 — arte visual y microdetalle
+
+- Se profundizan contornos, doble borde, relieves, sombras y brillos para reforzar la lectura de cada elemento como pieza de un videojuego.
+- Se incorporan texturas sutiles de papel, madera, tela, cielo y materiales ilustrados sin depender de imágenes externas.
+- Se mejora la jerarquía tipográfica: títulos con contorno y sombra, etiquetas con cápsulas, textos de apoyo con contraste y mayor legibilidad.
+- Se pulen las tarjetas de personajes, escenarios, botones, paneles de historias, datos y fuentes.
+- Se refuerzan estados táctiles, foco de teclado y movimiento reducido.
+- No se modifican contenidos, preguntas, respuestas ni mecánicas.
+
 # VILLA PELÓN
 
 ## Versión 0.30 — mundo de aventura familiar
