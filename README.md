@@ -2,6 +2,18 @@
 
 Videojuego web familiar, móvil y gratuito para descubrir San Patricio del Chañar, Neuquén.
 
+## Versión 0.12 — Chañar vivo: actualidad y gran recorrido
+
+- Se incorporan cinco desafíos de actualidad local con fecha y fuente: Casa de Turismo, muestra fotográfica Huellas, Agua y Tierra, Centro Deportivo Comunitario, sala de elaboración de alimentos y Feria Sabores y Amigos.
+- La actualidad se presenta como información fechada. Los porcentajes de avance y las condiciones operativas se identifican como datos publicados en una fecha, nunca como estado presente sin nueva verificación.
+- Nuevo modo **Actualidad local**: cinco preguntas sobre acontecimientos y proyectos recientes de San Patricio del Chañar.
+- Nuevo modo **Gran recorrido**: diez preguntas, cinco de memoria e historia y cinco de actualidad.
+- La aventura mixta combina tres preguntas históricas y dos actuales; la misión diaria incluye una de actualidad y cuatro de memoria, con selección estable para ese día.
+- La actualidad suma 125 puntos por acierto; la memoria, 100. Se conserva la bonificación de racha y la reducción por usar pista.
+- El resultado separa aciertos de actualidad y memoria para que se vea qué parte del recorrido se dominó.
+- La colección incorpora cinco descubrimientos locales nuevos, con fuentes y fecha de publicación.
+- Se conserva el contenido anterior, la accesibilidad, los cuatro idiomas de interfaz, el sonido opcional y el modo sin conexión.
+
 ## Versión 0.11 — aventura ampliada y jugabilidad renovada
 
 - La portada gana jerarquía visual, capas de profundidad y un lenguaje gráfico más cohesivo.
@@ -17,7 +29,7 @@ Videojuego web familiar, móvil y gratuito para descubrir San Patricio del Chañ
 ## Versión 0.10 — entrega, actualización y publicación
 
 - Identificación 0.11 unificada en portada, pie, metadatos y núcleo JavaScript.
-- Service worker con caché villa-pelon-shell-v011; elimina cachés anteriores al activarse.
+- Service worker con caché villa-pelon-shell-v012; elimina cachés anteriores al activarse.
 - Registro del service worker con updateViaCache: none y comprobación de actualización al cargar la aplicación.
 - Se incorpora publicación automatizada con GitHub Actions, validación de sintaxis JavaScript y despliegue de GitHub Pages desde la rama main.
 - Se conserva la experiencia 0.9: lectura en voz alta, texto grande, alto contraste, música instrumental original, cuatro idiomas, misión diaria, progreso local y juego visual.
