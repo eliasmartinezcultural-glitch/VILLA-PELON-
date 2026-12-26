@@ -1,3 +1,12 @@
+## Versión 0.27 — pandilla con identidad y diálogos culturales
+
+- Los tres compañeros reciben nombres propios de personajes: Rulo (cuis), Uma (lechucita) y Kiko (zorrinito). La especie queda como parte de su identidad, no como su nombre.
+- La presentación de la pandilla se renueva con escenarios de color, tarjetas ilustradas, jerarquías visuales y detalles de videojuego, optimizados para celulares.
+- Después de cada respuesta aparece una conversación en globos ilustrados entre dos integrantes. El segundo globo comparte el dato cultural/histórico asociado a la pregunta, utilizando el contenido documental existente y manteniendo visible la fuente consultable.
+- Se conserva el feedback amable tanto al acertar como al equivocarse. Los diálogos no alteran puntajes, respuestas ni progreso.
+- Se mantienen los cuatro idiomas disponibles y las ilustraciones SVG locales.
+- Se actualizan núcleo, caché offline y validaciones de publicación.
+
 ## Versión 0.26 — mundo de videojuego renovado
 
 - Renovación visual global de la experiencia: paleta vibrante, cielos y paisajes con más profundidad, superficies luminosas, tarjetas con relieve, botones táctiles y estados de respuesta más claros.
