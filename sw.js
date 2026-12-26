@@ -1,5 +1,5 @@
-const CACHE="villa-pelon-shell-v015";
-const CORE=["./","./index.html","./core.js?v=0.15","./manifest.webmanifest"];
+const CACHE="villa-pelon-shell-v016";
+const CORE=["./","./index.html","./core.js?v=0.16","./manifest.webmanifest"];
 self.addEventListener("install",event=>event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(CORE)).then(()=>self.skipWaiting())));
 self.addEventListener("activate",event=>event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith("villa-pelon-shell-")&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
 self.addEventListener("fetch",event=>{
