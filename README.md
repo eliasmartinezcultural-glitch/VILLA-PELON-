@@ -2,6 +2,16 @@
 
 Videojuego web familiar, móvil y gratuito para descubrir San Patricio del Chañar, Neuquén.
 
+## Versión 0.14 — Navegación confiable y recompensas de juego
+
+- Se unifica la navegación con delegación de eventos: todos los botones de inicio, volver y cambiar de sección comparten un único sistema y también funcionan en elementos creados dinámicamente.
+- Cada destino se valida antes de abrirse; si falta una pantalla, el juego informa y ofrece volver al inicio en lugar de dejar al jugador sin respuesta.
+- Se eliminan los listeners duplicados de volver al menú.
+- Se fuerza la actualización del núcleo JavaScript con una URL versionada y una estrategia de red primero con caché de respaldo, evitando que un service worker conserve código antiguo que deje la interfaz sin interacciones.
+- Se actualiza la caché offline a v014 y se conserva el progreso local.
+- El minijuego visual ahora suma 50 estrellas por acierto y las incorpora al total acumulado.
+- Se unifica el nombre del modo de actualidad como **Novedades del Chañar** dentro de la partida.
+
 ## Versión 0.13 — Juego amable para todas las edades
 
 - Se establece una ley editorial permanente: VILLA PELÓN es un videojuego familiar, amable, alegre y apto para todo público.
