@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#142d34"><meta name="app-version" content="0.41"><meta name="presentation-version" content="1.00"><meta name="apple-mobile-web-app-capable" content="yes"><link rel="manifest" href="./manifest.webmanifest"><meta name="description" content="Villa Pelón es un videojuego familiar gratuito para celulares. Jugá con Rulo, Uma y Kiko, descubrí historias y explorá San Patricio del Chañar.">
+<meta name="theme-color" content="#142d34"><meta name="app-version" content="0.41"><meta name="presentation-version" content="1.01"><meta name="apple-mobile-web-app-capable" content="yes"><link rel="manifest" href="./manifest.webmanifest"><meta name="description" content="Villa Pelón es un videojuego familiar gratuito para celulares. Jugá con Rulo, Uma y Kiko, descubrí historias y explorá San Patricio del Chañar.">
 <meta name="application-name" content="VILLA PELÓN">
 <meta name="apple-mobile-web-app-title" content="Villa Pelón">
 <link rel="canonical" href="https://eliasmartinezcultural-glitch.github.io/VILLA-PELON-/">
@@ -1235,17 +1235,69 @@ button:not(.tile):not(.daily-card):not(.picture-choice):not(.answer):not(.back):
 @media(min-width:560px){.game-title-screen{border-radius:0 0 25px 25px;margin-left:-24px;margin-right:-24px;padding-top:30px}.game-logo-image{width:330px}}
 @media(max-width:360px){.game-title-screen{min-height:270px;padding-top:17px}.game-logo-image{width:min(88%,265px)}.game-share-actions{grid-template-columns:1fr}}
 
+
+/* PRESENTACIÓN 1.01 · PORTADA DE VIDEOJUEGO CON PERSONAJES ORIGINALES */
+.vp-cover{isolation:isolate;position:relative;overflow:hidden;margin:0 -18px 18px;min-height:445px;padding:15px 13px 12px;text-align:center;color:#fff6df;background:linear-gradient(180deg,#8ed1c7 0%,#b8dfc4 37%,#f3cf8e 76%,#e79b5e 100%);border-bottom:9px solid #76503a;box-shadow:inset 0 -12px 0 #fff0c2,0 12px 24px #07191b55}
+.vp-cover:before{content:"";position:absolute;z-index:-1;inset:0;background:radial-gradient(ellipse at 50% 58%,#fff3c566 0,transparent 52%),repeating-linear-gradient(135deg,#ffffff0b 0 2px,transparent 2px 13px);pointer-events:none}
+.vp-cover-sky{position:absolute;inset:0;z-index:-1;overflow:hidden}
+.vp-sun{position:absolute;right:10%;top:67px;width:66px;height:66px;border-radius:50%;background:#ffe9a8;box-shadow:0 0 0 10px #fff3c54d,0 0 0 22px #fff3c522,0 0 48px #fff0bf}
+.vp-cloud{position:absolute;width:92px;height:24px;border-radius:30px;background:#fff7dc;opacity:.8;filter:drop-shadow(0 4px 0 #8cb9a055)}
+.vp-cloud:before,.vp-cloud:after{content:"";position:absolute;bottom:7px;border-radius:50%;background:inherit}
+.vp-cloud:before{width:39px;height:39px;left:14px}.vp-cloud:after{width:29px;height:29px;left:43px}
+.cloud-a{top:112px;left:5%}.cloud-b{top:176px;right:4%;transform:scale(.72)}
+.vp-spark{position:absolute;color:#fff9d9;font-size:25px;text-shadow:0 2px 0 #d68d54;animation:vpTwinkle 2.4s ease-in-out infinite alternate}
+.spark-a{top:190px;left:9%}.spark-b{top:86px;left:43%;animation-delay:.7s}.spark-c{top:240px;right:8%;animation-delay:1.1s}
+@keyframes vpTwinkle{to{opacity:.35;transform:rotate(35deg) scale(.72)}}
+.vp-cover-top{display:flex;justify-content:space-between;align-items:center;gap:6px;position:relative;z-index:2}
+.vp-cover-top>span{padding:6px 9px;border:1.5px solid #fff6d5;border-radius:99px;background:#24534c;color:#fff4d5;font-size:.55rem;font-weight:1000;letter-spacing:.08em;box-shadow:0 3px 0 #87573b}
+.vp-cover-level{background:#fff1c9!important;color:#35564a!important;border-color:#fff!important}
+.vp-cover-heading{position:relative;z-index:2;margin:17px auto 0;text-align:center}
+.vp-title-small{font-size:.63rem;letter-spacing:.19em;font-weight:1000;color:#315b50;text-shadow:0 1px #fff5d5}
+.vp-cover-heading h1{margin:2px 0 0;line-height:.77;display:flex;flex-direction:column;align-items:center;font-weight:1000;letter-spacing:-.075em;transform:rotate(-1.5deg);filter:drop-shadow(0 7px 0 #8a563b)}
+.vp-cover-heading h1 span{font-size:clamp(3.25rem,15vw,5.1rem);color:#fff7df;-webkit-text-stroke:2px #31564d;text-shadow:2px 3px 0 #31564d,4px 5px 0 #d88a4e}
+.vp-cover-heading h1 strong{font-size:clamp(3.7rem,17vw,5.7rem);color:#ffcf70;-webkit-text-stroke:2px #784a36;text-shadow:2px 3px 0 #784a36,4px 6px 0 #fff0c4}
+.vp-cover-heading p{margin:12px auto 0;font-size:.76rem;font-weight:950;letter-spacing:.025em;color:#31564d;text-shadow:0 1px #fff8dd}
+.vp-cover-stage{height:191px;position:relative;z-index:1;margin:1px -3px 0;display:flex;align-items:flex-end;justify-content:center;gap:0}
+.vp-stage-hill{position:absolute;pointer-events:none}
+.hill-back{bottom:34px;left:-8%;width:116%;height:102px;background:#83a66d;clip-path:polygon(0 100%,0 58%,17% 33%,32% 60%,49% 12%,67% 56%,83% 25%,100% 57%,100% 100%)}
+.hill-front{bottom:22px;left:-7%;width:114%;height:80px;background:#5e8d61;clip-path:polygon(0 100%,0 52%,23% 28%,43% 58%,62% 22%,81% 55%,100% 34%,100% 100%)}
+.vp-stage-platform{position:absolute;bottom:15px;left:4%;right:4%;height:27px;border-radius:50%;background:#9b6844;border:4px solid #f6d49a;box-shadow:0 7px 0 #644632,0 12px 18px #173d3544}
+.vp-mascot{position:relative;z-index:2;width:33.333%;height:180px;margin:0;display:flex;flex-direction:column;align-items:center;justify-content:flex-end}
+.vp-mascot img{display:block;width:100%;height:143px;object-fit:contain;filter:drop-shadow(0 6px 2px #304d3c55);animation:vpIdle 3.4s ease-in-out infinite;transform-origin:50% 100%}
+.mascot-uma img{animation-delay:.5s;height:151px}.mascot-kiko img{animation-delay:1s}
+@keyframes vpIdle{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-7px) rotate(1deg)}}
+.vp-mascot figcaption{position:relative;z-index:3;min-width:78px;margin-top:-3px;padding:5px 9px 4px;border:2px solid #fff4d6;border-radius:11px;background:#fff1ce;color:#315449;font-size:.72rem;line-height:1;font-weight:1000;box-shadow:0 4px 0 #87583c;transform:rotate(-2deg)}
+.mascot-uma figcaption{transform:rotate(2deg)}.vp-mascot figcaption small{display:block;margin-top:3px;font-size:.43rem;letter-spacing:.08em}
+.vp-mascot-star{position:absolute;top:31px;right:13%;color:#fff5ce;font-size:21px;text-shadow:0 2px #9c6944}
+.vp-cover-bottom{position:relative;z-index:2;display:flex;align-items:center;justify-content:center;gap:8px;flex-wrap:wrap;margin:9px auto 0;color:#fff7df;font-size:.51rem;font-weight:1000;letter-spacing:.055em;text-shadow:0 2px #315449}
+.vp-cover-bottom i{width:4px;height:4px;border-radius:50%;background:#ffe5a4}
+.game-start-note{margin:10px auto 13px;font-size:.85rem;color:#e8eed8;font-weight:800}
+.mainbtn{min-height:69px;font-size:1.13rem;letter-spacing:.04em}
+@media(min-width:560px){.vp-cover{margin-left:-24px;margin-right:-24px;border-radius:0 0 28px 28px;min-height:475px}.vp-cover-stage{max-width:470px;margin:0 auto;height:205px}.vp-mascot img{height:160px}.mascot-uma img{height:168px}}
+@media(max-width:370px){.vp-cover{min-height:418px;padding-left:9px;padding-right:9px}.vp-cover-top>span{font-size:.48rem;padding:5px 7px}.vp-cover-heading{margin-top:15px}.vp-cover-stage{height:174px}.vp-mascot{height:164px}.vp-mascot img{height:126px}.mascot-uma img{height:134px}.vp-mascot figcaption{min-width:69px;font-size:.65rem;padding:5px 6px}.vp-cover-bottom{font-size:.45rem;gap:5px}}
+@media(prefers-reduced-motion:reduce){.vp-spark,.vp-mascot img,.vp-sun{animation:none!important}}
+
 </style></head>
 <body><main class="app">
-<header class="bar"><div class="brand">VILLA PELÓN <span class="game-stamp">JUEGO 0.41 · PRESENTACIÓN 1.00</span></div><div class="header-actions"><button class="iconbtn musicbtn" id="musicToggle" aria-label="Activar música" title="Música de fondo">♫</button><button class="iconbtn" id="settingsOpen" aria-label="Ajustes">⚙️</button></div></header>
+<header class="bar"><div class="brand">VILLA PELÓN <span class="game-stamp">JUEGO 0.41 · PRESENTACIÓN 1.01</span></div><div class="header-actions"><button class="iconbtn musicbtn" id="musicToggle" aria-label="Activar música" title="Música de fondo">♫</button><button class="iconbtn" id="settingsOpen" aria-label="Ajustes">⚙️</button></div></header>
 <section id="home" class="screen active">
-<div class="game-title-screen">
-<div class="game-title-kicker">✦ VIDEOJUEGO FAMILIAR · SAN PATRICIO DEL CHAÑAR ✦</div>
-<img class="game-logo-image" src="./assets/villa-pelon-logo.svg" alt="Villa Pelón: Rulo, Uma y Kiko te invitan a jugar" fetchpriority="high" decoding="async">
-<p class="game-title-tag">UNA AVENTURA PARA JUGAR, REÍR Y DESCUBRIR</p>
-<div class="game-title-badges"><span>🎮 GRATIS</span><span>🐾 3 PERSONAJES</span><span>📱 HECHO PARA CELULARES</span></div>
+<section class="vp-cover" aria-label="Portada del videojuego Villa Pelón">
+<div class="vp-cover-sky" aria-hidden="true">
+<span class="vp-cloud cloud-a"></span><span class="vp-cloud cloud-b"></span><span class="vp-sun"></span>
+<span class="vp-spark spark-a">✦</span><span class="vp-spark spark-b">✧</span><span class="vp-spark spark-c">✦</span>
 </div>
-<p class="game-start-note">Elegí una aventura, conocé a la pandilla y descubrí cuánto tiene para contar nuestro lugar.</p>
+<div class="vp-cover-top"><span>✦ UN VIDEOJUEGO FAMILIAR ✦</span><span class="vp-cover-level">MUNDO 01 · EL CHAÑAR</span></div>
+<div class="vp-cover-heading"><div class="vp-title-small">¡PREPARÁTE PARA LA AVENTURA!</div><h1><span>VILLA</span><strong>PELÓN</strong></h1><p>Una pandilla. Mil ocurrencias. ¡Un mundo por descubrir!</p></div>
+<div class="vp-cover-stage" aria-label="Rulo, Uma y Kiko, protagonistas del juego">
+<div class="vp-stage-hill hill-back"></div><div class="vp-stage-hill hill-front"></div>
+<div class="vp-stage-platform"></div>
+<figure class="vp-mascot mascot-rulo"><span class="vp-mascot-star">✦</span><img src="./assets/cusi.svg" alt="Rulo, el cuisito explorador" fetchpriority="high" decoding="async"><figcaption>RULO<small>EL EXPLORADOR</small></figcaption></figure>
+<figure class="vp-mascot mascot-uma"><span class="vp-mascot-star">✧</span><img src="./assets/lechu.svg" alt="Uma, la lechucita observadora" fetchpriority="high" decoding="async"><figcaption>UMA<small>LA OBSERVADORA</small></figcaption></figure>
+<figure class="vp-mascot mascot-kiko"><span class="vp-mascot-star">✦</span><img src="./assets/zori.svg" alt="Kiko, el zorrinito inventor" fetchpriority="high" decoding="async"><figcaption>KIKO<small>EL INVENTOR</small></figcaption></figure>
+</div>
+<div class="vp-cover-bottom"><span>🎮 JUGÁ GRATIS</span><i></i><span>📱 HECHO PARA CELULARES</span><i></i><span>NEUQUÉN · ARGENTINA</span></div>
+</section>
+<p class="game-start-note">¡La pandilla ya está lista! Elegí cómo querés empezar.</p>Elegí una aventura, conocé a la pandilla y descubrí cuánto tiene para contar nuestro lugar.</p>
 <button class="mainbtn" id="playNow">🎮 <span data-t="play">¡A JUGAR!</span></button><button class="daily-card" id="dailyPlay"><span class="daily-icon">🌞</span><span class="daily-copy"><b data-t="dailyTitle">MISIÓN DE HOY</b><small data-t="dailySub">El mismo desafío para todo el Chañar. ¡Cinco preguntas!</small></span><span class="daily-arrow" data-t="dailyButton">JUGAR →</span></button>
 <div class="grid">
 <button class="tile purple" data-screen="storyRoom"><span>🎭</span><b>La ronda de la pandilla</b><small>Historias, rarezas y humor para aprender</small></button>
