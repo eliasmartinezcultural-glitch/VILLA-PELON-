@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#142d34"><meta name="app-version" content="0.41"><meta name="presentation-version" content="1.01"><meta name="apple-mobile-web-app-capable" content="yes"><link rel="manifest" href="./manifest.webmanifest"><meta name="description" content="Villa Pelón es un videojuego familiar gratuito para celulares. Jugá con Rulo, Uma y Kiko, descubrí historias y explorá San Patricio del Chañar.">
+<meta name="theme-color" content="#142d34"><meta name="app-version" content="0.41"><meta name="presentation-version" content="1.02"><meta name="apple-mobile-web-app-capable" content="yes"><link rel="manifest" href="./manifest.webmanifest"><meta name="description" content="Villa Pelón es un videojuego familiar gratuito para celulares. Jugá con Rulo, Uma y Kiko, descubrí historias y explorá San Patricio del Chañar.">
 <meta name="application-name" content="VILLA PELÓN">
 <meta name="apple-mobile-web-app-title" content="Villa Pelón">
 <link rel="canonical" href="https://eliasmartinezcultural-glitch.github.io/VILLA-PELON-/">
@@ -1277,9 +1277,112 @@ button:not(.tile):not(.daily-card):not(.picture-choice):not(.answer):not(.back):
 @media(max-width:370px){.vp-cover{min-height:418px;padding-left:9px;padding-right:9px}.vp-cover-top>span{font-size:.48rem;padding:5px 7px}.vp-cover-heading{margin-top:15px}.vp-cover-stage{height:174px}.vp-mascot{height:164px}.vp-mascot img{height:126px}.mascot-uma img{height:134px}.vp-mascot figcaption{min-width:69px;font-size:.65rem;padding:5px 6px}.vp-cover-bottom{font-size:.45rem;gap:5px}}
 @media(prefers-reduced-motion:reduce){.vp-spark,.vp-mascot img,.vp-sun{animation:none!important}}
 
+
+/* PRESENTACIÓN 1.02 · ACABADO ARTESANAL DE VIDEOJUEGO — SOLO CAPA VISUAL */
+.vp-cover{
+  min-height:458px;
+  background:
+    radial-gradient(ellipse at 50% 37%,#fff9d766 0,transparent 37%),
+    radial-gradient(ellipse at 8% 78%,#e5a36b55 0,transparent 32%),
+    repeating-linear-gradient(118deg,#ffffff0b 0 1px,transparent 1px 7px),
+    linear-gradient(180deg,#83c8c7 0%,#b6dfc2 36%,#f1d69a 72%,#d88c58 100%);
+  border:3px solid #fff0c5;
+  border-bottom:10px solid #76503a;
+  border-radius:0 0 25px 25px;
+  box-shadow:inset 0 0 0 5px #315c4b44,inset 0 -18px 0 #fff0c255,0 12px 24px #07191b66;
+}
+.vp-cover:before{
+  z-index:0;inset:7px;border:1px solid #fff8d777;border-radius:0 0 17px 17px;
+  background:
+    radial-gradient(circle at 12% 35%,#fff9d988 0 1px,transparent 2px),
+    radial-gradient(circle at 84% 22%,#fff9d988 0 1px,transparent 2px),
+    radial-gradient(circle at 76% 62%,#fff9d955 0 1px,transparent 2px),
+    repeating-linear-gradient(135deg,#ffffff0a 0 1px,transparent 1px 9px);
+  background-size:37px 41px,53px 47px,61px 59px,auto;
+}
+.vp-cover:after{
+  z-index:1;height:18px;bottom:0;opacity:.5;
+  background:repeating-linear-gradient(90deg,#674b34 0 3px,#c18b52 3px 5px,#81583b 5px 11px);
+}
+.vp-cover-sky{z-index:0}
+.vp-cover-sky:before{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:repeating-conic-gradient(from 8deg at 50% 48%,#fff5cb0c 0deg 5deg,transparent 5deg 17deg);
+  mask-image:linear-gradient(#000,transparent 82%);
+}
+.vp-cover-sky:after{
+  content:"";position:absolute;left:50%;top:210px;width:min(90%,430px);height:170px;transform:translateX(-50%);
+  border:1px dashed #fff7d977;border-radius:50%;pointer-events:none;
+}
+.vp-sun{width:78px;height:78px;right:11%;top:61px;border:5px solid #fff4c8;box-shadow:0 0 0 5px #fff1bf55,0 0 0 15px #fff1bf2b,0 0 52px #fff4c9;animation:vpSunPulse 5s ease-in-out infinite alternate}
+@keyframes vpSunPulse{to{transform:scale(1.06);box-shadow:0 0 0 8px #fff1bf44,0 0 0 20px #fff1bf22,0 0 65px #fff4c9}}
+.vp-cloud{border:2px solid #fffdf0;background:linear-gradient(#fffdf0,#e9f0d9);box-shadow:0 5px 0 #7cae9b66,0 9px 14px #315c4b22}
+.vp-cloud.cloud-a{top:124px}
+.vp-cloud.cloud-b{top:186px}
+.vp-spark{z-index:1;font-size:29px;filter:drop-shadow(0 3px 0 #9d704c)}
+.vp-cover-top{z-index:3;margin:2px 3px 0}
+.vp-cover-top>span{padding:7px 10px;border:2px solid #fff4d0;box-shadow:0 4px 0 #704a36,0 7px 12px #31534333,inset 0 1px 0 #fff}
+.vp-cover-level{background:linear-gradient(145deg,#fff8df,#f2d99d)!important}
+.vp-cover-heading{z-index:3;margin-top:19px}
+.vp-title-small{display:inline-block;padding:5px 12px;border:1px solid #fff5d5;border-radius:99px;background:#fff2ceaa;box-shadow:0 3px 0 #a9764c;font-size:.62rem}
+.vp-cover-heading h1{margin-top:7px;filter:drop-shadow(0 8px 0 #795039) drop-shadow(0 13px 8px #24463d66)}
+.vp-cover-heading h1 span{-webkit-text-stroke:3px #31564d;text-shadow:0 2px 0 #fff,2px 4px 0 #31564d,4px 7px 0 #d88a4e,0 10px 13px #31564d55}
+.vp-cover-heading h1 strong{-webkit-text-stroke:3px #784a36;text-shadow:0 2px 0 #fff0c4,2px 4px 0 #784a36,4px 7px 0 #b86c42,0 10px 13px #31564d55}
+.vp-cover-heading p{display:table;padding:6px 13px;margin-top:13px;border-radius:99px;background:#fff3d5dd;border:1px solid #fff9e9;color:#31564d;box-shadow:0 4px 0 #b27a4b}
+.vp-cover-stage{height:199px;margin-top:0;isolation:isolate}
+.vp-cover-stage:before{
+  content:"";position:absolute;z-index:-1;left:2%;right:2%;bottom:12px;height:44px;border-radius:50%;
+  background:repeating-linear-gradient(90deg,#7e9b62 0 5px,#92a96b 5px 10px);
+  box-shadow:0 8px 0 #6c8152,0 13px 16px #25473944;
+}
+.vp-cover-stage:after{
+  content:"";position:absolute;z-index:0;left:8%;right:8%;bottom:44px;height:20px;
+  background:radial-gradient(ellipse,#e8d49a 0 35%,transparent 70%);
+  opacity:.8;pointer-events:none;
+}
+.hill-back{background:repeating-linear-gradient(165deg,#8cae78 0 9px,#829f6d 9px 17px)}
+.hill-front{background:repeating-linear-gradient(8deg,#6f9a65 0 8px,#608a5b 8px 15px)}
+.vp-stage-platform{
+  bottom:14px;height:31px;border:4px solid #ffe7ad;
+  background:repeating-linear-gradient(90deg,#9b6844 0 13px,#b17b4c 13px 17px,#87583c 17px 20px);
+  box-shadow:0 7px 0 #60432f,0 11px 0 #f2d18e,0 15px 20px #173d3555,inset 0 3px 0 #e5b77a;
+}
+.vp-mascot{z-index:2;filter:drop-shadow(0 5px 0 #31523f33)}
+.vp-mascot img{height:149px;filter:drop-shadow(0 7px 0 #314c3c66) drop-shadow(0 0 8px #fff2c966);animation-duration:3.1s}
+.mascot-uma img{height:157px}
+.vp-mascot figcaption{
+  min-width:84px;padding:6px 10px 5px;border:2px solid #fff8df;
+  background:linear-gradient(145deg,#fff9e7,#f2d8a5);
+  box-shadow:0 4px 0 #80543a,0 7px 10px #28483a44,inset 0 1px 0 #fff;
+  text-shadow:0 1px #fff;
+}
+.vp-mascot-star{z-index:3;filter:drop-shadow(0 2px 0 #845c3e);animation:vpStarFloat 2.8s ease-in-out infinite}
+@keyframes vpStarFloat{50%{transform:translateY(-6px) rotate(12deg)}}
+.vp-cover-bottom{z-index:3;margin-top:7px;padding:7px 10px;width:max-content;max-width:96%;border:1px solid #fff4d5;border-radius:99px;background:#31594dcc;box-shadow:0 4px 0 #80543a;font-size:.53rem}
+.vp-cover-bottom i{background:#ffd77d;box-shadow:0 0 0 2px #fff4d555}
+.game-start-note{padding:8px 12px;border:1px solid #8eae8d;border-radius:14px;background:linear-gradient(145deg,#31584f,#244641);box-shadow:0 4px 0 #102b30, inset 0 1px 0 #ffffff22;text-align:center}
+@media(min-width:560px){
+ .vp-cover{min-height:490px}
+ .vp-cover-stage{height:218px}
+ .vp-mascot img{height:171px}
+ .mascot-uma img{height:179px}
+}
+@media(max-width:370px){
+ .vp-cover{min-height:432px}
+ .vp-cover-top>span{font-size:.46rem;padding:5px 6px}
+ .vp-cover-heading h1 span{font-size:clamp(3.05rem,14vw,4.6rem)}
+ .vp-cover-heading h1 strong{font-size:clamp(3.4rem,15.5vw,5rem)}
+ .vp-cover-stage{height:179px}
+ .vp-mascot{height:168px}
+ .vp-mascot img{height:131px}
+ .mascot-uma img{height:138px}
+ .vp-cover-bottom{font-size:.44rem;padding:6px 7px}
+}
+@media(prefers-reduced-motion:reduce){.vp-sun,.vp-mascot-star{animation:none!important}}
+
 </style></head>
 <body><main class="app">
-<header class="bar"><div class="brand">VILLA PELÓN <span class="game-stamp">JUEGO 0.41 · PRESENTACIÓN 1.01</span></div><div class="header-actions"><button class="iconbtn musicbtn" id="musicToggle" aria-label="Activar música" title="Música de fondo">♫</button><button class="iconbtn" id="settingsOpen" aria-label="Ajustes">⚙️</button></div></header>
+<header class="bar"><div class="brand">VILLA PELÓN <span class="game-stamp">JUEGO 0.41 · PRESENTACIÓN 1.02</span></div><div class="header-actions"><button class="iconbtn musicbtn" id="musicToggle" aria-label="Activar música" title="Música de fondo">♫</button><button class="iconbtn" id="settingsOpen" aria-label="Ajustes">⚙️</button></div></header>
 <section id="home" class="screen active">
 <section class="vp-cover" aria-label="Portada del videojuego Villa Pelón">
 <div class="vp-cover-sky" aria-hidden="true">
