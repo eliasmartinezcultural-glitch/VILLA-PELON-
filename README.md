@@ -5,7 +5,7 @@ Videojuego web familiar, móvil y gratuito para descubrir San Patricio del Chañ
 ## Versión 0.16 — volumen, pistas inteligentes y gran aventura
 
 - Control de volumen de música de 0 a 100 %, persistente en el dispositivo y ajustable durante la partida desde Ajustes. La música mantiene su control independiente del silencio de efectos.
-- Nueva Gran aventura: recorre las 21 preguntas disponibles en una sola sesión extendida, combinando historia y novedades del Chañar.
+- Nueva Gran aventura: recorre las 21 preguntas disponibles y continúa con 10 desafíos visuales en una sola sesión extendida, combinando historia, novedades del Chañar y reconocimiento de elementos del paisaje. Está diseñada para acercarse a 30 minutos de juego tranquilo; el tiempo real depende del ritmo de cada familia.
 - Las pistas se reescriben como orientaciones de razonamiento: ayudan a identificar fuentes, unidades, contexto o tipo de dato sin revelar ni señalar la respuesta correcta.
 - La sesión extendida está pensada para jugar con calma y sumar exploración, lectura de fuentes y pausas; la duración real depende del ritmo de cada familia.
 
