@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#142d34"><meta name="app-version" content="0.41"><meta name="presentation-version" content="1.02"><meta name="apple-mobile-web-app-capable" content="yes"><link rel="manifest" href="./manifest.webmanifest"><meta name="description" content="Villa Pelón es un videojuego familiar gratuito para celulares. Jugá con Rulo, Uma y Kiko, descubrí historias y explorá San Patricio del Chañar.">
+<meta name="theme-color" content="#142d34"><meta name="app-version" content="0.41"><meta name="presentation-version" content="1.03"><meta name="apple-mobile-web-app-capable" content="yes"><link rel="manifest" href="./manifest.webmanifest"><meta name="description" content="Villa Pelón es un videojuego familiar gratuito para celulares. Jugá con Rulo, Uma y Kiko, descubrí historias y explorá San Patricio del Chañar.">
 <meta name="application-name" content="VILLA PELÓN">
 <meta name="apple-mobile-web-app-title" content="Villa Pelón">
 <link rel="canonical" href="https://eliasmartinezcultural-glitch.github.io/VILLA-PELON-/">
@@ -1380,9 +1380,183 @@ button:not(.tile):not(.daily-card):not(.picture-choice):not(.answer):not(.back):
 }
 @media(prefers-reduced-motion:reduce){.vp-sun,.vp-mascot-star{animation:none!important}}
 
+
+/* PRESENTACIÓN 1.03 · SISTEMA VISUAL GLOBAL DEL VIDEOJUEGO — CSS ÚNICAMENTE */
+:root{
+ --vp-ink:#29443d;--vp-forest:#244c46;--vp-paper:#fff5dc;--vp-paper-deep:#ead3a5;
+ --vp-copper:#a9663f;--vp-gold:#f5c66f;--vp-moss:#88a96e;--vp-line:#fff4d4;
+ --vp-shadow:0 5px 0 #76523a,0 10px 18px #07191b44;
+}
+body{
+ background:
+  radial-gradient(ellipse at 8% 12%,#5f8c7655 0,transparent 34%),
+  radial-gradient(ellipse at 92% 44%,#315b5966 0,transparent 35%),
+  repeating-linear-gradient(118deg,#ffffff04 0 1px,transparent 1px 8px),
+  linear-gradient(145deg,#294f4c 0%,#1c3b40 56%,#142d34 100%);
+ background-attachment:fixed;
+}
+.app{position:relative}
+.app:before{
+ content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;opacity:.24;
+ background-image:radial-gradient(#f9e6b5 0.65px,transparent .8px),radial-gradient(#a8c8a0 0.55px,transparent .8px);
+ background-size:23px 23px,37px 37px;background-position:0 0,11px 14px;
+}
+.bar{position:relative;margin-bottom:7px}
+.brand{display:flex;align-items:center;gap:8px;text-shadow:0 2px 0 #102b30}
+.game-stamp{display:inline-block;padding:4px 7px;border:1px solid #b4cba477;border-radius:99px;background:#ffffff12;color:#dce9c6;font-size:.53rem;box-shadow:inset 0 1px #ffffff18}
+.iconbtn{background:linear-gradient(145deg,#ffffff24,#ffffff0b);border:1px solid #ffffff40;box-shadow:0 3px 0 #102b30,inset 0 1px #ffffff2b}
+.screen{position:relative;animation:vpScreenEnter .26s ease both}
+@keyframes vpScreenEnter{from{opacity:.7;transform:translateY(5px)}to{opacity:1;transform:none}}
+.screenhead{position:relative;padding:8px 0 10px;border-bottom:1px solid #d9e5c12c}
+.screenhead:after{content:"";position:absolute;left:0;bottom:-2px;width:76px;height:3px;border-radius:9px;background:linear-gradient(90deg,#f2c36e,#e78c57,transparent)}
+.screenhead h2{letter-spacing:-.035em;text-shadow:0 2px 0 #102b30}
+.back{background:linear-gradient(145deg,#ffffff29,#ffffff0d);box-shadow:0 3px 0 #102b30,inset 0 1px #ffffff24}
+.lead{color:#e5eddb;text-shadow:0 1px 1px #102b30}
+.card,.story-panel,.credits-card{
+ position:relative;isolation:isolate;overflow:hidden;
+ background:
+  radial-gradient(ellipse at 0 0,#fffdf0 0,transparent 55%),
+  repeating-linear-gradient(135deg,#8b66300a 0 1px,transparent 1px 6px),
+  linear-gradient(145deg,#fff7e4 0%,#f4e2bd 54%,#e7c994 100%);
+ border:2px solid #fff8e8;border-radius:22px;
+ box-shadow:0 6px 0 #87613e,0 13px 22px #07191b55,inset 0 2px 0 #fff;
+}
+.card:before,.story-panel:before,.credits-card:before{
+ content:"";position:absolute;inset:6px;border:1px solid #b58b5744;border-radius:15px;pointer-events:none;z-index:-1;
+ background:radial-gradient(circle at 95% 8%,#d39b5c20 0 2px,transparent 3px),radial-gradient(circle at 4% 90%,#8ca67820 0 2px,transparent 3px);
+ background-size:29px 31px,37px 41px;
+}
+.card h3{color:#29483e;text-shadow:0 1px #fff}
+.kicker{display:inline-block;padding:4px 9px;border-radius:99px;background:#e9d2a6;color:#855635;border:1px solid #fff8e6}
+.source{border-top:1px dashed #bda77e}
+.action,.mainbtn{
+ position:relative;overflow:hidden;border:2px solid #fff1ce;
+ background:linear-gradient(180deg,#ffd184 0%,#f3a653 52%,#df8546 100%);
+ box-shadow:0 5px 0 #985433,0 9px 16px #07191b55,inset 0 2px 0 #fff9df;
+ text-shadow:0 1px #fff0c9;
+}
+.action:before,.mainbtn:before{
+ content:"";position:absolute;left:9px;right:9px;top:5px;height:35%;border-radius:99px;
+ background:linear-gradient(#ffffff55,transparent);pointer-events:none;
+}
+.action.alt{border:2px solid #e7f0d1;background:linear-gradient(180deg,#a9cb8a,#658e67);box-shadow:0 5px 0 #36563e,0 9px 16px #07191b44,inset 0 2px #ffffff66}
+.tile,.daily-card,.zone,.picture-choice,.answer,.collectionitem,.stat{
+ position:relative;overflow:hidden;
+}
+.tile{
+ border:2px solid #fff8e6;border-radius:19px;
+ box-shadow:0 5px 0 #8c6945,0 10px 16px #07191b44,inset 0 1px 0 #fff;
+ background:
+  radial-gradient(circle at 90% 0,#ffffff99 0 2px,transparent 3px),
+  repeating-linear-gradient(135deg,#8a63320a 0 1px,transparent 1px 7px),
+  linear-gradient(145deg,#fff7e2,#e8d1a5);
+}
+.tile:after,.zone:after,.picture-choice:after{
+ content:"";position:absolute;top:0;right:0;width:46px;height:46px;
+ background:linear-gradient(135deg,transparent 48%,#ffffff55 49%,#ffffff12 100%);
+ pointer-events:none;
+}
+.tile.green{background:repeating-linear-gradient(135deg,#7c9b4010 0 1px,transparent 1px 7px),linear-gradient(145deg,#e9f3c8,#b7cf83)}
+.tile.blue{background:repeating-linear-gradient(135deg,#397f7a0d 0 1px,transparent 1px 7px),linear-gradient(145deg,#e5f5e9,#a8d2c7)}
+.tile.purple{background:repeating-linear-gradient(135deg,#73518b0c 0 1px,transparent 1px 7px),linear-gradient(145deg,#f2e8f5,#cbb8dc)}
+.tile span{filter:drop-shadow(0 2px 1px #6e593955)}
+.daily-card{
+ border:2px solid #f9e6b7;
+ background:
+  radial-gradient(circle at 92% 20%,#ffe1a433 0 24px,transparent 25px),
+  repeating-linear-gradient(135deg,#ffffff08 0 1px,transparent 1px 8px),
+  linear-gradient(115deg,#3c6b5c,#244640);
+ box-shadow:0 5px 0 #102b2c,0 10px 18px #07161955,inset 0 1px #ffffff30;
+}
+.zone{
+ border:2px solid #fff8e6;border-radius:19px;
+ background:repeating-linear-gradient(135deg,#8b66300a 0 1px,transparent 1px 7px),linear-gradient(145deg,#fff8e5,#e7cf9e);
+ box-shadow:0 5px 0 #8c6945,0 10px 16px #07191b44,inset 0 1px #fff;
+}
+.answer,.picture-choice{
+ border:2px solid #fff9e9;
+ background:repeating-linear-gradient(135deg,#8b66300a 0 1px,transparent 1px 7px),linear-gradient(145deg,#fff9e9,#f0dfb9);
+ box-shadow:0 4px 0 #b39a6d,0 7px 13px #2c463b22,inset 0 1px #fff;
+ transition:transform .14s ease,box-shadow .14s ease,filter .14s ease;
+}
+.answer.good,.picture-choice.good{background:linear-gradient(145deg,#f0f8d8,#cce3a7);border-color:#faffdf;box-shadow:0 4px 0 #789653}
+.answer.bad,.picture-choice.bad{background:linear-gradient(145deg,#fff0df,#f0c5a8);border-color:#fff3e5;box-shadow:0 4px 0 #b86b4c}
+.progress{border:1px solid #ffffff55;background:#102f32;box-shadow:inset 0 2px 4px #07191b88}
+.progress span{background:repeating-linear-gradient(135deg,#ffffff44 0 3px,transparent 3px 7px),linear-gradient(90deg,#a9d88e,#f4d27c);box-shadow:0 0 10px #c9e79b88}
+.stat,.collectionitem{
+ border:1px solid #a7c9a1;border-radius:16px;
+ background:repeating-linear-gradient(135deg,#ffffff09 0 1px,transparent 1px 7px),linear-gradient(145deg,#39665a,#274c49);
+ box-shadow:0 4px 0 #173b3a,inset 0 1px #ffffff2b;
+}
+.stat b{ text-shadow:0 2px 0 #173b3a}
+.story-room-banner{
+ position:relative;overflow:hidden;border-radius:22px;
+ background:
+  radial-gradient(circle at 88% 12%,#fff5c655 0 38px,transparent 39px),
+  repeating-linear-gradient(135deg,#ffffff12 0 1px,transparent 1px 8px),
+  linear-gradient(120deg,#f7df9f,#e99a64);
+ box-shadow:0 6px 0 #8c583c,0 12px 22px #071b2b55,inset 0 2px #fff9df;
+}
+.story-room-card{border:2px solid #fff9e8;box-shadow:0 6px 0 #927047,0 12px 22px #07191b44,inset 0 1px #fff}
+.story-room-scene{
+ position:relative;overflow:hidden;border:2px solid #fff;border-radius:18px;
+ background:
+  radial-gradient(ellipse at 50% 100%,#fff4c777,transparent 55%),
+  repeating-linear-gradient(135deg,#ffffff12 0 1px,transparent 1px 8px),
+  linear-gradient(105deg,#d9f0df,#b8ded5);
+ box-shadow:inset 0 2px #fff,0 4px 0 #8bb7a4;
+}
+.story-room-dialogue{gap:14px}
+.story-line-copy{
+ position:relative;overflow:hidden;border:2px solid #fff;
+ box-shadow:0 4px 0 #b6cbb0,0 7px 13px #35533a18,inset 0 1px #fff;
+}
+.story-line-copy:after{
+ content:"";position:absolute;right:7px;top:7px;width:9px;height:9px;border-radius:50%;
+ background:#f2cf83;box-shadow:0 0 0 3px #e7c77c33;
+}
+.story-line img{border:3px solid #fff;border-radius:20px;box-shadow:0 4px 0 #a47c50,0 7px 13px #102d2c33}
+.story-room-fact{position:relative;overflow:hidden;border:2px dashed #85a77e;box-shadow:inset 0 1px #fff}
+.story-room-mate{border:2px solid #ffedc5;box-shadow:0 5px 0 #a7794d,0 9px 16px #07191b33,inset 0 1px #fff8df}
+.picture-target{filter:drop-shadow(0 5px 2px #765b3b44)}
+.picture-choice .pic{filter:drop-shadow(0 3px 2px #6b593c33)}
+.quiz-tools button,.story-room-controls button,.game-share-actions button{
+ border:2px solid #fff6dc;box-shadow:0 4px 0 #8c6945,0 7px 12px #07191b33,inset 0 1px #fff;
+}
+.game-share-panel{
+ border:2px solid #9dbb91;
+ background:
+  radial-gradient(circle at 100% 0,#d7b36b22 0 55px,transparent 56px),
+  repeating-linear-gradient(135deg,#ffffff08 0 1px,transparent 1px 8px),
+  linear-gradient(145deg,#315c53,#1c3b3e);
+ box-shadow:0 6px 0 #102a30,0 12px 18px #07191b44,inset 0 1px #ffffff22;
+}
+.game-about{border:2px solid #8ba98e;box-shadow:0 4px 0 #102b30,inset 0 1px #ffffff22}
+.credits-card{padding:20px}
+.credit-line{border-bottom:1px dashed #c4ad82}
+.toast{border:2px solid #fff8e6;box-shadow:0 5px 0 #8c6945,0 10px 22px #07191b66}
+button:focus-visible,a:focus-visible,summary:focus-visible,select:focus-visible,input:focus-visible{
+ outline:3px solid #ffe08b!important;outline-offset:3px;box-shadow:0 0 0 6px #ffe08b33;
+}
+@media(hover:hover){
+ .tile:hover,.zone:hover,.picture-choice:hover,.answer:hover{filter:brightness(1.035);transform:translateY(-2px);box-shadow:0 7px 0 #8c6945,0 13px 19px #07191b44,inset 0 1px #fff}
+ .mainbtn:hover,.action:hover{filter:brightness(1.045)}
+}
+.tile:active,.zone:active,.picture-choice:active,.answer:active{transform:translateY(3px);filter:brightness(.99)}
+@media(max-width:380px){
+ .card{padding:16px;border-radius:19px}
+ .screenhead h2{font-size:1.35rem}
+ .tile{padding:10px;border-radius:16px}
+ .story-room-card{padding:13px}
+ .game-stamp{font-size:.46rem;padding:3px 5px}
+}
+@media(prefers-reduced-motion:reduce){
+ .screen,.answer,.picture-choice{animation:none!important;transition:none!important}
+}
+
 </style></head>
 <body><main class="app">
-<header class="bar"><div class="brand">VILLA PELÓN <span class="game-stamp">JUEGO 0.41 · PRESENTACIÓN 1.02</span></div><div class="header-actions"><button class="iconbtn musicbtn" id="musicToggle" aria-label="Activar música" title="Música de fondo">♫</button><button class="iconbtn" id="settingsOpen" aria-label="Ajustes">⚙️</button></div></header>
+<header class="bar"><div class="brand">VILLA PELÓN <span class="game-stamp">JUEGO 0.41 · PRESENTACIÓN 1.03</span></div><div class="header-actions"><button class="iconbtn musicbtn" id="musicToggle" aria-label="Activar música" title="Música de fondo">♫</button><button class="iconbtn" id="settingsOpen" aria-label="Ajustes">⚙️</button></div></header>
 <section id="home" class="screen active">
 <section class="vp-cover" aria-label="Portada del videojuego Villa Pelón">
 <div class="vp-cover-sky" aria-hidden="true">
