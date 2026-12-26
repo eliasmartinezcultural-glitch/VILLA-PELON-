@@ -47,13 +47,13 @@ jobs:
             new Function(code);
             console.log('JavaScript integrado ' + (index + 1) + ': sintaxis correcta');
           });
-          for (const marker of ['VERSIÓN 0.30', 'name="app-version"']) {
+          for (const marker of ['VERSIÓN 0.31', 'name="app-version"']) {
             if (!html.includes(marker)) throw new Error('Falta marcador de entrega: ' + marker);
           }
           if (!html.includes('filterFamilyQuestions') || !html.includes('Novedades del Chañar')) throw new Error('Falta la ley editorial familiar.');
           if (!html.includes('event.target.closest("[data-screen], [data-home]")')) throw new Error('Falta navegación delegada.');
           if (!html.includes('id="credits"') || !html.includes('data-share="whatsapp"') || !html.includes('property="og:image"')) throw new Error('Falta la terminación de créditos o difusión.');
-          if (!html.includes('MUNDO DE AVENTURA') || !html.includes('MUNDO DE JUEGO FAMILIAR') || !html.includes('prefers-reduced-motion:reduce')) throw new Error('Falta la capa estética familiar móvil 0.30.');
+          if (!html.includes('MUNDO DE AVENTURA · ARTE Y TEXTURAS') || !html.includes('MUNDO DE JUEGO FAMILIAR') || !html.includes('prefers-reduced-motion:reduce')) throw new Error('Falta la capa estética familiar móvil 0.30.');
           if (!html.includes('friend-stage') || !html.includes('friend-role') || !html.includes('friend-quote')) throw new Error('Falta el rediseño de la pandilla.');
           if (!html.includes('function renderPartyDialogue') || !html.includes('FIN DE PARTIDA') || !html.includes('FIN DEL DESAFÍO')) throw new Error('Faltan los diálogos de cierre de la pandilla.');
           if (!html.includes('animation:none!important') || !html.includes('party-dialogue')) throw new Error('Falta el acabado estático y los cuadros de diálogo.');
