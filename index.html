@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#183238"><meta name="apple-mobile-web-app-capable" content="yes"><link rel="manifest" href="./manifest.webmanifest"><meta name="description" content="VILLA PELÓN: un juego familiar para descubrir San Patricio del Chañar.">
+<meta name="theme-color" content="#183238"><meta name="app-version" content="0.10"><meta name="apple-mobile-web-app-capable" content="yes"><link rel="manifest" href="./manifest.webmanifest"><meta name="description" content="VILLA PELÓN: un juego familiar para descubrir San Patricio del Chañar.">
 <title>VILLA PELÓN · Aventura familiar</title>
 <style>
 :root{--night:#183238;--deep:#24484a;--cream:#fff2d6;--sand:#e8d1a3;--orange:#ed9950;--green:#b7cf83;--ink:#29423b;--blue:#a9d1ca;--shadow:0 7px 0 #101f24,0 14px 28px #07161966}
@@ -262,5 +262,5 @@ $("#quizSpeak").addEventListener("click",speakQuestion);
 $("#textSize").addEventListener("change",e=>{textSize=e.target.value;localStorage.setItem("vp-text-size",textSize);applyAccessibility()});$("#contrastMode").addEventListener("change",e=>{contrastMode=e.target.value;localStorage.setItem("vp-contrast",contrastMode);applyAccessibility()});
 function applyLanguage(){document.documentElement.lang=lang;applyAccessibility();document.querySelectorAll("[data-t]").forEach(el=>{const k=el.dataset.t;if(ui[lang][k])el.textContent=ui[lang][k]});$("#language").value=lang;$("#sound").value=sound;$("#musicSetting").value=music;$("#textSize").value=textSize;$("#contrastMode").value=contrastMode;updateMusicButton();if(currentFactId){const f=facts.find(x=>x.id===currentFactId);if(f){$("#factCategory").textContent=f.cat[lang];$("#factTitle").textContent=f.title[lang];$("#factBody").textContent=f.body[lang];}}if($("#collection").classList.contains("active"))renderCollection();if($("#expedition").classList.contains("active"))renderZones();if($("#quiz").classList.contains("active")&&!quizFinished)renderQuestion();if($("#pictureGame").classList.contains("active")&&!pictureDone)renderPictureRound()}
 $("#language").addEventListener("change",e=>{lang=e.target.value;localStorage.setItem("vp-lang",lang);applyLanguage()});$("#sound").addEventListener("change",e=>{sound=e.target.value;localStorage.setItem("vp-sound",sound);if(sound==="on")beep()});$("#musicSetting").addEventListener("change",e=>setMusic(e.target.value));$("#musicToggle").addEventListener("click",()=>setMusic(music==="on"?"off":"on"));document.addEventListener("pointerdown",()=>{if(music==="on")startAmbientMusic()},{once:true});document.querySelectorAll("[data-home]").forEach(b=>b.addEventListener("click",home));applyLanguage();updateMusicButton();
-if("serviceWorker" in navigator && location.protocol!=="file:"){window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}))}
+if("serviceWorker" in navigator && location.protocol!=="file:"){window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js",{updateViaCache:"none"}).then(reg=>reg.update()).catch(()=>{}))}
 </script></body></html>
