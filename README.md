@@ -1,6 +1,17 @@
 # VILLA PELÓN
 
-## Versión 0.20 — la pandilla del valle cobra vida
+## Versión 0.21 — diseño de personajes y diálogos de la pandilla
+
+- Pichi, Tero y Uvita reciben ilustraciones estáticas más elaboradas: siluetas, rasgos, vestuario/accesorios, texturas y detalles propios para que se reconozcan a primera vista.
+- Se eliminan movimientos y animaciones de los personajes y de sus adornos. La expresividad se concentra en el diseño, la composición y los cuadros de diálogo.
+- Al terminar cada partida de preguntas, uno de los tres personajes comenta el recorrido según el resultado. Al cerrar el desafío visual, Tero o Uvita dejan un mensaje relacionado con el desempeño.
+- Los diálogos aparecen en cuadros con retrato, nombre del personaje y texto. También hay un mensaje especial al alcanzar una racha de tres respuestas correctas.
+- Los mensajes contemplan español, inglés, portugués y francés.
+- El alcance se limita al diseño y presencia narrativa de la pandilla. No se modifican banco de preguntas, respuestas, puntuación, navegación ni reglas.
+
+
+
+## Versión 0.21 — la pandilla del valle cobra vida
 
 - Rediseño visual de Pichi, Tero y Uvita con ilustraciones vectoriales originales de mayor tamaño, siluetas más expresivas y detalles propios para cada personaje.
 - Cada integrante recibe un rol reconocible, rasgos de personalidad y una frase característica: Pichi explora huellas, Tero observa el camino y Uvita comparte el mundo de las chacras.
@@ -10,7 +21,7 @@
 
 
 
-## Versión 0.20 — universo ilustrado y pandilla del valle
+## Versión 0.21 — universo ilustrado y pandilla del valle
 
 - Se incorpora una pandilla original de personajes dibujados en SVG: Pichi, armadillo explorador; Tero, pájaro curioso; y Uvita, personaje inspirado en la uva y las chacras.
 - Los personajes aparecen en la bienvenida y acompañan desafíos de preguntas y observación.
@@ -19,7 +30,7 @@
 - Las ilustraciones son vectoriales originales, livianas y adaptables a pantallas chicas; se respeta la preferencia del sistema por movimiento reducido.
 
 
-## Versión 0.20 — historias locales dentro de cada partida
+## Versión 0.21 — historias locales dentro de cada partida
 
 - Se suma una capa opcional de relatos y curiosidades locales durante el desafío de preguntas y el minijuego visual.
 - Cada postal presenta título, texto, categoría y fuente; el contenido se muestra en el idioma seleccionado cuando existe traducción.
@@ -30,7 +41,7 @@
 
 Videojuego web familiar, móvil y gratuito para descubrir San Patricio del Chañar, Neuquén.
 
-## Versión 0.20 — reinicio de partidas e identidad chañarense
+## Versión 0.21 — reinicio de partidas e identidad chañarense
 
 - Se agrega un botón visible para reiniciar la partida actual desde el principio, tanto en el desafío de preguntas como en el juego visual. Solicita confirmación y conserva la colección, los récords y las estrellas acumuladas.
 - Se distingue el reinicio de una partida del borrado total del progreso, que permanece como acción separada en Ajustes.
