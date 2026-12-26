@@ -50,6 +50,17 @@ jobs:
           for (const marker of ['VERSIÓN 0.13', 'name="app-version"']) {
             if (!html.includes(marker)) throw new Error('Falta marcador de entrega: ' + marker);
           }
+          if (!html.includes('filterFamilyQuestions') || !html.includes('Novedades del Chañar')) throw new Error('Falta la ley editorial familiar.');
+          global.window = { localStorage: { getItem(){ return null; }, setItem(){}, removeItem(){} } };
+          require('./core.js');
+          const start = html.indexOf('const quizDraft=[') + 'const quizDraft=['.length;
+          const end = html.indexOf('];\\nconst quiz=', start);
+          if (start < 0 || end < 0) throw new Error('No se encontró el banco de preguntas.');
+          const bank = new Function('return [' + html.slice(start, end) + ']')();
+          const playable = window.VillaCore.filterFamilyQuestions(bank);
+          if (playable.length !== bank.length) throw new Error('Hay preguntas que no cumplen la ley familiar.');
+          if (!playable.every(q => q.options.length === 4 && q.options.filter(o => o.correct).length === 1 && q.options.every(o => o.feedback && o.feedback.trim()))) throw new Error('El banco tiene preguntas incompletas.');
+          console.log('Ley familiar: ' + playable.length + ' preguntas aprobadas.');
           const sw = fs.readFileSync('sw.js', 'utf8');
           if (!sw.includes('villa-pelon-shell-v013')) throw new Error('La caché no corresponde a 0.13.');
           NODE
