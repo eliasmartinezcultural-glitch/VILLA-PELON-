@@ -2,9 +2,23 @@
 
 Videojuego web familiar, móvil y gratuito para descubrir San Patricio del Chañar, Neuquén.
 
-## Versión 0.5 — Desafío histórico y educativo
+## Versión 0.6 — Aventura visual, postales locales y música
 
-### Experiencia principal
+### Identidad visual
+- Interfaz de videojuego de principio a fin: fondos atmosféricos, relieve, marcos de pergamino, botones con respuesta táctil, medallas y pequeños detalles animados.
+- Paleta inspirada en el valle: agua, tierra, vegetación, floración y luz cálida.
+- Home con postales fotográficas del balneario municipal, la chacra municipal y la floración de los frutales.
+- Las imágenes tienen texto alternativo y se atribuyen a las fuentes que las publicaron.
+- La colonia japonesa se aborda como parte de la memoria local, sin presentar ilustraciones decorativas como si fueran fotografías históricas auténticas.
+
+### Música y sonido
+- Melodía ambiental instrumental original generada en el propio navegador con síntesis de audio: suave, breve, cálida y sin archivos externos.
+- El navegador exige una interacción del usuario antes de reproducir audio. La música comienza al primer toque/clic cuando está activada.
+- Botón musical permanente en el encabezado y control independiente en Ajustes.
+- Efectos sonoros del juego y música de fondo se controlan por separado.
+- Acceso a una interpretación de Larva, banda formada en San Patricio del Chañar, mediante un enlace externo a un video publicado por Fundación BPN. No se reproduce música comercial sin autorización dentro del juego.
+
+### Juego principal
 - El botón principal inicia directamente una partida de preguntas sobre historia, territorio, agua e identidad local.
 - Cada partida selecciona cinco preguntas al azar de un banco inicial de seis preguntas verificables.
 - Cada pregunta presenta cuatro respuestas posibles, con opciones plausibles y botones grandes.
@@ -12,20 +26,16 @@ Videojuego web familiar, móvil y gratuito para descubrir San Patricio del Chañ
 - Cada pregunta permite incorporar el descubrimiento a la colección, incluso cuando la respuesta no fue correcta: el objetivo es aprender.
 - Se suman puntos, estrellas, resultados y mejor puntuación.
 - Las curiosidades individuales, la colección, la exploración y el juego visual quedan disponibles como actividades complementarias.
-- Se conservan idiomas, sonido opcional, guardado local y diseño adaptable.
 
-### Temas del banco actual
-- Fecha institucional de fundación, atribuida a la Carta Orgánica Municipal.
-- Año de puesta en operación de la presa El Chañar.
-- Longitud de coronamiento y altura de la presa.
-- Capacidad del embalse.
-- Producción hortícola de la chacra municipal, según la reseña publicada por el municipio.
-
-### Idiomas
-La interfaz conserva español, inglés, portugués y francés. El nuevo banco histórico se presenta en español en esta etapa; los controles generales mantienen sus traducciones.
+### Fuentes visuales y culturales
+- [Municipalidad — Nuestra ciudad](https://sanpatricio.gob.ar/nuestra): fotografías y descripciones del balneario municipal y la chacra municipal.
+- [LM Neuquén — De desierto a la Fiesta del Pelón](https://masp.lmneuquen.com/fruticultura/de-desierto-la-fiesta-del-pelon-la-evolucion-san-patricio-del-chanar-y-sus-tradiciones-n1228109): fotografía de floración frutal.
+- [Fundación BPN — Larva, San Patricio del Chañar](https://www.youtube.com/watch?v=OCAnnknlDs8): interpretación musical y reseña de la banda.
+- [Municipalidad — Identidad](https://sanpatricio.gob.ar/identidad): historia local y memoria del territorio.
+- [Municipalidad — Qué hacer](https://www.sanpatricio.gob.ar/quehacer): circuito agroturístico, río y actividades.
 
 ### Tecnología
-Sitio estático HTML, CSS y JavaScript. El progreso y las preferencias se guardan localmente mediante `localStorage`. No hay cuentas, instalación, servicios externos ni recopilación de datos personales.
+Sitio estático HTML, CSS y JavaScript. El progreso y las preferencias se guardan localmente mediante `localStorage`. No hay cuentas, instalación, servicios externos de audio ni recopilación de datos personales. Las imágenes fotográficas se cargan desde las páginas de sus fuentes.
 
 ## Publicación con GitHub Pages
 1. Abrir **Settings → Pages**.
@@ -34,20 +44,7 @@ Sitio estático HTML, CSS y JavaScript. El progreso y las preferencias se guarda
 4. Guardar y esperar la publicación.
 
 ## Criterio editorial
-Los datos deben tener fuente identificable y enlace de consulta. Las hipótesis y relatos pendientes de verificación no se convierten en respuestas correctas ni se presentan como hechos confirmados. La fecha de fundación se atribuye a la Carta Orgánica Municipal y no se presenta como el comienzo de toda la historia humana del territorio.
-
-## Fuentes iniciales
-- [Carta Orgánica Municipal — Boletín Oficial de Neuquén](https://boficial.neuquen.gov.ar/Boletines/bo04021302862a.pdf#page=3)
-- [ORSEP — Registro de presas fiscalizadas: El Chañar](https://www.argentina.gob.ar/orsep/registro-de-presas-fiscalizadas/regional-comahue/el-chanar)
-- [Municipalidad de San Patricio del Chañar — Identidad](https://sanpatricio.gob.ar/identidad)
-- [Municipalidad de San Patricio del Chañar — Nuestra ciudad](https://sanpatricio.gob.ar/nuestra)
-
-## Estructura de juego
-- `facts`: catálogo editorial de curiosidades con identificador, categoría, texto y fuente.
-- `quiz`: banco de preguntas de opción múltiple, vinculado a identificadores del catálogo.
-- `quizRound`: selección aleatoria de cinco preguntas por partida.
-- `zones`: agrupaciones temáticas para recorrer el catálogo.
-- Estado local: descubrimientos, aciertos, partidas, mejor puntuación, idioma y sonido.
+Los datos deben tener fuente identificable y enlace de consulta. Las hipótesis y relatos pendientes de verificación no se convierten en respuestas correctas ni se presentan como hechos confirmados. Las fotografías deben conservar atribución y contexto. No se incorporan canciones grabadas de terceros sin permiso.
 
 ## Próxima etapa
-Ampliar el banco con nuevas fuentes documentales, archivos históricos, testimonios identificados y materiales locales verificables. Diferenciar siempre documentos confirmados, memoria oral e hipótesis. Luego incorporar niveles de dificultad y desafíos temáticos sin complicar el primer paso para jugar.
+Ampliar el banco con nuevas fuentes documentales, archivos históricos, testimonios identificados y materiales locales verificables. Crear un atlas jugable por zonas, sumar personajes y misiones, y conseguir autorización o material musical original de artistas locales para una futura banda sonora oficial.
