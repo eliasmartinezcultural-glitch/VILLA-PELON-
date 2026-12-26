@@ -2,6 +2,13 @@
 
 Videojuego web familiar, móvil y gratuito para descubrir San Patricio del Chañar, Neuquén.
 
+## Versión 0.10 — Identificación y entrega coherentes
+
+- Se unificó la versión visible en el encabezado y el pie de todas las pantallas: **0.10**.
+- Se renovó el identificador de caché del service worker para que los dispositivos instalen el paquete actualizado y retiren la caché anterior.
+- Se conserva la experiencia 0.9: lectura en voz alta, texto grande, alto contraste, música instrumental original, cuatro idiomas, misión diaria, progreso local y juego visual.
+- Esta corrección no altera las reglas, preguntas ni el progreso guardado de los jugadores.
+
 ## Versión 0.9 — Legibilidad, accesibilidad y experiencia móvil
 
 ### Corrección visual principal
