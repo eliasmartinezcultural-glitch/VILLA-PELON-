@@ -47,11 +47,11 @@ jobs:
             new Function(code);
             console.log('JavaScript integrado ' + (index + 1) + ': sintaxis correcta');
           });
-          for (const marker of ['VERSIÓN 0.11', 'name="app-version"']) {
+          for (const marker of ['VERSIÓN 0.12', 'name="app-version"']) {
             if (!html.includes(marker)) throw new Error('Falta marcador de entrega: ' + marker);
           }
           const sw = fs.readFileSync('sw.js', 'utf8');
-          if (!sw.includes('villa-pelon-shell-v011')) throw new Error('La caché no corresponde a 0.10.');
+          if (!sw.includes('villa-pelon-shell-v012')) throw new Error('La caché no corresponde a 0.12.');
           NODE
 
       - name: Configurar GitHub Pages
