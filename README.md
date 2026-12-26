@@ -2,7 +2,7 @@
 
 Videojuego web familiar, móvil y gratuito para descubrir San Patricio del Chañar, Neuquén.
 
-## Versión 0.2 — Juego familiar
+## Versión 0.3 — Exploración y progreso
 
 ### Experiencia
 - Menú principal simple con acceso directo a jugar.
@@ -10,6 +10,11 @@ Videojuego web familiar, móvil y gratuito para descubrir San Patricio del Chañ
 - Desafío familiar con preguntas, respuestas y explicación.
 - Colección de descubrimientos y progreso local.
 - Ajustes de idioma y sonido.
+- Exploración por cuatro huellas temáticas: historia, agua, comunidad y misterios.
+- Estadísticas persistentes: descubrimientos, aciertos y partidas.
+- Resultado de misión con porcentaje de precisión y mejor puntuación.
+- Compartir el juego desde dispositivos compatibles.
+- Reinicio voluntario del progreso, con confirmación.
 - Interfaz adaptable a celulares y pantallas grandes.
 - Sin cuentas, sin instalaciones y sin servicios externos.
 
@@ -20,7 +25,7 @@ Videojuego web familiar, móvil y gratuito para descubrir San Patricio del Chañ
 - Français
 
 ### Tecnología
-Sitio estático HTML, CSS y JavaScript. El progreso y las preferencias se guardan localmente en el dispositivo mediante `localStorage`. Los efectos sonoros se generan en el navegador y solo se activan si la persona los habilita. No se solicitan datos personales.
+Sitio estático HTML, CSS y JavaScript. El progreso y las preferencias se guardan localmente en el dispositivo mediante `localStorage`: idioma, sonido, descubrimientos, partidas, aciertos y mejor puntuación. No existe una cuenta central ni sincronización entre dispositivos. Los efectos sonoros se generan en el navegador y solo se activan si la persona los habilita. No se solicitan datos personales.
 
 ## Publicación con GitHub Pages
 1. Abrir **Settings → Pages**.
@@ -37,5 +42,12 @@ Los datos tienen fuente identificable y enlace de consulta. Las hipótesis y rel
 - [Municipalidad de San Patricio del Chañar — Identidad](https://sanpatricio.gob.ar/identidad)
 - [Municipalidad de San Patricio del Chañar — Nuestra ciudad](https://sanpatricio.gob.ar/nuestra)
 
+## Estructura de juego
+- `facts`: catálogo editorial de curiosidades, con identificador estable, categoría, texto por idioma y fuente.
+- `quiz`: preguntas vinculadas a identificadores de curiosidades para que cada acierto alimente la colección.
+- `zones`: agrupaciones temáticas que permiten recorrer el catálogo sin agregar complejidad al menú.
+- Estado local: progreso y estadísticas guardados en el dispositivo.
+- Criterio de interfaz: una acción principal por pantalla, controles táctiles amplios y navegación corta.
+
 ## Próxima etapa
-Ampliar el catálogo de datos documentados y sumar rondas, personajes, escenarios, recompensas y experiencias de juego sin complicar los controles.
+Ampliar el banco de curiosidades con investigación documental; sumar personajes, escenarios ilustrados, misiones por zonas y rondas variables. Cada nuevo dato deberá tener fuente y revisión editorial antes de entrar al juego.
