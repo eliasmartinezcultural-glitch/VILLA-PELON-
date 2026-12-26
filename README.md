@@ -1,5 +1,17 @@
 # VILLA PELÓN
 
+## Versión 0.22 — la pandilla del valle, edición de personajes
+
+- Rediseño de las ilustraciones maestras de Pichi, Tero y Uvita con mayor riqueza de volumen, materiales, vestuario, accesorios y detalles locales.
+- Pichi conserva su identidad de armadillo rastreador: caparazón segmentado ocre, pañuelo coral, mochila de exploración e insignia.
+- Tero refuerza su silueta de ave vigía: copete rojizo, antifaz, pico naranja, alas verde oliva y plumas diferenciadas.
+- Uvita suma racimo con volumen propio, hoja y zarcillo, delantal de chacra y pequeños detalles de cosecha.
+- Las ilustraciones son vectoriales originales, estáticas y escalables. No se incorporan movimientos, dependencias, imágenes de terceros ni personajes copiados.
+- Se enriquecen las voces: Pichi habla con curiosidad de rastreador; Tero observa y señala detalles; Uvita comparte recuerdos, aprendizajes y compañerismo. Los mensajes rotan para evitar cierres idénticos.
+- Se refuerzan los marcos, escenarios, placas de rol y cuadros de diálogo para que la pandilla se perciba como un equipo de videojuego coherente.
+- Alcance exclusivo: personajes, ilustraciones, presentación y diálogos. No se modifican preguntas, respuestas, puntajes, reglas ni navegación.
+
+
 ## Versión 0.21 — diseño de personajes y diálogos de la pandilla
 
 - Pichi, Tero y Uvita reciben ilustraciones estáticas más elaboradas: siluetas, rasgos, vestuario/accesorios, texturas y detalles propios para que se reconozcan a primera vista.
