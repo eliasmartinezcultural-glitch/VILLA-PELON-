@@ -1,3 +1,11 @@
+## Versión 0.32 — jugabilidad y lectura de respuestas
+
+- Se corrige el solapamiento del círculo indicador con el texto de las opciones: el indicador ahora tiene una columna de espacio reservada y estable.
+- Se unifican las opciones del cuestionario para todos los tamaños de pantalla, con altura táctil, separación y ajuste de texto sin superposiciones.
+- Se afinan los estados visuales de respuesta correcta e incorrecta, foco de teclado y lectura ampliada.
+- Se refuerza el comportamiento en celulares angostos y con texto grande.
+- Se conserva el banco de preguntas, las reglas, puntajes, progreso, navegación y contenidos.
+
 ## Versión 0.31 — arte visual y microdetalle
 
 - Se profundizan contornos, doble borde, relieves, sombras y brillos para reforzar la lectura de cada elemento como pieza de un videojuego.
