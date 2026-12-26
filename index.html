@@ -1085,7 +1085,7 @@ function renderStoryRoom(){
  const lines=localized?script.lines:[
  ["RULO","cusi.svg",storyRoomText("rulo")],["UMA","lechu.svg",storyRoomText("uma")],["KIKO","zori.svg",storyRoomText("kiko")]
  ];
- lines.forEach((line,i)=>dialogue.append(storyRoomLine(line[0],line[0],"assets/"+line[1],line[2],i)));
+ lines.forEach((line,i)=>dialogue.append(storyRoomLine(line[0],line[0],line[1],line[2],i)));
  $("#storyRoomFact").textContent=fact.body[lang]||fact.body.es;
  const source=$("#storyRoomSource");source.replaceChildren();const label=document.createElement("span");label.textContent=(lang==="es"?"FUENTE: ":lang==="pt"?"FONTE: ":lang==="fr"?"SOURCE : ":"SOURCE: ")+fact.source+" · ";const link=document.createElement("a");link.href=fact.url;link.target="_blank";link.rel="noopener noreferrer";link.textContent=lang==="fr"?"CONSULTER LA SOURCE ↗":"CONSULTAR LA FUENTE ↗";source.append(label,link);
  $("#storyRoomPrev").disabled=storyRoomIndex===0;$("#storyRoomNext").textContent=storyRoomIndex===storyRoomIds.length-1?(lang==="es"?"VOLVER A LA PRIMERA ↻":"START AGAIN ↻"):(lang==="es"?"¡OTRA AVENTURA! →":"NEXT STORY →");
