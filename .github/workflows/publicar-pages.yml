@@ -56,7 +56,7 @@ jobs:
           if (!html.includes('friend-stage') || !html.includes('friend-role') || !html.includes('friend-quote')) throw new Error('Falta el rediseño de la pandilla.');
           if (!html.includes('function renderPartyDialogue') || !html.includes('FIN DE PARTIDA') || !html.includes('FIN DEL DESAFÍO')) throw new Error('Faltan los diálogos de cierre de la pandilla.');
           if (!html.includes('animation:none!important') || !html.includes('party-dialogue')) throw new Error('Falta el acabado estático y los cuadros de diálogo.');
-          if (!html.includes('function partyText(key)') || !html.includes('NUEVA PANDILLA') || !html.includes('Cusi')) throw new Error('Falta la identidad y las voces de la pandilla 0.25.');
+          if (!html.includes('function partyText(key)') || !html.includes('MUNDO RENOVADO') || !html.includes('Cusi')) throw new Error('Falta la identidad y las voces de la pandilla 0.25.');
           if (!html.includes('id="friendAtlas"') || !html.includes('const friendDossiers=') || !html.includes('function renderFriendAtlas()')) throw new Error('Faltan las fichas ilustradas y localizadas de la pandilla.');
           if (!html.includes('MAMÍFERO · CUIS') || !html.includes('AVE · LECHUZA') || !html.includes('MAMÍFERO · ZORRINO') || !html.includes('friend-species')) throw new Error('Falta la identidad de especie de Cusi, Lechu o Zori.');
           if (!html.includes('Cusi es un cuisito') || !html.includes('Lechu es una lechucita') || !html.includes('Zori es un zorrinito')) throw new Error('Faltan las descripciones de la nueva pandilla.');
