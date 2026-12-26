@@ -842,7 +842,8 @@ function renderMissionConversation(container,fact,correct){
  });
  container.append(chat);
 }
-\nfunction setMascotMood(mood,streak){const el=$("#quizCompanion");if(!el)return;el.classList.remove("happy","try");if(mood!=="neutral")el.classList.add(mood);const lines={neutral:partyText("intro"),happy:partyText("cusi"),try:partyText("zori")};$("#companionLine").textContent=streak>=3?partyText("streak"):(lines[mood]||lines.neutral)}
+
+function setMascotMood(mood,streak){const el=$("#quizCompanion");if(!el)return;el.classList.remove("happy","try");if(mood!=="neutral")el.classList.add(mood);const lines={neutral:partyText("intro"),happy:partyText("cusi"),try:partyText("zori")};$("#companionLine").textContent=streak>=3?partyText("streak"):(lines[mood]||lines.neutral)}
 function setLechuMood(mood){const el=$(".picture-companion");if(!el)return;const line=el.querySelector("small");if(line)line.textContent=mood==="happy"?"¡Bien visto! ¡Qué buenos ojos!":mood==="try"?"¡Seguimos buscando! ¡La próxima puede ser!":"¡Ojos bien abiertos! Busquemos juntos."}
 let storyDeck=[],storyCursor=0;
 function nextLocalStory(prefix){
