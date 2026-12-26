@@ -2,10 +2,14 @@
 
 Videojuego web familiar, móvil y gratuito para descubrir San Patricio del Chañar, Neuquén.
 
-## Versión 0.3 — Exploración y progreso
+## Versión 0.4 — Juego visual para todas las edades
 
 ### Experiencia
-- Menú principal simple con acceso directo a jugar.
+- Menú principal simplificado: un botón grande para comenzar a jugar y accesos secundarios para curiosidades y colección.
+- Juego visual de cinco rondas: escuchar o leer una consigna breve y tocar una de tres imágenes.
+- Consignas con pictogramas, botones grandes, respuesta visual inmediata, estrellas y celebración final.
+- Lectura opcional de consignas mediante la voz disponible en el dispositivo; el juego sigue funcionando sin esa función.
+- Las aventuras familiares y la exploración del valle quedan agrupadas en un acceso secundario para no sobrecargar el inicio.
 - Juego de curiosidades: cada toque revela un dato diferente.
 - Desafío familiar con preguntas, respuestas y explicación.
 - Colección de descubrimientos y progreso local.
@@ -13,6 +17,7 @@ Videojuego web familiar, móvil y gratuito para descubrir San Patricio del Chañ
 - Exploración por cuatro huellas temáticas: historia, agua, comunidad y misterios.
 - Estadísticas persistentes: descubrimientos, aciertos y partidas.
 - Resultado de misión con porcentaje de precisión y mejor puntuación.
+- La partida visual registra aciertos y rondas completadas.
 - Compartir el juego desde dispositivos compatibles.
 - Reinicio voluntario del progreso, con confirmación.
 - Interfaz adaptable a celulares y pantallas grandes.
@@ -49,5 +54,8 @@ Los datos tienen fuente identificable y enlace de consulta. Las hipótesis y rel
 - Estado local: progreso y estadísticas guardados en el dispositivo.
 - Criterio de interfaz: una acción principal por pantalla, controles táctiles amplios y navegación corta.
 
+## Criterio de experiencia
+El recorrido principal debe poder entenderse sin leer instrucciones largas: un botón para empezar, una consigna breve, tres imágenes grandes para elegir y una recompensa clara. La voz es opcional y utiliza la capacidad de lectura del navegador/dispositivo; no se descarga ni se envía audio. Los accesos secundarios conservan los modos para jugar en familia sin competir con el juego principal.
+
 ## Próxima etapa
-Ampliar el banco de curiosidades con investigación documental; sumar personajes, escenarios ilustrados, misiones por zonas y rondas variables. Cada nuevo dato deberá tener fuente y revisión editorial antes de entrar al juego.
+Probar en teléfonos reales con niños y adultos, ajustar tamaños y tiempos según observación, sumar animaciones suaves y sonidos opcionales, y ampliar los pictogramas con elementos reconocibles del paisaje local. Los nuevos datos históricos seguirán sujetos a verificación y fuente.
