@@ -1,5 +1,15 @@
 # VILLA PELÓN
 
+## Versión 0.23 — atlas ilustrado de la pandilla
+
+- Se incorpora un archivo de personajes desplegable para Pichi, Tero y Uvita, con retratos SVG reutilizados desde las ilustraciones maestras del juego.
+- Cada ficha presenta personalidad, talento, objeto distintivo, territorio asociado, misión y frase característica; el contenido está localizado en español, inglés, portugués y francés.
+- Se suma una paleta cromática propia para cada integrante y un sistema visual de archivo ilustrado, con fichas accesibles mediante teclado y controles nativos.
+- Se refuerza la presentación editorial de la pandilla y se desactivan movimientos residuales de los retratos y acompañantes: los personajes permanecen estáticos.
+- Las imágenes externas consultadas se usaron únicamente como referencia de criterios de diseño; no se copiaron ni incorporaron ilustraciones de terceros. Los retratos del juego siguen siendo SVG originales.
+- Alcance exclusivo: pandilla, presentación, fichas y diálogos. No se modifican preguntas, respuestas, puntajes ni reglas.
+
+
 ## Versión 0.22 — la pandilla del valle, edición de personajes
 
 - Rediseño de las ilustraciones maestras de Pichi, Tero y Uvita con mayor riqueza de volumen, materiales, vestuario, accesorios y detalles locales.
