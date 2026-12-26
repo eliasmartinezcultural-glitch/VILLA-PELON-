@@ -1,6 +1,15 @@
 # VILLA PELÓN
 
-## Versión 0.18 — historias locales dentro de cada partida
+## Versión 0.19 — universo ilustrado y pandilla del valle
+
+- Se incorpora una pandilla original de personajes dibujados en SVG: Pichi, armadillo explorador; Tero, pájaro curioso; y Uvita, personaje inspirado en la uva y las chacras.
+- Los personajes aparecen en la bienvenida y acompañan desafíos de preguntas y observación.
+- Pichi cambia sus mensajes y expresión según el resultado de las respuestas; Tero celebra los aciertos y anima a seguir intentando.
+- Se refuerza el lenguaje visual de videojuego con texturas, bordes dibujados, tarjetas de personaje, sombras de volumen y animaciones suaves.
+- Las ilustraciones son vectoriales originales, livianas y adaptables a pantallas chicas; se respeta la preferencia del sistema por movimiento reducido.
+
+
+## Versión 0.19 — historias locales dentro de cada partida
 
 - Se suma una capa opcional de relatos y curiosidades locales durante el desafío de preguntas y el minijuego visual.
 - Cada postal presenta título, texto, categoría y fuente; el contenido se muestra en el idioma seleccionado cuando existe traducción.
@@ -11,7 +20,7 @@
 
 Videojuego web familiar, móvil y gratuito para descubrir San Patricio del Chañar, Neuquén.
 
-## Versión 0.18 — reinicio de partidas e identidad chañarense
+## Versión 0.19 — reinicio de partidas e identidad chañarense
 
 - Se agrega un botón visible para reiniciar la partida actual desde el principio, tanto en el desafío de preguntas como en el juego visual. Solicita confirmación y conserva la colección, los récords y las estrellas acumuladas.
 - Se distingue el reinicio de una partida del borrado total del progreso, que permanece como acción separada en Ajustes.
