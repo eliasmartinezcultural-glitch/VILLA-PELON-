@@ -1,3 +1,15 @@
+# VILLA PELÓN
+
+## Versión 0.30 — mundo de aventura familiar
+
+- Renovación integral de la estética para reforzar la sensación de videojuego familiar: cielo, paisaje del valle, luz, profundidad, relieves, superficies cálidas y detalles de exploración.
+- Se amplía la paleta con verdes de paisaje, turquesas de agua, crema, arena, dorados, coral y lavanda, manteniendo una identidad visual coherente.
+- Se mejora la presentación de Rulo, Uma y Kiko con un campamento de pandilla más claro y expresivo.
+- Se jerarquizan los botones principales, las misiones y las tarjetas para que sean fáciles de reconocer y tocar desde celulares.
+- Se ajustan tamaños, espacios y distribución para pantallas angostas y tabletas; se conserva el respeto por la preferencia de movimiento reducido.
+- Se actualiza la caché offline y la validación automática de publicación.
+- Alcance visual: no se alteran preguntas, respuestas, puntajes, progreso ni reglas del juego.
+
 ## Versión 0.27 — pandilla con identidad y diálogos culturales
 
 - Los tres compañeros reciben nombres propios de personajes: Rulo (cuis), Uma (lechucita) y Kiko (zorrinito). La especie queda como parte de su identidad, no como su nombre.
