@@ -2,6 +2,21 @@
 
 Videojuego web familiar, móvil y gratuito para descubrir San Patricio del Chañar, Neuquén.
 
+## Versión 0.13 — Juego amable para todas las edades
+
+- Se establece una ley editorial permanente: VILLA PELÓN es un videojuego familiar, amable, alegre y apto para todo público.
+- Quedan fuera de las partidas los contenidos partidarios, electorales, policiales, delictivos, violentos, de accidentes y de conflictos que puedan convertir el juego en un espacio de discusión.
+- La actualidad se presenta como **Novedades del Chañar**: cultura, turismo, naturaleza, producción, gastronomía, deportes, espacios comunitarios, actividades y propuestas locales. Cada novedad conserva fecha y fuente; un dato fechado no se presenta como si fuera una situación en vivo.
+- Las preguntas deben ser directas, con una sola interpretación, cuatro opciones distintas, una única respuesta correcta y una explicación amable para cada opción. No se permiten trampas, dobles sentidos, ironías hirientes ni opciones engañosas.
+- Los errores no ridiculizan ni castigan: explican con claridad y animan a seguir. Los resultados celebran el recorrido y el aprendizaje, no comparan a integrantes de una familia.
+- El núcleo incorpora un filtro técnico que excluye preguntas que no cumplan la estructura básica o que incluyan términos de temas expresamente excluidos. Este filtro ayuda, pero no reemplaza la revisión humana de claridad, contexto y tono.
+- Se suaviza el lenguaje de portada, exploración, Tratayén y resultados; el juego invita a descubrir en equipo.
+- Se mantienen los cuatro idiomas, el progreso local, la accesibilidad, la música instrumental original opcional y el modo sin conexión.
+
+### Control editorial obligatorio para futuras preguntas
+
+Antes de incorporar una pregunta, verificar: ¿la entiende un chico y también una persona mayor?, ¿se interpreta de una sola manera?, ¿tiene una respuesta verificable?, ¿las cuatro opciones son respetuosas y plausibles?, ¿la explicación enseña sin avergonzar?, ¿el tema suma curiosidad y disfrute familiar? Si alguna respuesta es no, la pregunta no se publica.
+
 ## Versión 0.12 — Chañar vivo: actualidad y gran recorrido
 
 - Se incorporan cinco desafíos de actualidad local con fecha y fuente: Casa de Turismo, muestra fotográfica Huellas, Agua y Tierra, Centro Deportivo Comunitario, sala de elaboración de alimentos y Feria Sabores y Amigos.
