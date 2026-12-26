@@ -1,1 +1,50 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 220" role="img" aria-label="Cusi, cuisito infantil color miel"><ellipse cx="120" cy="202" rx="68" ry="8" fill="#614b38" opacity=".16"/><path d="M48 94Q27 60 46 43Q68 27 88 70Z" fill="#c98d58" stroke="#65452f" stroke-width="6"/><path d="M52 51Q66 39 77 68L58 78Z" fill="#f4c8a2"/><path d="M150 70Q170 30 194 47Q211 64 185 99Z" fill="#c98d58" stroke="#65452f" stroke-width="6"/><path d="M177 56Q192 48 198 66L181 82Z" fill="#f4c8a2"/><ellipse cx="120" cy="132" rx="83" ry="66" fill="#d99d65" stroke="#65452f" stroke-width="7"/><ellipse cx="119" cy="151" rx="57" ry="42" fill="#f6dfbd"/><ellipse cx="120" cy="99" rx="70" ry="57" fill="#e8b47d" stroke="#65452f" stroke-width="6"/><ellipse cx="91" cy="111" rx="8" ry="11" fill="#382b28"/><ellipse cx="148" cy="111" rx="8" ry="11" fill="#382b28"/><circle cx="94" cy="107" r="2.8" fill="#fff"/><circle cx="151" cy="107" r="2.8" fill="#fff"/><ellipse cx="120" cy="132" rx="10" ry="7" fill="#8e5945"/><path d="M111 143Q120 153 130 143" fill="none" stroke="#65452f" stroke-width="4" stroke-linecap="round"/><ellipse cx="74" cy="134" rx="12" ry="7" fill="#eea28e" opacity=".7"/><ellipse cx="166" cy="134" rx="12" ry="7" fill="#eea28e" opacity=".7"/><path d="M73 179Q66 193 79 197L99 197L103 187M143 187L148 197L169 197Q180 191 168 179" fill="#b8794c" stroke="#65452f" stroke-width="5" stroke-linejoin="round"/><path d="M83 75Q120 57 158 75" fill="none" stroke="#f8d9ae" stroke-width="5" stroke-linecap="round"/><path d="M91 69Q120 60 149 69" fill="none" stroke="#fff0d7" stroke-width="3" stroke-linecap="round"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 360" role="img" aria-label="Cusi, cuisito explorador de pelaje miel">
+<defs>
+ <linearGradient id="fur" x2=".2" y2="1"><stop stop-color="#ffd28b"/><stop offset=".58" stop-color="#d99558"/><stop offset="1" stop-color="#ad6847"/></linearGradient>
+ <linearGradient id="belly" x2="0" y2="1"><stop stop-color="#fff4d6"/><stop offset="1" stop-color="#e9c99d"/></linearGradient>
+ <linearGradient id="bag" x2="0" y2="1"><stop stop-color="#78c58a"/><stop offset="1" stop-color="#33866b"/></linearGradient>
+ <radialGradient id="cheek"><stop stop-color="#ff9e8b" stop-opacity=".8"/><stop offset="1" stop-color="#ff9e8b" stop-opacity="0"/></radialGradient>
+ <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%"><feGaussianBlur stdDeviation="5"/></filter>
+</defs>
+<ellipse cx="213" cy="329" rx="118" ry="13" fill="#594333" opacity=".22" filter="url(#shadow)"/>
+<!-- mochila -->
+<path d="M276 177Q333 168 340 229L328 285Q302 307 269 286L251 220Z" fill="url(#bag)" stroke="#70452f" stroke-width="8" stroke-linejoin="round"/>
+<path d="M281 205Q306 188 328 211L324 244Q301 258 277 239Z" fill="#a7df92" stroke="#286c5d" stroke-width="5"/>
+<path d="M289 220l15 12 14-15" fill="none" stroke="#fff2bd" stroke-width="6" stroke-linecap="round"/>
+<path d="M272 187Q249 205 254 246" fill="none" stroke="#815039" stroke-width="11" stroke-linecap="round"/>
+<!-- orejas -->
+<ellipse cx="112" cy="104" rx="38" ry="50" transform="rotate(-22 112 104)" fill="url(#fur)" stroke="#75482f" stroke-width="9"/>
+<ellipse cx="116" cy="105" rx="21" ry="31" transform="rotate(-22 116 105)" fill="#f5b7a0"/>
+<ellipse cx="286" cy="104" rx="38" ry="50" transform="rotate(22 286 104)" fill="url(#fur)" stroke="#75482f" stroke-width="9"/>
+<ellipse cx="282" cy="105" rx="21" ry="31" transform="rotate(22 282 105)" fill="#f5b7a0"/>
+<!-- cuerpo -->
+<ellipse cx="208" cy="241" rx="127" ry="91" fill="url(#fur)" stroke="#75482f" stroke-width="10"/>
+<ellipse cx="210" cy="262" rx="82" ry="61" fill="url(#belly)" stroke="#d2a878" stroke-width="4"/>
+<!-- patas -->
+<path d="M117 282Q103 303 119 316L158 316Q171 308 159 285M256 285Q245 307 263 318L303 316Q317 303 297 280" fill="#b9784e" stroke="#75482f" stroke-width="8" stroke-linejoin="round"/>
+<path d="M126 310l-1 10m14-10v10m139-10v10m14-10v10" stroke="#f5d2a4" stroke-width="5" stroke-linecap="round"/>
+<!-- cabeza -->
+<ellipse cx="209" cy="159" rx="115" ry="105" fill="url(#fur)" stroke="#75482f" stroke-width="10"/>
+<path d="M119 91Q208 28 298 94" fill="none" stroke="#ffe1a7" stroke-width="11" stroke-linecap="round" opacity=".9"/>
+<ellipse cx="208" cy="205" rx="74" ry="47" fill="#fff0d3" stroke="#d4a16f" stroke-width="4"/>
+<!-- ojos -->
+<ellipse cx="165" cy="150" rx="19" ry="25" fill="#fff"/>
+<ellipse cx="252" cy="150" rx="19" ry="25" fill="#fff"/>
+<ellipse cx="170" cy="154" rx="10" ry="15" fill="#382a29"/>
+<ellipse cx="247" cy="154" rx="10" ry="15" fill="#382a29"/>
+<circle cx="174" cy="146" r="5" fill="#fff"/><circle cx="251" cy="146" r="5" fill="#fff"/>
+<ellipse cx="132" cy="192" rx="28" ry="17" fill="url(#cheek)"/><ellipse cx="284" cy="192" rx="28" ry="17" fill="url(#cheek)"/>
+<ellipse cx="209" cy="190" rx="13" ry="9" fill="#8c4d43"/>
+<path d="M195 210Q210 228 226 210" fill="none" stroke="#75482f" stroke-width="6" stroke-linecap="round"/>
+<path d="M194 197l-35 4m36 6-30 13m68-23 34 4m-35 6 30 13" stroke="#85543a" stroke-width="3" stroke-linecap="round" opacity=".8"/>
+<!-- pañuelo -->
+<path d="M128 236Q208 267 287 234L274 267Q208 294 142 265Z" fill="#ff775e" stroke="#9e493c" stroke-width="7"/>
+<path d="M272 250Q302 258 299 289L271 277Z" fill="#ff9a68" stroke="#9e493c" stroke-width="6"/>
+<path d="M157 249Q207 268 258 250" fill="none" stroke="#ffd1a0" stroke-width="5" stroke-linecap="round"/>
+<!-- insignia -->
+<circle cx="299" cy="267" r="15" fill="#ffe17c" stroke="#9e493c" stroke-width="4"/><path d="M299 256l3 8 8 3-8 3-3 8-3-8-8-3 8-3Z" fill="#fff8d9"/>
+<!-- destellos y huellitas -->
+<path d="M75 65l6 16 16 6-16 6-6 16-6-16-16-6 16-6Z" fill="#fff4ad" stroke="#e6a64c" stroke-width="3"/>
+<circle cx="344" cy="104" r="7" fill="#fff1a1"/><circle cx="363" cy="126" r="4" fill="#fff1a1"/>
+<path d="M72 270q-7-17-18-9q-8 8 7 19q-2 14 10 11q10-2 4-15q16-5 7-14q-6-5-10 8Z" fill="#fff4d6" opacity=".8"/>
+</svg>
