@@ -2,6 +2,28 @@
 
 Videojuego web familiar, móvil y gratuito para descubrir San Patricio del Chañar, Neuquén.
 
+## Versión 0.8 — Lectura clara y nuevas herramientas de juego
+
+### Claridad visual y textos
+- Se aumentó el tamaño y el interlineado de textos de lectura, preguntas, explicaciones, fuentes y controles.
+- Se mejoró el contraste y la jerarquía entre títulos, instrucciones, datos y acciones.
+- Se ajustaron los textos pequeños en tarjetas, postales, botones y pantallas de juego para que sean más legibles en teléfonos.
+- Los nuevos controles de pista y salto están traducidos al español, inglés, portugués y francés.
+- Se reforzó el foco visible para navegación con teclado y el área táctil de los controles.
+
+### Más jugabilidad
+- El desafío de preguntas ahora muestra una barra de avance, puntos y racha de respuestas correctas.
+- La racha se reinicia cuando se falla o se pasa una pregunta; el mejor récord de racha queda guardado en el dispositivo.
+- Se incorporó una pista por pregunta, con información contextual vinculada a la fuente local del dato.
+- Se puede pasar una pregunta sin quedar bloqueado: el juego revela la respuesta correcta y permite continuar.
+- Se mantiene la explicación después de responder, el enlace a la fuente, la colección de descubrimientos y la misión diaria compartida por fecha.
+
+### Criterios de producto
+- La pantalla principal sigue llevando directamente al juego: tocar y jugar, sin tutorial obligatorio.
+- Se conserva la identidad visual cálida del valle y las referencias a lugares reales de San Patricio del Chañar.
+- La información histórica mantiene sus fuentes; no se agregan fechas, testimonios ni datos locales sin respaldo.
+- Sin cuentas, sin recopilación de datos personales y sin servicios pagos.
+
 ## Versión 0.7 — Chañar jugable, misión diaria y modo sin conexión
 
 ### Evolución del juego
@@ -36,15 +58,6 @@ Videojuego web familiar, móvil y gratuito para descubrir San Patricio del Chañ
 - Efectos sonoros del juego y música de fondo se controlan por separado.
 - Acceso a una interpretación de Larva, banda formada en San Patricio del Chañar, mediante un enlace externo a un video publicado por Fundación BPN. No se reproduce música comercial sin autorización dentro del juego.
 
-### Juego principal
-- El botón principal inicia directamente una partida de preguntas sobre historia, territorio, agua e identidad local.
-- Cada partida selecciona cinco preguntas al azar de un banco inicial de seis preguntas verificables.
-- Cada pregunta presenta cuatro respuestas posibles, con opciones plausibles y botones grandes.
-- Al responder, el juego explica el dato y ofrece el enlace a la fuente.
-- Cada pregunta permite incorporar el descubrimiento a la colección, incluso cuando la respuesta no fue correcta: el objetivo es aprender.
-- Se suman puntos, estrellas, resultados y mejor puntuación.
-- Las curiosidades individuales, la colección, la exploración y el juego visual quedan disponibles como actividades complementarias.
-
 ### Fuentes visuales y culturales
 - [Municipalidad — Nuestra ciudad](https://sanpatricio.gob.ar/nuestra): fotografías y descripciones del balneario municipal y la chacra municipal.
 - [LM Neuquén — De desierto a la Fiesta del Pelón](https://masp.lmneuquen.com/fruticultura/de-desierto-la-fiesta-del-pelon-la-evolucion-san-patricio-del-chanar-y-sus-tradiciones-n1228109): fotografía de floración frutal.
@@ -52,17 +65,5 @@ Videojuego web familiar, móvil y gratuito para descubrir San Patricio del Chañ
 - [Municipalidad — Identidad](https://sanpatricio.gob.ar/identidad): historia local y memoria del territorio.
 - [Municipalidad — Qué hacer](https://www.sanpatricio.gob.ar/quehacer): circuito agroturístico, río y actividades.
 
-### Tecnología
-Sitio estático HTML, CSS y JavaScript. El progreso y las preferencias se guardan localmente mediante `localStorage`. No hay cuentas, instalación, servicios externos de audio ni recopilación de datos personales. Las imágenes fotográficas se cargan desde las páginas de sus fuentes.
-
-## Publicación con GitHub Pages
-1. Abrir **Settings → Pages**.
-2. En **Build and deployment**, elegir **Deploy from a branch**.
-3. Seleccionar **main** y la carpeta **/(root)**.
-4. Guardar y esperar la publicación.
-
-## Criterio editorial
-Los datos deben tener fuente identificable y enlace de consulta. Las hipótesis y relatos pendientes de verificación no se convierten en respuestas correctas ni se presentan como hechos confirmados. Las fotografías deben conservar atribución y contexto. No se incorporan canciones grabadas de terceros sin permiso.
-
-## Próxima etapa
-Ampliar el banco con nuevas fuentes documentales, archivos históricos, testimonios identificados y materiales locales verificables. Crear un atlas jugable por zonas, sumar personajes y misiones, y conseguir autorización o material musical original de artistas locales para una futura banda sonora oficial.
+## Tecnología
+Sitio estático con HTML, CSS y JavaScript; publicación prevista en GitHub Pages. El proyecto no necesita cuenta ni instalación para jugar desde el navegador.
