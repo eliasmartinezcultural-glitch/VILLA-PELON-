@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#173a58"><meta name="app-version" content="0.28"><meta name="apple-mobile-web-app-capable" content="yes"><link rel="manifest" href="./manifest.webmanifest"><meta name="description" content="Una aventura familiar, gratuita y para jugar desde el celular. Descubrí historias, lugares y curiosidades de San Patricio del Chañar.">
+<meta name="theme-color" content="#173a58"><meta name="app-version" content="0.29"><meta name="apple-mobile-web-app-capable" content="yes"><link rel="manifest" href="./manifest.webmanifest"><meta name="description" content="Una aventura familiar, gratuita y para jugar desde el celular. Descubrí historias, lugares y curiosidades de San Patricio del Chañar.">
 <meta name="application-name" content="VILLA PELÓN">
 <link rel="canonical" href="https://eliasmartinezcultural-glitch.github.io/VILLA-PELON-/">
 <meta property="og:type" content="website">
@@ -629,7 +629,31 @@ button:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visi
 }
 @media(prefers-reduced-motion:reduce){.friend-stage .friend-svg,.mission-bubble{animation:none!important}}
 
-/* V0.28 · videojuego móvil y sala narrativa */
+/* V0.29 · La ronda se convierte en un club de mate y aventuras */
+.story-room-welcome{display:flex;align-items:center;gap:12px;padding:13px;margin:12px 0;border-radius:22px;background:linear-gradient(135deg,#d8efcf,#b7dfc6);color:#294d43;box-shadow:0 5px 0 #6c9a79}
+.story-room-welcome-art{display:flex;align-items:end;flex:0 0 112px}.story-room-welcome-art img{width:47px;height:61px;object-fit:contain;margin-right:-10px;filter:drop-shadow(0 3px 1px #52725b55)}
+.story-room-welcome b{font-size:.75rem;letter-spacing:.09em}.story-room-welcome p{font-size:.76rem;line-height:1.4;margin:4px 0 0}
+.story-room-scene-intro{font-size:.83rem;line-height:1.4;color:#62796a;font-style:italic;margin:-7px 2px 13px}
+.story-line{align-items:flex-end;gap:8px}.story-line img{width:62px;height:62px;flex-basis:62px;border:3px solid #fff9e9;border-radius:21px;background:radial-gradient(circle at 50% 25%,#fff 0,#f3d5a5 75%);box-shadow:0 4px 0 #b28a5a}
+.story-line-copy{position:relative;padding:12px 13px;border-radius:18px 18px 18px 6px;background:linear-gradient(145deg,#fffef7,#fff5df);box-shadow:0 4px 0 #b7c9a9;transform-origin:left bottom}
+.story-line:nth-child(even) .story-line-copy{border-radius:18px 18px 6px 18px;background:linear-gradient(145deg,#fff4d8,#ffe9ba);transform-origin:right bottom}
+.story-line-copy b{font-size:.7rem;color:#a65c39}.story-line-copy p{font-size:.9rem;line-height:1.48;font-weight:720}
+.story-line-copy .story-aside{display:block;font-size:.67rem;color:#7a7b60;margin-top:5px;font-style:italic}
+.story-room-mate{display:flex;align-items:center;gap:10px;margin:14px 0;padding:12px;border-radius:19px;background:linear-gradient(115deg,#e8c18a,#f5d9a8);color:#4a3828;box-shadow:0 5px 0 #a7794d}
+.story-room-mate .mate-cup{font-size:2.3rem;filter:drop-shadow(0 3px 1px #805c3e55)}
+.story-room-mate>div{flex:1;min-width:0}.story-room-mate b{font-size:.69rem;letter-spacing:.1em}.story-room-mate p{font-size:.7rem;line-height:1.35;margin:3px 0 0}
+.story-room-mate button{padding:10px 9px;min-height:42px;border-radius:12px;background:#31594d;color:#fff8df;font-size:.64rem;font-weight:1000;letter-spacing:.03em;box-shadow:0 3px 0 #203b34}
+.story-room-mate button:active{transform:translateY(2px);box-shadow:0 1px 0 #203b34}
+.story-room-card{background:radial-gradient(circle at 100% 0,#fff9e8 0,#fff1d3 45%,#e8d1a7 100%)}
+.story-room-card h3{font-size:1.55rem;letter-spacing:-.025em}
+.story-room-scene{background:linear-gradient(105deg,#d4efdf,#b8ded5);border:1px solid #fff}
+.story-room-banner{background:linear-gradient(120deg,#f6d78f,#e99a64);border:3px solid #fff5d5;box-shadow:0 6px 0 #8c583c,0 12px 22px #071b2b55}
+.story-room-progress{font-size:.7rem}
+@keyframes storyPopIn{0%{opacity:0;transform:translateY(8px) scale(.98)}100%{opacity:1;transform:translateY(0) scale(1)}}
+.story-line{animation:storyPopIn .28s ease both}.story-line:nth-child(2){animation-delay:.08s}.story-line:nth-child(3){animation-delay:.16s}.story-line:nth-child(4){animation-delay:.24s}.story-line:nth-child(5){animation-delay:.32s}
+@media(max-width:380px){.story-room-welcome-art{flex-basis:88px}.story-room-welcome-art img{width:39px;height:52px}.story-room-welcome p{font-size:.7rem}.story-room-mate{gap:7px;padding:9px}.story-room-mate button{font-size:.58rem;padding:9px 7px}.story-line img{width:53px;height:53px;flex-basis:53px}.story-line-copy p{font-size:.83rem}}
+@media(prefers-reduced-motion:reduce){.story-line{animation:none!important}}
+
 :root{--vp-pop:#ffcc68;--vp-coral:#ff876d;--vp-mint:#a9dfbd;--vp-lilac:#c8b8f0}
 .story-room-banner{display:flex;align-items:center;gap:13px;padding:15px;border:2px solid #fff3c8;border-radius:22px;background:linear-gradient(120deg,#f6d78f,#ef9c68);color:#314b45;box-shadow:0 6px 0 #8c583c,0 12px 22px #071b2b55;margin:14px 0}
 .story-room-banner>span{font-size:2.6rem;filter:drop-shadow(0 3px 0 #fff8d9)}
@@ -693,17 +717,20 @@ button{ -webkit-tap-highlight-color:transparent;touch-action:manipulation}
 <section id="storyRoom" class="screen">
 <div class="screenhead"><button class="back" data-home aria-label="Inicio">⌂</button><h2>La ronda de la pandilla</h2></div>
 <p class="lead">Acá no hay puntos, apuro ni respuestas equivocadas. Hay historias reales del Chañar, tres amigos con muchas preguntas y alguna ocurrencia fuera de libreto.</p>
-<div class="story-room-banner"><span>🎬</span><div><b>UN ENCUENTRO CON RULO, UMA Y KIKO</b><small>Curiosidades contadas en ronda · Para mirar, escuchar y compartir</small></div></div>
-<div class="story-room-progress"><span id="storyRoomCount">ESCENA 1</span><span>✦ ✦ ✦</span></div>
+<div class="story-room-banner"><span>🧉</span><div><b>EL CLUB DEL MATE Y LAS HISTORIAS</b><small>Una ronda sin apuro: anécdotas, aventuras y datos del Chañar contados por tres amigos bastante particulares.</small></div></div>
+<div class="story-room-welcome"><div class="story-room-welcome-art"><img src="./assets/cusi.svg" alt="Rulo"><img src="./assets/lechu.svg" alt="Uma"><img src="./assets/zori.svg" alt="Kiko"></div><div><b>¡ACOMODÁ EL BANQUITO!</b><p>Rulo trajo preguntas, Uma trajo la libreta y Kiko… bueno, Kiko dijo que traía el mate. Hay que ver si trajo el termo.</p></div></div>
+<div class="story-room-progress"><span id="storyRoomCount">RONDA 1 · ESCENA 1</span><span>🧉 ✦ ✦</span></div>
 <article class="story-room-card" aria-live="polite">
 <div class="story-room-scene"><span id="storyRoomEmoji">🌿</span><span id="storyRoomCategory">HISTORIA DEL VALLE</span></div>
 <h3 id="storyRoomTitle">¡Arranca la ronda!</h3>
+<p class="story-room-scene-intro" id="storyRoomIntro">Tres amigos, un mate y una historia para descubrir.</p>
 <div id="storyRoomDialogue" class="story-room-dialogue"></div>
-<div class="story-room-fact"><span>🔎 EL DATO REAL</span><p id="storyRoomFact"></p></div>
+<div class="story-room-fact"><span>🔎 EL DATO REAL, SIN AGREGARLE CUENTOS</span><p id="storyRoomFact"></p></div>
 <p class="story-room-source" id="storyRoomSource"></p>
 </article>
+<div class="story-room-mate"><div class="mate-cup">🧉</div><div><b>LA MATEADA SIGUE</b><p id="storyRoomMateLine">El mate está listo. La conversación, también.</p></div><button type="button" id="storyRoomMate">OTRA OCURRENCIA</button></div>
 <div class="story-room-controls"><button type="button" class="action alt" id="storyRoomPrev">← ANTERIOR</button><button type="button" class="action" id="storyRoomNext">¡OTRA HISTORIA! →</button></div>
-<p class="story-room-note">La pandilla pone el humor; los datos y sus fuentes se mantienen identificados. Si una historia necesita contexto, lo vas a encontrar en su fuente.</p>
+<p class="story-room-note">Los diálogos, chistes y aventuras de la pandilla son ficción. Los datos destacados están documentados y tienen su fuente para consultar.</p>
 <button class="action alt" data-home>VOLVER AL VALLE</button>
 </section>
 <section id="curiosities" class="screen"><div class="screenhead"><button class="back" data-home>←</button><h2 data-t="curiosities">Curiosidades</h2></div><p class="lead" data-t="curioLead">Apretá el botón. Cada toque revela una sorpresa del Chañar.</p><div class="counter" id="counter"></div><article class="card" aria-live="polite"><div class="bigemoji" id="factEmoji">🎁</div><div class="kicker" id="factCategory"></div><h3 id="factTitle" data-t="readyTitle">¿Qué descubriremos?</h3><p id="factBody" data-t="readyBody">¡Tocá y descubrí!</p><p class="source" id="factSource"></p></article><button class="action" id="nextFact" data-t="reveal">🎲 ¡SORPRENDEME!</button></section>
@@ -711,9 +738,9 @@ button{ -webkit-tap-highlight-color:transparent;touch-action:manipulation}
 <section id="expedition" class="screen"><div class="screenhead"><button class="back" data-home>←</button><h2 data-t="expedition">Explorar el valle</h2></div><p class="lead" data-t="expeditionLead">Cada rincón guarda una historia. Elegí una huella para empezar.</p><div id="zoneList" class="zone-list"></div><button class="action alt" data-screen="curiosities" data-t="surpriseExplore">SORPRENDERME CON UN DATO</button></section><section id="collection" class="screen"><div class="screenhead"><button class="back" data-home>←</button><h2 data-t="collection">Mis descubrimientos</h2></div><p class="lead" data-t="collectionLead">¡Mirá todo lo que aprendiste!</p><article class="card"><div class="kicker" data-t="yourProgress">TU PROGRESO</div><h3 id="score">0</h3><div class="progress"><span id="progressBar"></span></div><p id="progressText"></p></article><div class="stat-grid"><div class="stat"><b id="statFacts">0</b><small data-t="statFacts">DATOS</small></div><div class="stat"><b id="statQuiz">0</b><small data-t="statQuiz">ACIERTOS</small></div><div class="stat"><b id="statRounds">0</b><small data-t="statRounds">JUGADAS</small></div><div class="stat"><b id="statPoints">0</b><small data-t="statPointsLabel">PUNTOS</small></div></div><div id="localBadges" class="local-badges" aria-live="polite"></div><div id="collectionList"></div><button class="action" data-screen="curiosities" data-t="discoverMore">¡DESCUBRIR MÁS!</button></section>
 <section id="settings" class="screen"><div class="screenhead"><button class="back" data-home>←</button><h2 data-t="settingsTitle">Ajustes</h2></div><p class="lead" data-t="settingsLead">Prepará el juego para tu familia.</p><article class="card"><div class="settingrow"><label for="language" data-t="languageLabel">Idioma</label><select id="language"><option value="es">🇦🇷 Español</option><option value="en">🇬🇧 English</option><option value="pt">🇧🇷 Português</option><option value="fr">🇫🇷 Français</option></select></div><div class="settingrow"><label for="sound" data-t="soundLabel">Efectos del juego</label><select id="sound"><option value="on" data-t="on">Activados</option><option value="off" data-t="off">Desactivados</option></select></div><div class="settingrow"><label for="musicSetting" data-t="musicLabel">Música de fondo</label><select id="musicSetting"><option value="on" data-t="musicOn">Activada</option><option value="off" data-t="musicOff">Silencio</option></select></div><div class="settingrow volume-row"><label for="musicVolume">🔉 Volumen de música <output id="musicVolumeValue">45%</output></label><input id="musicVolume" type="range" min="0" max="100" step="1" value="45" aria-label="Volumen de música"></div><div class="settingrow"><label for="textSize" data-t="textSizeLabel">Tamaño de texto</label><select id="textSize"><option value="normal" data-t="textNormal">Normal</option><option value="large" data-t="textLarge">Grande</option></select></div><div class="settingrow"><label for="contrastMode" data-t="contrastLabel">Contraste</label><select id="contrastMode"><option value="normal" data-t="contrastNormal">Estándar</option><option value="high" data-t="contrastHigh">Alto contraste</option></select></div><p class="source" data-t="settingsNote">El progreso queda guardado en este dispositivo. No pedimos cuentas ni datos personales.</p></article><button class="action" data-home data-t="saveSettings">¡LISTO!</button><button class="action alt" id="shareGame" data-t="shareGame">COMPARTIR EL JUEGO ↗</button><button class="action" type="button" data-share="whatsapp">🟢 ENVIAR POR WHATSAPP</button><button class="action alt" type="button" data-share="copy">🔗 COPIAR ENLACE</button><button class="action danger" id="resetProgress" data-t="resetProgress">BORRAR MI PROGRESO</button></section>
 <section id="credits" class="screen"><div class="screenhead"><button class="back" data-home aria-label="Inicio">⌂</button><h2>Créditos</h2></div><p class="lead">Una aventura hecha para celebrar el lugar que compartimos.</p><article class="credits-card"><div class="bigemoji">🌿</div><div class="credit-line"><b>IDEA, DIRECCIÓN Y DESARROLLO</b>Elías Martínez</div><div class="credit-line"><b>PRODUCCIÓN</b>Ocarina Producciones</div><div class="credit-line"><b>PROPÓSITO</b>Un videojuego familiar, gratuito y accesible para descubrir San Patricio del Chañar.</div><div class="credit-line"><b>CONTENIDOS Y DOCUMENTACIÓN</b>Fuentes históricas, institucionales y periodísticas identificadas en cada ficha y desafío. La información se presenta con atribución y fecha cuando corresponde.</div><div class="credit-line"><b>IMÁGENES</b>Municipalidad de San Patricio del Chañar y fotografía publicada por LM Neuquén. Las imágenes conservan sus atribuciones de origen.</div><div class="credit-line"><b>MÚSICA Y SONIDO</b>Melodía instrumental original generada en el navegador para esta experiencia.</div><div class="credit-line"><b>TECNOLOGÍA</b>HTML, CSS y JavaScript · GitHub Pages. Sin cuentas, sin cobros y sin recopilar datos personales.</div></article><div class="credits-signature">Un proyecto independiente para jugar, aprender y compartir.<strong>VILLA PELÓN</strong>San Patricio del Chañar · Neuquén</div><button class="action" data-share="whatsapp">🟢 COMPARTIR ESTA AVENTURA</button><button class="action alt" data-home>VOLVER AL JUEGO</button></section>
-<footer class="foot">VILLA PELÓN · VERSIÓN 0.28 · <span data-t="footerLine">Historias para descubrir en familia.</span></footer>
+<footer class="foot">VILLA PELÓN · VERSIÓN 0.29 · <span data-t="footerLine">Historias para descubrir en familia.</span></footer>
 </main><div class="toast" id="toast" role="status"></div>
-<script src="./core.js?v=0.28"></script><script>
+<script src="./core.js?v=0.29"></script><script>
 const localStorage=window.VillaCore.storage;
 const facts=[
 {id:"founding",emoji:"📅",cat:{es:"HISTORIA",en:"HISTORY",pt:"HISTÓRIA",fr:"HISTOIRE"},title:{es:"Una fecha para recordar",en:"A date to remember",pt:"Uma data para lembrar",fr:"Une date à retenir"},body:{es:"La Carta Orgánica Municipal reconoce el 21 de mayo de 1973 como fecha de fundación de San Patricio del Chañar. Es la fecha institucional: la historia del territorio y de quienes lo habitaron viene de mucho antes.",en:"The Municipal Charter recognizes May 21, 1973 as the founding date of San Patricio del Chañar. This is the official civic date; the territory's human history goes back much further.",pt:"A Carta Orgânica Municipal reconhece 21 de maio de 1973 como data de fundação de San Patricio del Chañar. É a data institucional; a história humana do território é muito anterior.",fr:"La Charte municipale reconnaît le 21 mai 1973 comme date de fondation de San Patricio del Chañar. C'est la date institutionnelle ; l'histoire humaine du territoire est bien plus ancienne."},source:"Carta Orgánica Municipal · art. 2",url:"https://boficial.neuquen.gov.ar/Boletines/bo04021302862a.pdf#page=3"},
@@ -961,32 +988,109 @@ function applyLanguage(){document.documentElement.lang=lang;applyAccessibility()
 $("#musicVolume").addEventListener("input",e=>setMusicVolume(e.target.value));$("#language").addEventListener("change",e=>{lang=e.target.value;localStorage.setItem("vp-lang",lang);applyLanguage()});$("#sound").addEventListener("change",e=>{sound=e.target.value;localStorage.setItem("vp-sound",sound);if(sound==="on")beep()});$("#musicSetting").addEventListener("change",e=>setMusic(e.target.value));$("#musicToggle").addEventListener("click",()=>setMusic(music==="on"?"off":"on"));document.addEventListener("pointerdown",()=>{if(music==="on")startAmbientMusic()},{once:true});applyLanguage();renderFriendAtlas();updateMusicButton();
 if("serviceWorker" in navigator && location.protocol!=="file:"){window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js",{updateViaCache:"none"}).then(reg=>reg.update()).catch(()=>{}))}
 
-/* V0.28 · La ronda: relatos conversados sin puntaje ni presión */
+/* V0.29 · Comedia de aventuras chañarenses alrededor del mate */
 const storyRoomIds=["founding","dam","damyear","orchard","tratayen","reservoir","chañar-name","first-fruit","japanese-colony"];
-let storyRoomIndex=0;
-const storyRoomVoices={
- es:{rulo:["¡Encontré una pista! Y no, no era una miga de galletita.","¿Esto pasó de verdad? ¡Prometo no interrumpir… mucho!","¡Mi bolsito de explorador no estaba preparado para semejante dato!"],uma:["Vamos por partes: este es el dato que está documentado.","La fuente nos ayuda a separar lo que sabemos de lo que todavía es una pregunta.","¡Una buena historia también necesita mirar con atención!"],kiko:["Yo traje pochoclos para escuchar. ¿Alguien quiere?","¡Eso merece una ronda de preguntas y una merienda!","Conclusión: el Chañar tiene más historias que pelos en mi cola."]},
- en:{rulo:["I found a clue! And no, it wasn't a cookie crumb.","Did this really happen? I'll try not to interrupt… much!"],uma:["Let's take it step by step: this is the documented fact.","The source helps us separate what we know from what is still a question."],kiko:["I brought popcorn for the story. Anyone want some?","That deserves a round of questions and a snack!"]},
- pt:{rulo:["Encontrei uma pista! E não era uma migalha de biscoito.","Isso aconteceu mesmo? Prometo não interromper… muito!"],uma:["Vamos por partes: este é o dado documentado.","A fonte ajuda a separar o que sabemos do que ainda é uma pergunta."],kiko:["Trouxe pipoca para ouvir a história. Alguém quer?","Isso merece uma rodada de perguntas e um lanche!"]},
- fr:{rulo:["J'ai trouvé un indice ! Et ce n'était pas une miette.","C'est vraiment arrivé ? Je promets de ne pas interrompre… trop !"],uma:["Allons étape par étape : voici le fait documenté.","La source nous aide à distinguer ce que nous savons de ce qui reste une question."],kiko:["J'ai apporté du pop-corn pour écouter. Quelqu'un en veut ?","Cela mérite une série de questions et un goûter !"]}
+let storyRoomIndex=0,storyRoomJokeIndex=0;
+const storyRoomScripts={
+founding:{intro:"La pandilla discute cuándo empieza una historia… y Kiko quiere ponerle fecha hasta al último bizcochito.",lines:[
+["RULO","cusi.svg","¡Hoy vamos a descubrir cuándo empezó el Chañar! Traje una pala por si hay que desenterrar el comienzo."],
+["UMA","lechu.svg","La pala queda guardada, Rulo. Primero leemos. La Carta Orgánica reconoce una fecha institucional: el 21 de mayo de 1973."],
+["KIKO","zori.svg","¡Perfecto! Entonces hoy es el cumpleaños oficial. ¿Trajeron torta? Yo traje una vela. Bueno… era una zanahoria con imaginación."],
+["RULO","cusi.svg","¿Y antes de esa fecha no había nada? ¿El paisaje estaba esperando que alguien cortara la cinta?"],
+["UMA","lechu.svg","¡Claro que había historia! La fecha marca la fundación institucional. El territorio y las personas que lo habitaron tienen una historia mucho más larga."],
+["KIKO","zori.svg","Anotado: no confundir cumpleaños del pueblo con cumpleaños del paisaje. Igual, al paisaje le debemos una torta."]]},
+dam:{intro:"Una expedición para medir una obra enorme. Kiko propone usar una regla escolar. Uma pide que alguien le explique la escala.",lines:[
+["RULO","cusi.svg","¡Miren esa cifra! La presa El Chañar tiene 6.700 metros de longitud de coronamiento. ¿Quién tiene una cinta métrica larga?"],
+["KIKO","zori.svg","Yo tengo un hilo. Si lo estiramos desde acá hasta… bueno, necesitaríamos muchísimo hilo. Y una paciencia del tamaño de una montaña."],
+["UMA","lechu.svg","La ficha del ORSEP también informa 17,50 metros de altura. Forma parte del complejo Cerros Colorados y cumple funciones de compensación y riego."],
+["RULO","cusi.svg","¿Se puede saltar por arriba?"],
+["UMA","lechu.svg","No, Rulo. Es una obra de infraestructura, no una rayuela gigante. Y el agua requiere cuidado y planificación."],
+["KIKO","zori.svg","Entonces guardo la tiza. ¡La regla escolar queda oficialmente jubilada!"]]},
+damyear:{intro:"Kiko intenta organizar una fiesta de aniversario para una obra hidráulica. Rulo quiere llevar globos; Uma busca el dato.",lines:[
+["RULO","cusi.svg","¡Tengo una noticia con agua! La presa El Chañar comenzó a operar en 1979, según el registro del ORSEP."],
+["KIKO","zori.svg","¿1979? ¡Yo ni había nacido! Aunque tampoco había nacido en 1980, ni en 1990… ¡Qué difícil es llegar a tiempo a una historia!"],
+["UMA","lechu.svg","La fecha está en la ficha oficial. La presa conecta agua, infraestructura y producción en la historia del valle."],
+["RULO","cusi.svg","¿Le hacemos una torta con forma de represa?"],
+["KIKO","zori.svg","Sí, pero que no pierda agua por los costados. La última torta que hice terminó siendo sopa."],
+["UMA","lechu.svg","Primero consultamos los datos; después vemos quién se anima a la repostería. Sin obras de emergencia en la cocina."]]},
+orchard:{intro:"La pandilla visita una chacra comunitaria. Kiko llega con una canasta vacía y una explicación sospechosa.",lines:[
+["RULO","cusi.svg","¡Una chacra de diez hectáreas! La información municipal cuenta que allí trabajan 40 familias produciendo hortalizas durante las cuatro estaciones."],
+["KIKO","zori.svg","Yo traje una canasta para ayudar. Está vacía porque pensé que las verduras se iban a subir solitas."],
+["UMA","lechu.svg","La producción también es aprendizaje y trabajo comunitario. No aparece por arte de magia: hay organización, tiempo y cuidado."],
+["RULO","cusi.svg","¿Y si plantamos una zanahoria hoy, mañana tenemos ensalada?"],
+["UMA","lechu.svg","La naturaleza no funciona con entrega exprés, Rulo."],
+["KIKO","zori.svg","¡Menos mal! Porque yo ya había pedido el aderezo para ayer."]]},
+tratayen:{intro:"Una pista antigua aparece en una reseña municipal. Uma pide prudencia; Rulo ya se imagina una búsqueda del tesoro.",lines:[
+["RULO","cusi.svg","¡Atención, equipo! Apareció una historia de Tratayén. ¡Preparen las lupas!"],
+["UMA","lechu.svg","La reseña municipal menciona una mensura de alrededor de 1913 y una colonia que habría tenido unas veinte manzanas."],
+["KIKO","zori.svg","¿Veinte manzanas? ¡Eso es mucha fruta! ¿Hacían compota para todo el valle?"],
+["UMA","lechu.svg","En este caso, manzanas significa cuadras o bloques urbanos, no frutas. Y la fuente plantea con cautela que una crecida pudo haber hecho desaparecer la colonia."],
+["RULO","cusi.svg","Entonces todavía hay preguntas por investigar. ¡Una aventura de documentos!"],
+["KIKO","zori.svg","Yo llevo el mate y ustedes llevan los archivos. Pero prometan que no me hacen ordenar papeles por tamaño de letra."]]},
+reservoir:{intro:"Kiko calcula cuánta agua cabe en un embalse. Su primera respuesta incluye una cantidad preocupante de baldes.",lines:[
+["RULO","cusi.svg","El ORSEP informa una capacidad de 34 hectómetros cúbicos. ¡Eso suena a muchísimo, muchísimo agua!"],
+["KIKO","zori.svg","Yo calculé que entran… un montón de baldes. ¿Mi calculadora sirve si tiene pegada una figurita?"],
+["UMA","lechu.svg","Un hectómetro cúbico equivale a un millón de metros cúbicos. Así que 34 hectómetros cúbicos son 34 millones de metros cúbicos."],
+["RULO","cusi.svg","¡No terminamos de contar ni aunque hagamos turnos!"],
+["KIKO","zori.svg","Propongo contar hasta diez y después tomar mate. Es un método científico… de descanso."],
+["UMA","lechu.svg","La cifra sirve para dimensionar la obra. Y también para recordar que el agua es un recurso que se administra con responsabilidad."]]},
+"chañar-name":{intro:"La pandilla investiga el nombre del lugar. Kiko propone cambiarlo por uno que entre mejor en una etiqueta.",lines:[
+["RULO","cusi.svg","¡Hoy toca descubrir de dónde viene la palabra Chañar! ¿Será el nombre de un superhéroe del monte?"],
+["UMA","lechu.svg","Una reseña del Gobierno de Neuquén explica que deriva de una voz quechua vinculada al chical, un árbol espinoso de madera dura presente en la zona."],
+["KIKO","zori.svg","¡Un árbol con nombre de pista secreta! Yo pensé que era porque alguien gritó '¡Chañar!' cuando se le cayó el mate."],
+["RULO","cusi.svg","Entonces el nombre también guarda una pista del paisaje."],
+["UMA","lechu.svg","Exactamente. Las palabras pueden conservar huellas de la relación entre las personas y el territorio."],
+["KIKO","zori.svg","Me gusta. Igual, si algún día le ponen mi nombre a un árbol, que sea uno que dé bizcochitos."]]},
+"first-fruit":{intro:"Rulo encuentra una fruta y quiere saber cuándo empezó la producción frutícola a tomar escala industrial.",lines:[
+["RULO","cusi.svg","¡Una fruta! ¡Una pista redonda! ¿Cuándo empezó a crecer la producción frutícola del Chañar?"],
+["UMA","lechu.svg","Una reseña del Gobierno de Neuquén señala que en 1975 se produjeron las primeras cantidades industriales de fruta, después de la creación de la Comisión de Fomento."],
+["KIKO","zori.svg","¿Y si hacemos una ensalada histórica? Un poquito de 1975, una pizca de paciencia y mucho trabajo."],
+["RULO","cusi.svg","¡Pero no se come el documento, Kiko!"],
+["UMA","lechu.svg","La fruticultura forma parte de la identidad productiva local. Detrás de cada cosecha hay tareas, conocimiento y familias."],
+["KIKO","zori.svg","Prometo no comerme los documentos. Las frutas… bueno, no prometo nada."]]},
+"japanese-colony":{intro:"Una fotografía de la floración abre una conversación sobre memoria, familias y la colonia japonesa.",lines:[
+["RULO","cusi.svg","¡Qué lindo debe ser ver los frutales en flor! ¿Podemos guardar ese paisaje en una foto?"],
+["UMA","lechu.svg","La muestra fotográfica Harú, de Gustavo Celayes, reunió imágenes de la floración y recordó a integrantes de la colonia japonesa que se afincó en el Chañar en 1973."],
+["KIKO","zori.svg","Yo iba a decir que las flores se habían vestido para una fiesta. Pero esta historia merece que escuchemos primero."],
+["RULO","cusi.svg","¿Y podemos conocer los nombres y las historias de esas familias?"],
+["UMA","lechu.svg","Sí. La memoria se cuenta mejor con fotografías, nombres y testimonios de sus protagonistas. No debemos inventar lo que todavía no conocemos."],
+["KIKO","zori.svg","Entonces hoy brindamos con mate por las historias bien contadas… ¡y por las que todavía nos falta escuchar!"]]}
 };
+const storyRoomJokes=[
+["RULO","¿Quién cebó este mate? ¡Tiene gusto a agua con recuerdos de yerba!"],
+["KIKO","Yo traje el termo. Lo que no traje fue la tapa. ¡Pero el entusiasmo conserva el calor!"],
+["UMA","Regla de la ronda: el que dice «ya vuelvo» no se lleva el mate y desaparece durante tres horas."],
+["RULO","¡Tengo una idea brillante! Vamos a explorar… después de la merienda. Bueno, después de la siesta. Bueno, mañana."],
+["KIKO","Preparé un mapa para la aventura. Tiene una sola indicación: «por acá». ¡Imposible perderse!"],
+["UMA","Kiko, eso no es un mapa. Es una hoja con una flecha dibujada."],
+["RULO","¿Quién se comió el último bizcochito? ¡Necesitamos una investigación con lupa y migas!"],
+["KIKO","Yo no fui. Solo estaba comprobando si el bizcochito seguía crocante. La ciencia exige sacrificios."],
+["UMA","El mate se comparte, las historias también. Los bizcochitos… se cuentan antes de repartir."],
+["RULO","¡Escuché un ruido en el monte! Era mi panza. La expedición necesita provisiones."],
+["KIKO","Tengo un plan de emergencia: sentarnos, respirar y preguntar quién trajo algo rico."],
+["UMA","No todo misterio necesita una lupa. Algunos se resuelven mirando dentro de la bolsa de galletitas."],
+["RULO","¡Me ofrecí para llevar el equipo! ¿Por qué el equipo incluye tres termos y ninguna brújula?"],
+["KIKO","Inventé un mate automático. Funciona perfecto… salvo cuando hay que cebarlo."],
+["UMA","La aventura más difícil de hoy: lograr que Kiko lave el mate antes de guardarlo."]
+];
 function storyRoomText(key){const pack=storyRoomVoices[lang]||storyRoomVoices.es;const list=pack[key]||storyRoomVoices.es[key];return list[storyRoomIndex%list.length]}
-function storyRoomLine(key,name,asset,message){const line=document.createElement("div");line.className="story-line";const img=document.createElement("img");img.src="./assets/"+asset+".svg";img.alt=name;img.loading="lazy";const copy=document.createElement("div");copy.className="story-line-copy";const who=document.createElement("b");who.textContent=name;const p=document.createElement("p");p.textContent=message;copy.append(who,p);line.append(img,copy);return line}
+function storyRoomLine(key,name,asset,message,index){const line=document.createElement("div");line.className="story-line";const img=document.createElement("img");img.src="./assets/"+asset;img.alt=name;img.loading="lazy";const copy=document.createElement("div");copy.className="story-line-copy";const who=document.createElement("b");who.textContent=name;const p=document.createElement("p");p.textContent=message;copy.append(who,p);line.append(img,copy);return line}
 function renderStoryRoom(){
- const id=storyRoomIds[storyRoomIndex];const fact=facts.find(item=>item.id===id);if(!fact)return;
- $("#storyRoomCount").textContent=(lang==="es"?"ESCENA ":lang==="pt"?"CENA ":lang==="fr"?"SCÈNE ":"SCENE ")+(storyRoomIndex+1)+" / "+storyRoomIds.length;
- $("#storyRoomEmoji").textContent=fact.emoji;$("#storyRoomCategory").textContent=fact.cat[lang]||fact.cat.es;
- $("#storyRoomTitle").textContent=fact.title[lang]||fact.title.es;
+ const id=storyRoomIds[storyRoomIndex],fact=facts.find(item=>item.id===id),script=storyRoomScripts[id];if(!fact||!script)return;
+ $("#storyRoomCount").textContent=(lang==="es"?"RONDA ":lang==="pt"?"RODA ":lang==="fr"?"TOUR ":"ROUND ")+(storyRoomIndex+1)+" · "+(lang==="es"?"ESCENA ":"SCÈNE ")+(storyRoomIndex+1)+" / "+storyRoomIds.length;
+ $("#storyRoomEmoji").textContent=fact.emoji;$("#storyRoomCategory").textContent=fact.cat[lang]||fact.cat.es;$("#storyRoomTitle").textContent=fact.title[lang]||fact.title.es;
+ $("#storyRoomIntro").textContent=lang==="es"?script.intro:(lang==="pt"?"Uma conversa divertida da turma, com curiosidades reais do vale.":lang==="fr"?"Une conversation amusante, avec des faits réels de la vallée.":"A funny conversation with real facts from the valley.");
  const dialogue=$("#storyRoomDialogue");dialogue.replaceChildren();
- dialogue.append(storyRoomLine("RULO","RULO","cusi.svg",storyRoomText("rulo")));
- dialogue.append(storyRoomLine("UMA","UMA","lechu.svg",storyRoomText("uma")));
- dialogue.append(storyRoomLine("KIKO","KIKO","zori.svg",storyRoomText("kiko")));
+ const localized=lang==="es";
+ const lines=localized?script.lines:[
+ ["RULO","cusi.svg",storyRoomText("rulo")],["UMA","lechu.svg",storyRoomText("uma")],["KIKO","zori.svg",storyRoomText("kiko")]
+ ];
+ lines.forEach((line,i)=>dialogue.append(storyRoomLine(line[0],line[0],"assets/"+line[1],line[2],i)));
  $("#storyRoomFact").textContent=fact.body[lang]||fact.body.es;
- const source=$("#storyRoomSource");source.replaceChildren();const label=document.createElement("span");label.textContent=(lang==="es"?"FUENTE: ":lang==="pt"?"FONTE: ":lang==="fr"?"SOURCE : ":"SOURCE: ")+fact.source+" · ";const link=document.createElement("a");link.href=fact.url;link.target="_blank";link.rel="noopener noreferrer";link.textContent=lang==="es"?"CONSULTAR DOCUMENTO ↗":lang==="pt"?"CONSULTAR DOCUMENTO ↗":lang==="fr"?"CONSULTER LE DOCUMENT ↗":"VIEW SOURCE ↗";source.append(label,link);
- $("#storyRoomPrev").disabled=storyRoomIndex===0;
- $("#storyRoomNext").textContent=storyRoomIndex===storyRoomIds.length-1?(lang==="es"?"VOLVER AL PRINCIPIO ↻":"START AGAIN ↻"):(lang==="es"?"¡OTRA HISTORIA! →":"NEXT STORY →");
+ const source=$("#storyRoomSource");source.replaceChildren();const label=document.createElement("span");label.textContent=(lang==="es"?"FUENTE: ":lang==="pt"?"FONTE: ":lang==="fr"?"SOURCE : ":"SOURCE: ")+fact.source+" · ";const link=document.createElement("a");link.href=fact.url;link.target="_blank";link.rel="noopener noreferrer";link.textContent=lang==="fr"?"CONSULTER LA SOURCE ↗":"CONSULTAR LA FUENTE ↗";source.append(label,link);
+ $("#storyRoomPrev").disabled=storyRoomIndex===0;$("#storyRoomNext").textContent=storyRoomIndex===storyRoomIds.length-1?(lang==="es"?"VOLVER A LA PRIMERA ↻":"START AGAIN ↻"):(lang==="es"?"¡OTRA AVENTURA! →":"NEXT STORY →");
 }
-$("#storyRoomPrev").addEventListener("click",()=>{if(storyRoomIndex>0){storyRoomIndex--;renderStoryRoom()}});
-$("#storyRoomNext").addEventListener("click",()=>{storyRoomIndex=storyRoomIndex===storyRoomIds.length-1?0:storyRoomIndex+1;renderStoryRoom();beep()});
-
+$("#storyRoomMate").addEventListener("click",()=>{storyRoomJokeIndex=(storyRoomJokeIndex+1)%storyRoomJokes.length;const joke=storyRoomJokes[storyRoomJokeIndex];$("#storyRoomMateLine").textContent=joke[0]+": "+joke[1];beep()});
+$("#storyRoomPrev").addEventListener("click",()=>{if(storyRoomIndex>0){storyRoomIndex--;renderStoryRoom();beep()}});
+$("#storyRoomNext").addEventListener("click",()=>{storyRoomIndex=storyRoomIndex===storyRoomIds.length-1?0:storyRoomIndex+1;renderStoryRoom();$("#storyRoomMateLine").textContent="¡Nueva historia, nuevo mate! Kiko promete que esta vez trajo la tapa.";beep()});
 </script></body></html>
