@@ -2,12 +2,14 @@
 
 Videojuego web familiar, móvil y gratuito para descubrir San Patricio del Chañar, Neuquén.
 
-## Versión 0.10 — Identificación y entrega coherentes
+## Versión 0.10 — entrega, actualización y publicación
 
-- Se unificó la versión visible en el encabezado y el pie de todas las pantallas: **0.10**.
-- Se renovó el identificador de caché del service worker para que los dispositivos instalen el paquete actualizado y retiren la caché anterior.
+- Identificación 0.10 unificada en portada, pie, metadatos y núcleo JavaScript.
+- Service worker con caché villa-pelon-shell-v010; elimina cachés anteriores al activarse.
+- Registro del service worker con updateViaCache: none y comprobación de actualización al cargar la aplicación.
+- Se incorpora publicación automatizada con GitHub Actions, validación de sintaxis JavaScript y despliegue de GitHub Pages desde la rama main.
 - Se conserva la experiencia 0.9: lectura en voz alta, texto grande, alto contraste, música instrumental original, cuatro idiomas, misión diaria, progreso local y juego visual.
-- Esta corrección no altera las reglas, preguntas ni el progreso guardado de los jugadores.
+- La actualización no borra el progreso guardado en el dispositivo.
 
 ## Versión 0.9 — Legibilidad, accesibilidad y experiencia móvil
 
