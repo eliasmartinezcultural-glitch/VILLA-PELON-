@@ -1,4 +1,4 @@
-/* VILLA PELÓN · núcleo local 0.19 */
+/* VILLA PELÓN · núcleo local 0.20 */
 (function(){
 "use strict";
 const storage={
@@ -31,5 +31,5 @@ function isFamilyQuestion(q){
  return !excludedTopics.test(wording);
 }
 function filterFamilyQuestions(items){return items.filter(isFamilyQuestion)}
-window.VillaCore=Object.freeze({storage,shuffle,dailyShuffle,dateSeed,validate,isFamilyQuestion,filterFamilyQuestions,version:"0.19"});
+window.VillaCore=Object.freeze({storage,shuffle,dailyShuffle,dateSeed,validate,isFamilyQuestion,filterFamilyQuestions,version:"0.20"});
 })();
