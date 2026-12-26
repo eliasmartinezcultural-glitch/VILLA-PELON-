@@ -2343,7 +2343,7 @@ async function openWhatsAppShare(){
     try{await navigator.share({title:GAME_SHARE_TITLE,text:GAME_SHARE_TEXT,url:GAME_SHARE_URL});return;}
     catch(error){if(error&&error.name==="AbortError")return;}
   }
-  const message=GAME_SHARE_TEXT+"\\n"+GAME_SHARE_URL;
+  const message=GAME_SHARE_TEXT+"\n"+GAME_SHARE_URL;
   window.location.href="https://wa.me/?text="+encodeURIComponent(message);
 }
 
