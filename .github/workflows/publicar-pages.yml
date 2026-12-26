@@ -52,7 +52,7 @@ jobs:
           }
           if (!html.includes('filterFamilyQuestions') || !html.includes('Novedades del Chañar')) throw new Error('Falta la ley editorial familiar.');
           if (!html.includes('event.target.closest("[data-screen], [data-home]")')) throw new Error('Falta navegación delegada.');
-          const screens = [...html.matchAll(/<section\\b[^>]*id="([^"]+)"[^>]*class="screen/g)].map(m => m[1]);
+          const screens = [...html.matchAll(/<section[^>]*id="([^"]+)"[^>]*class="screen/g)].map(m => m[1]);
           const targets = [...html.matchAll(/data-screen="([^"]+)"/g)].map(m => m[1]);
           const missing = targets.filter(id => !screens.includes(id));
           if (missing.length) throw new Error('Botones sin destino: ' + missing.join(', '));
