@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#142d34"><meta name="app-version" content="0.41"><meta name="presentation-version" content="1.04"><meta name="apple-mobile-web-app-capable" content="yes"><link rel="manifest" href="./manifest.webmanifest"><meta name="description" content="Villa Pelón es un videojuego familiar gratuito para celulares. Jugá con Rulo, Uma y Kiko, descubrí historias y explorá San Patricio del Chañar.">
+<meta name="theme-color" content="#142d34"><meta name="app-version" content="0.41"><meta name="presentation-version" content="1.05"><meta name="apple-mobile-web-app-capable" content="yes"><link rel="manifest" href="./manifest.webmanifest"><meta name="description" content="Villa Pelón es un videojuego familiar gratuito para celulares. Jugá con Rulo, Uma y Kiko, descubrí historias y explorá San Patricio del Chañar.">
 <meta name="application-name" content="VILLA PELÓN">
 <meta name="apple-mobile-web-app-title" content="Villa Pelón">
 <link rel="canonical" href="https://eliasmartinezcultural-glitch.github.io/VILLA-PELON-/">
@@ -1185,7 +1185,7 @@ button:not(.tile):not(.daily-card):not(.picture-choice):not(.answer):not(.back):
  .picture-choice{min-height:96px}
 }
 @media(hover:hover){
- .tile:hover,.zone:hover,.answer:hover,.picture-choice:hover{filter:brightness(1.045)}
+ .tile:hover,.zone:hover,.answer:hover,.picture-choice:hover{filter:brightness(1.055)}
 }
 @media(prefers-reduced-motion:reduce){
  html{scroll-behavior:auto}
@@ -1540,7 +1540,7 @@ button:focus-visible,a:focus-visible,summary:focus-visible,select:focus-visible,
 }
 @media(hover:hover){
  .tile:hover,.zone:hover,.picture-choice:hover,.answer:hover{filter:brightness(1.035);transform:translateY(-2px);box-shadow:0 7px 0 #8c6945,0 13px 19px #07191b44,inset 0 1px #fff}
- .mainbtn:hover,.action:hover{filter:brightness(1.045)}
+ .mainbtn:hover,.action:hover{filter:brightness(1.055)}
 }
 .tile:active,.zone:active,.picture-choice:active,.answer:active{transform:translateY(3px);filter:brightness(.99)}
 @media(max-width:380px){
@@ -1556,7 +1556,7 @@ button:focus-visible,a:focus-visible,summary:focus-visible,select:focus-visible,
 
 
 
-/* PRESENTACIÓN 1.04 · MICRODETALLE GLOBAL — SOLO PINTURA CSS */
+/* PRESENTACIÓN 1.05 · MICRODETALLE GLOBAL — SOLO PINTURA CSS */
 :root{
  --vp-ink-deep:#193b38;
  --vp-wood:#9b6844;
@@ -1729,9 +1729,21 @@ button{touch-action:manipulation}
 @media(prefers-reduced-motion:reduce){
  .sun,.mainbtn:before{animation:none!important}
 }
+
+/* PRESENTACIÓN 1.05 · CORRECCIÓN DE CENTRADO DE PORTADA EN TODOS LOS ANCHOS */
+@media(max-width:350px){
+ #home .hero{margin-left:-11px;margin-right:-11px}
+}
+@media(min-width:560px) and (max-width:599px){
+ #home .hero{margin-left:-17px;margin-right:-17px}
+}
+@media(min-width:600px){
+ #home .hero{margin-left:-22px;margin-right:-22px}
+}
+
 </style></head>
 <body><main class="app">
-<header class="bar"><div class="brand">VILLA PELÓN <span class="game-stamp">JUEGO 0.41 · PRESENTACIÓN 1.04</span></div><div class="header-actions"><button class="iconbtn musicbtn" id="musicToggle" aria-label="Activar música" title="Música de fondo">♫</button><button class="iconbtn" id="settingsOpen" aria-label="Ajustes">⚙️</button></div></header>
+<header class="bar"><div class="brand">VILLA PELÓN <span class="game-stamp">JUEGO 0.41 · PRESENTACIÓN 1.05</span></div><div class="header-actions"><button class="iconbtn musicbtn" id="musicToggle" aria-label="Activar música" title="Música de fondo">♫</button><button class="iconbtn" id="settingsOpen" aria-label="Ajustes">⚙️</button></div></header>
 <section id="home" class="screen active">
 <section class="vp-cover" aria-label="Portada del videojuego Villa Pelón">
 <div class="vp-cover-sky" aria-hidden="true">
@@ -1805,7 +1817,7 @@ button{touch-action:manipulation}
 <section id="expedition" class="screen"><div class="screenhead"><button class="back" data-home>←</button><h2 data-t="expedition">Explorar el valle</h2></div><p class="lead" data-t="expeditionLead">Cada rincón guarda una historia. Elegí una huella para empezar.</p><div id="zoneList" class="zone-list"></div><button class="action alt" data-screen="curiosities" data-t="surpriseExplore">SORPRENDERME CON UN DATO</button></section><section id="collection" class="screen"><div class="screenhead"><button class="back" data-home>←</button><h2 data-t="collection">Mis descubrimientos</h2></div><p class="lead" data-t="collectionLead">¡Mirá todo lo que aprendiste!</p><article class="card"><div class="kicker" data-t="yourProgress">TU PROGRESO</div><h3 id="score">0</h3><div class="progress"><span id="progressBar"></span></div><p id="progressText"></p></article><div class="stat-grid"><div class="stat"><b id="statFacts">0</b><small data-t="statFacts">DATOS</small></div><div class="stat"><b id="statQuiz">0</b><small data-t="statQuiz">ACIERTOS</small></div><div class="stat"><b id="statRounds">0</b><small data-t="statRounds">JUGADAS</small></div><div class="stat"><b id="statPoints">0</b><small data-t="statPointsLabel">PUNTOS</small></div></div><div id="localBadges" class="local-badges" aria-live="polite"></div><div id="collectionList"></div><button class="action" data-screen="curiosities" data-t="discoverMore">¡DESCUBRIR MÁS!</button></section>
 <section id="settings" class="screen"><div class="screenhead"><button class="back" data-home>←</button><h2 data-t="settingsTitle">Ajustes</h2></div><p class="lead" data-t="settingsLead">Prepará el juego para tu familia.</p><article class="card"><div class="settingrow"><label for="language" data-t="languageLabel">Idioma</label><select id="language"><option value="es">🇦🇷 Español</option><option value="en">🇬🇧 English</option><option value="pt">🇧🇷 Português</option><option value="fr">🇫🇷 Français</option></select></div><div class="settingrow"><label for="sound" data-t="soundLabel">Efectos del juego</label><select id="sound"><option value="on" data-t="on">Activados</option><option value="off" data-t="off">Desactivados</option></select></div><div class="settingrow"><label for="musicSetting" data-t="musicLabel">Música de fondo</label><select id="musicSetting"><option value="on" data-t="musicOn">Activada</option><option value="off" data-t="musicOff">Silencio</option></select></div><div class="settingrow"><label for="musicTrack">🎵 Canción</label><select id="musicTrack"><option value="0">Canción 1 · Villa Pelón</option><option value="1">Canción 2 · Eterno Amor</option></select></div><div class="settingrow volume-row"><label for="musicVolume">🔉 Volumen de música <output id="musicVolumeValue">45%</output></label><input id="musicVolume" type="range" min="0" max="100" step="1" value="45" aria-label="Volumen de música"></div><div class="settingrow"><label for="textSize" data-t="textSizeLabel">Tamaño de texto</label><select id="textSize"><option value="normal" data-t="textNormal">Normal</option><option value="large" data-t="textLarge">Grande</option></select></div><div class="settingrow"><label for="contrastMode" data-t="contrastLabel">Contraste</label><select id="contrastMode"><option value="normal" data-t="contrastNormal">Estándar</option><option value="high" data-t="contrastHigh">Alto contraste</option></select></div><p class="source" data-t="settingsNote">El progreso queda guardado en este dispositivo. No pedimos cuentas ni datos personales.</p></article><button class="action" data-home data-t="saveSettings">¡LISTO!</button><button class="action alt" id="shareGame" data-t="shareGame">COMPARTIR EL JUEGO ↗</button><button class="action" type="button" data-share="whatsapp">🟢 ENVIAR POR WHATSAPP</button><button class="action alt" type="button" data-share="copy">🔗 COPIAR ENLACE</button><button class="action danger" id="resetProgress" data-t="resetProgress">BORRAR MI PROGRESO</button></section>
 <section id="credits" class="screen"><div class="screenhead"><button class="back" data-home aria-label="Inicio">⌂</button><h2>Créditos</h2></div><p class="lead">Una aventura hecha para celebrar el lugar que compartimos.</p><article class="credits-card"><img class="game-credits-mark" src="./assets/villa-pelon-logo.svg" alt="Emblema de Villa Pelón"><div class="credit-line"><b>IDEA, DIRECCIÓN Y DESARROLLO</b>Elías Martínez</div><div class="credit-line"><b>PRODUCCIÓN</b>Ocarina Producciones</div><div class="credit-line"><b>PROPÓSITO</b>Un videojuego familiar, gratuito y accesible para descubrir San Patricio del Chañar.</div><div class="credit-line"><b>CONTENIDOS Y DOCUMENTACIÓN</b>Fuentes históricas, institucionales y periodísticas identificadas en cada ficha y desafío. La información se presenta con atribución y fecha cuando corresponde.</div><div class="credit-line"><b>IMÁGENES</b>Municipalidad de San Patricio del Chañar y fotografía publicada por LM Neuquén. Las imágenes conservan sus atribuciones de origen.</div><div class="credit-line"><b>MÚSICA Y SONIDO</b>Tema musical seleccionado y autorizado para esta experiencia, optimizado para reproducción web. La música es opcional y tiene control de volumen.</div><div class="credit-line"><b>TECNOLOGÍA</b>HTML, CSS y JavaScript · GitHub Pages. Sin cuentas, sin cobros y sin recopilar datos personales.</div></article><div class="credits-signature">Un proyecto independiente para jugar, aprender y compartir.<strong>VILLA PELÓN</strong>San Patricio del Chañar · Neuquén</div><button class="action" data-share="whatsapp">🟢 COMPARTIR ESTA AVENTURA</button><button class="action alt" data-home>VOLVER AL JUEGO</button></section>
-<footer class="foot">VILLA PELÓN · JUEGO 0.41 · PRESENTACIÓN 1.04 · <span data-t="footerLine">Historias para descubrir en familia.</span></footer>
+<footer class="foot">VILLA PELÓN · JUEGO 0.41 · PRESENTACIÓN 1.05 · <span data-t="footerLine">Historias para descubrir en familia.</span></footer>
 </main><audio id="backgroundMusic" src="./villa-pelon-musica.mp3" preload="metadata" playsinline aria-label="Música de fondo de Villa Pelón"></audio><div class="toast" id="toast" role="status"></div>
 <script src="./core.js?v=0.32"></script><script>
 const localStorage=window.VillaCore.storage;
