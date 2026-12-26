@@ -54,7 +54,7 @@ jobs:
           global.window = { localStorage: { getItem(){ return null; }, setItem(){}, removeItem(){} } };
           require('./core.js');
           const start = html.indexOf('const quizDraft=[') + 'const quizDraft=['.length;
-          const end = html.indexOf('];\\nconst quiz=', start);
+          const end = html.indexOf('];' + String.fromCharCode(10) + 'const quiz=', start);
           if (start < 0 || end < 0) throw new Error('No se encontró el banco de preguntas.');
           const bank = new Function('return [' + html.slice(start, end) + ']')();
           const playable = window.VillaCore.filterFamilyQuestions(bank);
