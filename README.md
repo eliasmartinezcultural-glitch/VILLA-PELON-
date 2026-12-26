@@ -2,6 +2,13 @@
 
 Videojuego web familiar, móvil y gratuito para descubrir San Patricio del Chañar, Neuquén.
 
+## Versión 0.17 — reinicio de partidas e identidad chañarense
+
+- Se agrega un botón visible para reiniciar la partida actual desde el principio, tanto en el desafío de preguntas como en el juego visual. Solicita confirmación y conserva la colección, los récords y las estrellas acumuladas.
+- Se distingue el reinicio de una partida del borrado total del progreso, que permanece como acción separada en Ajustes.
+- La colección suma cuatro insignias chañarenses que se desbloquean por descubrimientos, respuestas correctas, recorridos y estrellas acumuladas.
+- Se refuerza la identidad visual local con sellos de aventura chañarense, insignias ilustradas y detalles de diseño inspirados en el valle, el agua, la producción y la memoria del lugar.
+
 ## Versión 0.16 — volumen, pistas inteligentes y gran aventura
 
 - Control de volumen de música de 0 a 100 %, persistente en el dispositivo y ajustable durante la partida desde Ajustes. La música mantiene su control independiente del silencio de efectos.
