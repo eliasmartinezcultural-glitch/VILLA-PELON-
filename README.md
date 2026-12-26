@@ -2,35 +2,30 @@
 
 Videojuego web familiar, móvil y gratuito para descubrir San Patricio del Chañar, Neuquén.
 
-## Versión 0.4 — Juego visual para todas las edades
+## Versión 0.5 — Desafío histórico y educativo
 
-### Experiencia
-- Menú principal simplificado: un botón grande para comenzar a jugar y accesos secundarios para curiosidades y colección.
-- Juego visual de cinco rondas: escuchar o leer una consigna breve y tocar una de tres imágenes.
-- Consignas con pictogramas, botones grandes, respuesta visual inmediata, estrellas y celebración final.
-- Lectura opcional de consignas mediante la voz disponible en el dispositivo; el juego sigue funcionando sin esa función.
-- Las aventuras familiares y la exploración del valle quedan agrupadas en un acceso secundario para no sobrecargar el inicio.
-- Juego de curiosidades: cada toque revela un dato diferente.
-- Desafío familiar con preguntas, respuestas y explicación.
-- Colección de descubrimientos y progreso local.
-- Ajustes de idioma y sonido.
-- Exploración por cuatro huellas temáticas: historia, agua, comunidad y misterios.
-- Estadísticas persistentes: descubrimientos, aciertos y partidas.
-- Resultado de misión con porcentaje de precisión y mejor puntuación.
-- La partida visual registra aciertos y rondas completadas.
-- Compartir el juego desde dispositivos compatibles.
-- Reinicio voluntario del progreso, con confirmación.
-- Interfaz adaptable a celulares y pantallas grandes.
-- Sin cuentas, sin instalaciones y sin servicios externos.
+### Experiencia principal
+- El botón principal inicia directamente una partida de preguntas sobre historia, territorio, agua e identidad local.
+- Cada partida selecciona cinco preguntas al azar de un banco inicial de seis preguntas verificables.
+- Cada pregunta presenta cuatro respuestas posibles, con opciones plausibles y botones grandes.
+- Al responder, el juego explica el dato y ofrece el enlace a la fuente.
+- Cada pregunta permite incorporar el descubrimiento a la colección, incluso cuando la respuesta no fue correcta: el objetivo es aprender.
+- Se suman puntos, estrellas, resultados y mejor puntuación.
+- Las curiosidades individuales, la colección, la exploración y el juego visual quedan disponibles como actividades complementarias.
+- Se conservan idiomas, sonido opcional, guardado local y diseño adaptable.
+
+### Temas del banco actual
+- Fecha institucional de fundación, atribuida a la Carta Orgánica Municipal.
+- Año de puesta en operación de la presa El Chañar.
+- Longitud de coronamiento y altura de la presa.
+- Capacidad del embalse.
+- Producción hortícola de la chacra municipal, según la reseña publicada por el municipio.
 
 ### Idiomas
-- Español
-- English
-- Português
-- Français
+La interfaz conserva español, inglés, portugués y francés. El nuevo banco histórico se presenta en español en esta etapa; los controles generales mantienen sus traducciones.
 
 ### Tecnología
-Sitio estático HTML, CSS y JavaScript. El progreso y las preferencias se guardan localmente en el dispositivo mediante `localStorage`: idioma, sonido, descubrimientos, partidas, aciertos y mejor puntuación. No existe una cuenta central ni sincronización entre dispositivos. Los efectos sonoros se generan en el navegador y solo se activan si la persona los habilita. No se solicitan datos personales.
+Sitio estático HTML, CSS y JavaScript. El progreso y las preferencias se guardan localmente mediante `localStorage`. No hay cuentas, instalación, servicios externos ni recopilación de datos personales.
 
 ## Publicación con GitHub Pages
 1. Abrir **Settings → Pages**.
@@ -39,7 +34,7 @@ Sitio estático HTML, CSS y JavaScript. El progreso y las preferencias se guarda
 4. Guardar y esperar la publicación.
 
 ## Criterio editorial
-Los datos tienen fuente identificable y enlace de consulta. Las hipótesis y relatos pendientes de verificación se presentan como tales. La fecha de fundación se atribuye a la Carta Orgánica Municipal y no se presenta como el comienzo de toda la historia humana del territorio.
+Los datos deben tener fuente identificable y enlace de consulta. Las hipótesis y relatos pendientes de verificación no se convierten en respuestas correctas ni se presentan como hechos confirmados. La fecha de fundación se atribuye a la Carta Orgánica Municipal y no se presenta como el comienzo de toda la historia humana del territorio.
 
 ## Fuentes iniciales
 - [Carta Orgánica Municipal — Boletín Oficial de Neuquén](https://boficial.neuquen.gov.ar/Boletines/bo04021302862a.pdf#page=3)
@@ -48,14 +43,11 @@ Los datos tienen fuente identificable y enlace de consulta. Las hipótesis y rel
 - [Municipalidad de San Patricio del Chañar — Nuestra ciudad](https://sanpatricio.gob.ar/nuestra)
 
 ## Estructura de juego
-- `facts`: catálogo editorial de curiosidades, con identificador estable, categoría, texto por idioma y fuente.
-- `quiz`: preguntas vinculadas a identificadores de curiosidades para que cada acierto alimente la colección.
-- `zones`: agrupaciones temáticas que permiten recorrer el catálogo sin agregar complejidad al menú.
-- Estado local: progreso y estadísticas guardados en el dispositivo.
-- Criterio de interfaz: una acción principal por pantalla, controles táctiles amplios y navegación corta.
-
-## Criterio de experiencia
-El recorrido principal debe poder entenderse sin leer instrucciones largas: un botón para empezar, una consigna breve, tres imágenes grandes para elegir y una recompensa clara. La voz es opcional y utiliza la capacidad de lectura del navegador/dispositivo; no se descarga ni se envía audio. Los accesos secundarios conservan los modos para jugar en familia sin competir con el juego principal.
+- `facts`: catálogo editorial de curiosidades con identificador, categoría, texto y fuente.
+- `quiz`: banco de preguntas de opción múltiple, vinculado a identificadores del catálogo.
+- `quizRound`: selección aleatoria de cinco preguntas por partida.
+- `zones`: agrupaciones temáticas para recorrer el catálogo.
+- Estado local: descubrimientos, aciertos, partidas, mejor puntuación, idioma y sonido.
 
 ## Próxima etapa
-Probar en teléfonos reales con niños y adultos, ajustar tamaños y tiempos según observación, sumar animaciones suaves y sonidos opcionales, y ampliar los pictogramas con elementos reconocibles del paisaje local. Los nuevos datos históricos seguirán sujetos a verificación y fuente.
+Ampliar el banco con nuevas fuentes documentales, archivos históricos, testimonios identificados y materiales locales verificables. Diferenciar siempre documentos confirmados, memoria oral e hipótesis. Luego incorporar niveles de dificultad y desafíos temáticos sin complicar el primer paso para jugar.
