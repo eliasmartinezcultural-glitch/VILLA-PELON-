@@ -47,7 +47,7 @@ jobs:
             new Function(code);
             console.log('JavaScript integrado ' + (index + 1) + ': sintaxis correcta');
           });
-          for (const marker of ['VERSIÓN 0.22', 'name="app-version"']) {
+          for (const marker of ['VERSIÓN 0.23', 'name="app-version"']) {
             if (!html.includes(marker)) throw new Error('Falta marcador de entrega: ' + marker);
           }
           if (!html.includes('filterFamilyQuestions') || !html.includes('Novedades del Chañar')) throw new Error('Falta la ley editorial familiar.');
@@ -56,7 +56,9 @@ jobs:
           if (!html.includes('friend-stage') || !html.includes('friend-role') || !html.includes('friend-quote')) throw new Error('Falta el rediseño de la pandilla.');
           if (!html.includes('function renderPartyDialogue') || !html.includes('FIN DE PARTIDA') || !html.includes('FIN DEL DESAFÍO')) throw new Error('Faltan los diálogos de cierre de la pandilla.');
           if (!html.includes('animation:none!important') || !html.includes('party-dialogue')) throw new Error('Falta el acabado estático y los cuadros de diálogo.');
-          if (!html.includes('function partyText(key)') || !html.includes('PANDILLA DEL VALLE') || !html.includes('caparazón ocre segmentado')) throw new Error('Falta la identidad y las voces de la pandilla 0.22.');
+          if (!html.includes('function partyText(key)') || !html.includes('PANDILLA DEL VALLE') || !html.includes('caparazón ocre segmentado')) throw new Error('Falta la identidad y las voces de la pandilla 0.23.');
+          if (!html.includes('id="friendAtlas"') || !html.includes('const friendDossiers=') || !html.includes('function renderFriendAtlas()')) throw new Error('Faltan las fichas ilustradas y localizadas de la pandilla.');
+          if (!html.includes('friend-file-art') || !html.includes('friend-file-quote') || !html.includes('animation:none!important')) throw new Error('Falta el acabado estático del atlas de personajes.');
           if (!html.includes('id="quizStoryPanel"') || !html.includes('id="pictureStoryPanel"') || !html.includes('function nextLocalStory')) throw new Error('Falta la capa de historias dentro de las partidas.');
           const screens = [...html.matchAll(/<section[^>]*id="([^"]+)"[^>]*class="screen/g)].map(m => m[1]);
           const targets = [...html.matchAll(/data-screen="([^"]+)"/g)].map(m => m[1]);
@@ -73,7 +75,7 @@ jobs:
           if (!playable.every(q => q.options.length === 4 && q.options.filter(o => o.correct).length === 1 && q.options.every(o => o.feedback && o.feedback.trim()))) throw new Error('El banco tiene preguntas incompletas.');
           console.log('Ley familiar: ' + playable.length + ' preguntas aprobadas.');
           const sw = fs.readFileSync('sw.js', 'utf8');
-          if (!sw.includes('villa-pelon-shell-v022')) throw new Error('La caché no corresponde a 0.22.');
+          if (!sw.includes('villa-pelon-shell-v023')) throw new Error('La caché no corresponde a 0.23.');
           NODE
 
       - name: Configurar GitHub Pages
