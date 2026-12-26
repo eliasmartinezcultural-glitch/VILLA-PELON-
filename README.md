@@ -1,3 +1,11 @@
+## Versión 0.33 — Banda sonora y reproductor preparado
+
+- Se prepara el reproductor para el tema musical autorizado, con reproducción en bucle, control de volumen y activación/silencio desde el encabezado y Ajustes.
+- Se mantiene una melodía local de respaldo para que la experiencia no quede muda si el archivo de audio no está disponible.
+- El service worker incorpora caché bajo demanda para el MP3, de modo que pueda quedar disponible sin conexión después de una primera reproducción con internet.
+- El archivo final debe publicarse en `assets/audio/villa-pelon-musica.mp3`. Hasta que se suba ese binario, el reproductor usa la melodía de respaldo.
+- Se conserva el progreso, las reglas, los contenidos y la navegación de la versión 0.32.
+
 ## Versión 0.32 — jugabilidad y lectura de respuestas
 
 - Se corrige el solapamiento del círculo indicador con el texto de las opciones: el indicador ahora tiene una columna de espacio reservada y estable.
