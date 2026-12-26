@@ -2,10 +2,22 @@
 
 Videojuego web familiar, móvil y gratuito para descubrir San Patricio del Chañar, Neuquén.
 
+## Versión 0.11 — aventura ampliada y jugabilidad renovada
+
+- La portada gana jerarquía visual, capas de profundidad y un lenguaje gráfico más cohesivo.
+- El desafío muestra la zona temática de cada pregunta, con iconografía vinculada al dato que se está descubriendo.
+- Banco ampliado de 8 a 16 preguntas: historia institucional, presa, agua, producción, origen del nombre, Tratayén y memoria de la colonia japonesa.
+- Se incorporan preguntas de comprensión, interpretación de fuentes y conversiones sencillas; no todo se resuelve memorizando fechas.
+- Cada respuesta conserva explicación y acceso a su fuente; las preguntas sobre Tratayén distinguen expresamente hipótesis de hechos confirmados.
+- Sistema de puntos: 100 por acierto, 70 si se utilizó una pista y 25 extra por mantener una racha. Los puntos acumulados se guardan en el dispositivo.
+- El cierre de partida muestra rango, precisión, aciertos, puntos obtenidos y puntos acumulados.
+- La colección suma el total de puntos; reiniciar el progreso también reinicia ese contador.
+- Se conserva la misión diaria reproducible de cinco preguntas, las partidas de cinco rondas, cuatro idiomas de interfaz, accesibilidad y modo sin conexión.
+
 ## Versión 0.10 — entrega, actualización y publicación
 
-- Identificación 0.10 unificada en portada, pie, metadatos y núcleo JavaScript.
-- Service worker con caché villa-pelon-shell-v010; elimina cachés anteriores al activarse.
+- Identificación 0.11 unificada en portada, pie, metadatos y núcleo JavaScript.
+- Service worker con caché villa-pelon-shell-v011; elimina cachés anteriores al activarse.
 - Registro del service worker con updateViaCache: none y comprobación de actualización al cargar la aplicación.
 - Se incorpora publicación automatizada con GitHub Actions, validación de sintaxis JavaScript y despliegue de GitHub Pages desde la rama main.
 - Se conserva la experiencia 0.9: lectura en voz alta, texto grande, alto contraste, música instrumental original, cuatro idiomas, misión diaria, progreso local y juego visual.
