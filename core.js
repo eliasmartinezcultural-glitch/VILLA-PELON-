@@ -31,5 +31,5 @@ function isFamilyQuestion(q){
  return !excludedTopics.test(wording);
 }
 function filterFamilyQuestions(items){return items.filter(isFamilyQuestion)}
-window.VillaCore=Object.freeze({storage,shuffle,dailyShuffle,dateSeed,validate,isFamilyQuestion,filterFamilyQuestions,version:"0.13"});
+window.VillaCore=Object.freeze({storage,shuffle,dailyShuffle,dateSeed,validate,isFamilyQuestion,filterFamilyQuestions,version:"0.14"});
 })();
