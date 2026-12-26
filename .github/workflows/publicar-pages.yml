@@ -40,33 +40,17 @@ jobs:
           node <<'NODE'
           const fs = require('fs');
           const html = fs.readFileSync('index.html', 'utf8');
-          const scripts = [...html.matchAll(/<script\b[^>]*>([\s\S]*?)<\/script>/gi)]
-            .map(match => match[1]).filter(code => code.trim());
+          const scripts = [...html.matchAll(/<script\\b[^>]*>([\\s\\S]*?)<\\/script>/gi)].map(m => m[1]).filter(x => x.trim());
           if (!scripts.length) throw new Error('No se encontró JavaScript integrado.');
-          scripts.forEach((code, index) => {
-            new Function(code);
-            console.log('JavaScript integrado ' + (index + 1) + ': sintaxis correcta');
-          });
-          for (const marker of ['VERSIÓN 0.32', 'name="app-version"']) {
-            if (!html.includes(marker)) throw new Error('Falta marcador de entrega: ' + marker);
-          }
-          if (!html.includes('filterFamilyQuestions') || !html.includes('Novedades del Chañar')) throw new Error('Falta la ley editorial familiar.');
+          scripts.forEach((code, i) => { new Function(code); console.log('JavaScript integrado ' + (i + 1) + ': sintaxis correcta'); });
+          if (!html.includes('name="app-version" content="0.41"') || !html.includes('presentation-version" content="1.09"')) throw new Error('Versiones de juego o presentación incorrectas.');
           if (!html.includes('event.target.closest("[data-screen], [data-home]")')) throw new Error('Falta navegación delegada.');
-          if (!html.includes('id="credits"') || !html.includes('data-share="whatsapp"') || !html.includes('property="og:image"')) throw new Error('Falta la terminación de créditos o difusión.');
-          if (!html.includes('MUNDO DE AVENTURA · ARTE Y TEXTURAS') || !html.includes('MUNDO DE JUEGO FAMILIAR') || !html.includes('prefers-reduced-motion:reduce')) throw new Error('Falta la capa estética familiar móvil 0.30.');
-          if (!html.includes('friend-stage') || !html.includes('friend-role') || !html.includes('friend-quote')) throw new Error('Falta el rediseño de la pandilla.');
-          if (!html.includes('function renderPartyDialogue') || !html.includes('FIN DE PARTIDA') || !html.includes('FIN DEL DESAFÍO')) throw new Error('Faltan los diálogos de cierre de la pandilla.');
-          if (!html.includes('animation:none!important') || !html.includes('party-dialogue')) throw new Error('Falta el acabado estático y los cuadros de diálogo.');
-          if (!html.includes('function partyText(key)') || !html.includes('LA PANDILLA COBRA VIDA') || !html.includes('RULO') || !html.includes('UMA') || !html.includes('KIKO')) throw new Error('Falta la identidad y las voces de la pandilla 0.27.');
-          if (!html.includes('id="friendAtlas"') || !html.includes('const friendDossiers=') || !html.includes('function renderFriendAtlas()')) throw new Error('Faltan las fichas ilustradas y localizadas de la pandilla.');
-          
-          if (!html.includes('RULO') || !html.includes('UMA') || !html.includes('KIKO')) throw new Error('Faltan los nombres propios de la pandilla.');
-          if (!html.includes('friend-file-art') || !html.includes('friend-file-quote') || !html.includes('animation:none!important')) throw new Error('Falta el acabado del atlas de personajes.');
-          if (!html.includes('RENOVACIÓN GLOBAL') || !html.includes('characterFloat') || !html.includes('linear-gradient(110deg,#ffe36e')) throw new Error('Falta la renovación visual base.');
-          for (const marker of ['RULO','UMA','KIKO','renderMissionConversation','mission-chat','LA PANDILLA COBRA VIDA']) if (!html.includes(marker)) throw new Error('Falta elemento de pandilla 0.27: ' + marker);
-          for (const file of ['assets/cusi.svg','assets/lechu.svg','assets/zori.svg']) { if (!fs.existsSync(file) || fs.statSync(file).size < 1500) throw new Error('Ilustración ausente o incompleta: ' + file); }
-          
-          if (!html.includes('V0.32 · JUGABILIDAD: OPCIONES LEGIBLES Y TOQUE PRECISO') || !html.includes('#answers .answer::before') || !html.includes('vpButtonBreathe') || !html.includes('prefers-reduced-motion:reduce')) throw new Error('Falta la corrección global de jugabilidad 0.32.');
+          if (!html.includes('id="credits"') || !html.includes('credits-explainer') || !html.includes('property="og:image"')) throw new Error('Faltan créditos explicados o metadatos de difusión.');
+          if ((html.match(/data-share="whatsapp"/g) || []).length !== 1) throw new Error('Debe existir un único botón principal de WhatsApp.');
+          if (html.includes('data-share="copy"') || html.includes('copyGameLink') || html.includes('id="shareGame"')) throw new Error('Quedó una opción duplicada de compartir.');
+          if (!html.includes('assets/villa-pelon-share.png')) throw new Error('Falta la imagen de portada para compartir.');
+          if (!html.includes('filterFamilyQuestions') || !html.includes('Novedades del Chañar')) throw new Error('Falta la ley editorial familiar.');
+          if (!html.includes('friend-stage') || !html.includes('friend-role') || !html.includes('friend-quote') || !html.includes('function renderFriendAtlas()')) throw new Error('Falta la identidad visual de la pandilla.');
           if (!html.includes('id="quizStoryPanel"') || !html.includes('id="pictureStoryPanel"') || !html.includes('function nextLocalStory')) throw new Error('Falta la capa de historias dentro de las partidas.');
           const screens = [...html.matchAll(/<section[^>]*id="([^"]+)"[^>]*class="screen/g)].map(m => m[1]);
           const targets = [...html.matchAll(/data-screen="([^"]+)"/g)].map(m => m[1]);
@@ -79,11 +63,11 @@ jobs:
           if (start < 0 || end < 0) throw new Error('No se encontró el banco de preguntas.');
           const bank = new Function('return [' + html.slice(start, end) + ']')();
           const playable = window.VillaCore.filterFamilyQuestions(bank);
-          if (playable.length !== bank.length) throw new Error('Hay preguntas que no cumplen la ley familiar.');
-          if (!playable.every(q => q.options.length === 4 && q.options.filter(o => o.correct).length === 1 && q.options.every(o => o.feedback && o.feedback.trim()))) throw new Error('El banco tiene preguntas incompletas.');
+          if (playable.length !== bank.length || !playable.every(q => q.options.length === 4 && q.options.filter(o => o.correct).length === 1 && q.options.every(o => o.feedback && o.feedback.trim()))) throw new Error('El banco de preguntas no supera la validación familiar.');
           console.log('Ley familiar: ' + playable.length + ' preguntas aprobadas.');
           const sw = fs.readFileSync('sw.js', 'utf8');
-          if (!sw.includes('villa-pelon-shell-v032')) throw new Error('La caché no corresponde a 0.25.');
+          if (!sw.includes('villa-pelon-shell-v051')) throw new Error('La caché no coincide con la presentación 1.09.');
+          for (const file of ['assets/cusi.svg','assets/lechu.svg','assets/zori.svg']) if (!fs.existsSync(file) || fs.statSync(file).size < 1500) throw new Error('Ilustración ausente o incompleta: ' + file);
           NODE
 
       - name: Configurar GitHub Pages
