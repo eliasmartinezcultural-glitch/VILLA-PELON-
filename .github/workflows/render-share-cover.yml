@@ -63,7 +63,13 @@ jobs:
             await page.waitForTimeout(800);
             const cover = page.locator('#home .vp-cover');
             const png = await cover.screenshot({ animations: 'disabled', type: 'png' });
-            await sharp(png).resize(1200, 630, { fit: 'cover', position: 'centre' }).png({ compressionLevel: 9, adaptiveFiltering: true }).toFile('assets/villa-pelon-share.png');
+            const resized = sharp(png).resize(1200, 630, { fit: 'cover', position: 'centre' });
+            await resized.clone().png({ compressionLevel: 9, adaptiveFiltering: true }).toFile('assets/villa-pelon-share.png');
+            await resized.clone().jpeg({ quality: 84, mozjpeg: true, chromaSubsampling: '4:2:0' }).toFile('assets/villa-pelon-share.jpg');
+            const fs = require('fs');
+            const jpgBytes = fs.statSync('assets/villa-pelon-share.jpg').size;
+            if (jpgBytes >= 600 * 1024) throw new Error('La portada JPG supera el límite de 600 KB: ' + jpgBytes);
+            console.log('Portada JPG optimizada: ' + jpgBytes + ' bytes.');
             await browser.close();
           })().catch(error => { console.error(error); process.exit(1); });
           EOF
@@ -72,7 +78,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/villa-pelon-share.png
+          git add assets/villa-pelon-share.png assets/villa-pelon-share.jpg
           if git diff --cached --quiet; then echo "La portada compartida no cambió."; exit 0; fi
           git commit -m "Render actual game cover for WhatsApp preview"
           git push
